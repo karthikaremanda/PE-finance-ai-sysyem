@@ -1,0 +1,19 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-11-01,Beginning Balance,,,18066913.290820677,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-02,"Vendor Payment - Mcclure, Ward and Lee",122822.47135382694,,17944090.81946685,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-03,Customer Payment - Williams and Sons,,336219.11095098575,18280309.930417836,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-05,Vendor Payment - Galloway-Wyatt,167081.88592498694,,18113228.04449285,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-06,Customer Payment - James Group,,377037.1508756885,18490265.195368536,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-09,"Customer Payment - Flowers, Martin and Kelly",,180513.13714200765,18670778.332510542,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-12,"Customer Payment - Adams, Zuniga and Wong",,212979.31465942774,18883757.64716997,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-13,"Customer Payment - Reid, Ferguson and Sanchez",,141610.2698958622,19025367.917065833,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-13,Vendor Payment - Gray-Mayo,93121.56605555984,,18932246.351010274,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-14,"Vendor Payment - Watts, Robinson and Nguyen",46312.5548042405,,18885933.796206035,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-16,Payroll,1750000.0,,17135933.796206035,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-19,Vendor Payment - Perez Inc,33817.730400553264,,17102116.06580548,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-21,Vendor Payment - Morales-Jones,154871.74805035506,,16947244.317755125,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-22,"Vendor Payment - Walter, Edwards and Rios",82331.0394205645,,16864913.27833456,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-24,Customer Payment - Wilkerson-Day,,171058.8410592397,17035972.119393803,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-28,Customer Payment - Baker and Sons,,302041.263849528,17338013.38324333,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-29,"Vendor Payment - Hoffman, Baker and Richards",194759.79981761964,,17143253.58342571,precisionmfg_inc,PrecisionMfg Inc,2025-11
+2025-11-30,"Vendor Payment - Ross, Robinson and Bright",44237.193284348104,,17099016.390141364,precisionmfg_inc,PrecisionMfg Inc,2025-11

@@ -1,0 +1,17 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2026-01-01,Beginning Balance,,,3483604.9981682356,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-02,Vendor Payment - Brock-Mcdonald,19685.226634264058,,3463919.7715339717,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-03,Vendor Payment - Taylor and Sons,121662.43347463373,,3342257.338059338,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-04,"Customer Payment - Ramsey, Whitney and Coffey",,199393.91214471625,3541651.250204054,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-11,"Customer Payment - Diaz, Gibbs and Smith",,137648.07395925163,3679299.3241633056,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-14,"Customer Payment - Martinez, Richardson and Curry",,131551.5024723693,3810850.826635675,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-16,Payroll,364583.3333333333,,3446267.4933023416,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-18,Customer Payment - Richards-Carson,,334761.1747976781,3781028.6681000195,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-19,Vendor Payment - Rodriguez-Hall,148732.95612902855,,3632295.711970991,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-21,Customer Payment - Harvey PLC,,234088.3168856943,3866384.0288566854,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-25,Customer Payment - Herman-Walker,,345156.4908942798,4211540.519750965,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-25,Vendor Payment - Reid Group,69851.99636485067,,4141688.5233861143,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-26,"Customer Payment - Turner, Ortiz and Taylor",,81119.10547332556,4222807.62885944,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-28,Customer Payment - Torres Group,,364702.7598136894,4587510.3886731295,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-30,Customer Payment - Davis PLC,,280928.78702691616,4868439.175700046,dataanalytics_corp,DataAnalytics Corp,2026-01
+2026-01-30,Vendor Payment - Price LLC,93702.440375869,,4774736.735324177,dataanalytics_corp,DataAnalytics Corp,2026-01

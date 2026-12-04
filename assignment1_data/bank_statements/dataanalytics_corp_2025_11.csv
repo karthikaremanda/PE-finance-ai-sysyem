@@ -1,0 +1,15 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-11-01,Beginning Balance,,,4833391.422185278,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-02,Vendor Payment - Suarez LLC,189571.69586364165,,4643819.726321636,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-06,Customer Payment - Moore-Bass,,394160.43760667474,5037980.16392831,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-11,"Customer Payment - Turner, Riggs and Roman",,371588.57370892586,5409568.737637237,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-14,"Vendor Payment - Smith, Montoya and Evans",34203.419040064466,,5375365.318597172,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-16,Payroll,364583.3333333333,,5010781.985263839,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-18,"Customer Payment - Garcia, Humphrey and Baker",,234382.6563993226,5245164.641663162,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-19,Customer Payment - Newton and Sons,,176396.8843338097,5421561.525996972,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-19,Vendor Payment - Campbell-Clark,17977.231492821764,,5403584.29450415,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-20,Vendor Payment - Harris-Walters,151185.4925299622,,5252398.801974188,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-24,Customer Payment - Wagner-King,,474145.67285460734,5726544.474828795,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-24,Vendor Payment - Davis Group,94813.50915000701,,5631730.965678788,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-25,Customer Payment - Williams-Cook,,378155.63431113935,6009886.599989927,dataanalytics_corp,DataAnalytics Corp,2025-11
+2025-11-27,Vendor Payment - Walsh LLC,76489.53851063157,,5933397.061479296,dataanalytics_corp,DataAnalytics Corp,2025-11

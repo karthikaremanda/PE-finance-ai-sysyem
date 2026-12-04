@@ -1,0 +1,20 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2026-01-01,Beginning Balance,,,6543768.645500947,techforge_saas,TechForge SaaS,2026-01
+2026-01-02,"Customer Payment - Choi, Garcia and Farmer",,192899.5609412758,6736668.206442223,techforge_saas,TechForge SaaS,2026-01
+2026-01-02,"Vendor Payment - Clark, Guerrero and Moore",26642.346507129816,,6710025.859935093,techforge_saas,TechForge SaaS,2026-01
+2026-01-03,Customer Payment - Arnold and Sons,,136962.23685537567,6846988.096790468,techforge_saas,TechForge SaaS,2026-01
+2026-01-03,Vendor Payment - Ortiz Ltd,129026.83373861616,,6717961.263051853,techforge_saas,TechForge SaaS,2026-01
+2026-01-04,"Vendor Payment - Harrison, Johnson and Roberts",73079.67590517539,,6644881.587146677,techforge_saas,TechForge SaaS,2026-01
+2026-01-08,Vendor Payment - Warner-Gibson,49631.789870799636,,6595249.797275878,techforge_saas,TechForge SaaS,2026-01
+2026-01-12,"Customer Payment - Hall, Baker and Moody",,127082.73101975166,6722332.52829563,techforge_saas,TechForge SaaS,2026-01
+2026-01-14,"Vendor Payment - Guerrero, Peck and Coleman",195446.21273403874,,6526886.315561591,techforge_saas,TechForge SaaS,2026-01
+2026-01-16,Payroll,656249.9999999999,,5870636.315561591,techforge_saas,TechForge SaaS,2026-01
+2026-01-16,"Vendor Payment - Walker, Hernandez and Baker",31116.05799308236,,5839520.257568508,techforge_saas,TechForge SaaS,2026-01
+2026-01-18,Vendor Payment - Jones and Sons,113660.60314049262,,5725859.654428015,techforge_saas,TechForge SaaS,2026-01
+2026-01-19,Customer Payment - Larson-Holloway,,70382.58962588485,5796242.2440539,techforge_saas,TechForge SaaS,2026-01
+2026-01-20,Vendor Payment - Gonzales-Harrison,16638.456817137805,,5779603.787236762,techforge_saas,TechForge SaaS,2026-01
+2026-01-21,Vendor Payment - Lyons-Bender,94460.36807953034,,5685143.419157232,techforge_saas,TechForge SaaS,2026-01
+2026-01-22,"Vendor Payment - Fernandez, Kim and George",42121.73790354609,,5643021.681253686,techforge_saas,TechForge SaaS,2026-01
+2026-01-29,Customer Payment - Navarro-Munoz,,243330.28875357987,5886351.970007266,techforge_saas,TechForge SaaS,2026-01
+2026-01-29,Vendor Payment - Davis Ltd,34543.14459619098,,5851808.825411075,techforge_saas,TechForge SaaS,2026-01
+2026-01-30,"Customer Payment - Matthews, Smith and Hubbard",,321436.4745266004,6173245.299937675,techforge_saas,TechForge SaaS,2026-01

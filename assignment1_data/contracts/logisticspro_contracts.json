@@ -1,0 +1,527 @@
+[
+  {
+    "contract_id": "CNTR-2024-LOGI-001",
+    "customer": "Olson LLC",
+    "company": "logisticspro",
+    "start_date": "2024-07-06",
+    "end_date": "2026-07-06",
+    "total_contract_value": 976763.94,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 701095.22
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 175273.81
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-002",
+    "customer": "Reyes and Sons",
+    "company": "logisticspro",
+    "start_date": "2025-04-13",
+    "end_date": "2027-04-13",
+    "total_contract_value": 1214454.73,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 971563.78
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 242890.95
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-LOGI-003",
+    "customer": "Haynes, Mcbride and Gutierrez",
+    "company": "logisticspro",
+    "start_date": "2024-01-24",
+    "end_date": "2025-01-23",
+    "total_contract_value": 949810.46,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 759848.37
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 189962.09
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-004",
+    "customer": "Black-Smith",
+    "company": "logisticspro",
+    "start_date": "2025-03-09",
+    "end_date": "2026-03-09",
+    "total_contract_value": 2045540.76,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1311842.9
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 327960.72
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-005",
+    "customer": "Wright-Davis",
+    "company": "logisticspro",
+    "start_date": "2025-02-23",
+    "end_date": "2026-02-23",
+    "total_contract_value": 2049141.19,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1639312.95
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 409828.24
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-006",
+    "customer": "Goodman, Peterson and Spencer",
+    "company": "logisticspro",
+    "start_date": "2025-04-20",
+    "end_date": "2027-04-20",
+    "total_contract_value": 1350165.38,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1080132.3
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 270033.08
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-LOGI-007",
+    "customer": "Woods LLC",
+    "company": "logisticspro",
+    "start_date": "2024-12-10",
+    "end_date": "2025-12-10",
+    "total_contract_value": 2601398.26,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2081118.61
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 520279.65
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-008",
+    "customer": "Shannon LLC",
+    "company": "logisticspro",
+    "start_date": "2025-11-18",
+    "end_date": "2026-11-18",
+    "total_contract_value": 1858210.59,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1486568.47
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 371642.12
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-009",
+    "customer": "Valentine Ltd",
+    "company": "logisticspro",
+    "start_date": "2025-12-11",
+    "end_date": "2026-12-11",
+    "total_contract_value": 2337975.81,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1870380.65
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 467595.16
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-010",
+    "customer": "Porter and Sons",
+    "company": "logisticspro",
+    "start_date": "2025-03-16",
+    "end_date": "2026-03-16",
+    "total_contract_value": 3010960.33,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2408768.26
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 602192.07
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-LOGI-011",
+    "customer": "Moss LLC",
+    "company": "logisticspro",
+    "start_date": "2024-01-22",
+    "end_date": "2025-01-21",
+    "total_contract_value": 1530888.7,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1224710.96
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 306177.74
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-012",
+    "customer": "Perez and Sons",
+    "company": "logisticspro",
+    "start_date": "2025-05-17",
+    "end_date": "2027-05-17",
+    "total_contract_value": 1680488.51,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1344390.81
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 336097.7
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-013",
+    "customer": "Kelly, Maxwell and Wilson",
+    "company": "logisticspro",
+    "start_date": "2025-11-15",
+    "end_date": "2026-11-15",
+    "total_contract_value": 3762896.54,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3010317.23
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 752579.31
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-014",
+    "customer": "Lowe Ltd",
+    "company": "logisticspro",
+    "start_date": "2025-11-14",
+    "end_date": "2028-11-13",
+    "total_contract_value": 3805520.28,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3044416.22
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 761104.06
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-LOGI-015",
+    "customer": "Austin-Duran",
+    "company": "logisticspro",
+    "start_date": "2024-10-28",
+    "end_date": "2026-10-28",
+    "total_contract_value": 2241048.52,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1792838.82
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 448209.7
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-016",
+    "customer": "Rubio, Charles and Watson",
+    "company": "logisticspro",
+    "start_date": "2025-01-15",
+    "end_date": "2026-01-15",
+    "total_contract_value": 1989683.76,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1591747.01
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 397936.75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-LOGI-017",
+    "customer": "Vasquez-Galloway",
+    "company": "logisticspro",
+    "start_date": "2024-03-10",
+    "end_date": "2026-03-10",
+    "total_contract_value": 1059129.31,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 847303.45
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 211825.86
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-018",
+    "customer": "Melton, Henry and Joyce",
+    "company": "logisticspro",
+    "start_date": "2025-04-25",
+    "end_date": "2028-04-24",
+    "total_contract_value": 913143.48,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 730514.78
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 182628.7
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-LOGI-019",
+    "customer": "Ramirez, Walker and Ray",
+    "company": "logisticspro",
+    "start_date": "2024-06-23",
+    "end_date": "2025-06-23",
+    "total_contract_value": 856609.24,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 685287.39
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 171321.85
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-LOGI-020",
+    "customer": "Fox Group",
+    "company": "logisticspro",
+    "start_date": "2024-01-18",
+    "end_date": "2027-01-17",
+    "total_contract_value": 553601.48,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 442881.18
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 110720.3
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-021",
+    "customer": "Ayers-Johnson",
+    "company": "logisticspro",
+    "start_date": "2025-02-05",
+    "end_date": "2026-02-05",
+    "total_contract_value": 2097447.98,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1677958.38
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 419489.6
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-LOGI-022",
+    "customer": "Long-Parks",
+    "company": "logisticspro",
+    "start_date": "2024-12-18",
+    "end_date": "2027-12-18",
+    "total_contract_value": 3668922.77,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2935138.22
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 733784.55
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-023",
+    "customer": "Bryant Inc",
+    "company": "logisticspro",
+    "start_date": "2025-11-09",
+    "end_date": "2028-11-08",
+    "total_contract_value": 3041079.21,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2432863.37
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 608215.84
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-LOGI-024",
+    "customer": "Holmes, Stewart and Smith",
+    "company": "logisticspro",
+    "start_date": "2024-03-16",
+    "end_date": "2027-03-16",
+    "total_contract_value": 1128454.05,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 902763.24
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 225690.81
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-LOGI-025",
+    "customer": "Clark, Carpenter and Nguyen",
+    "company": "logisticspro",
+    "start_date": "2025-03-07",
+    "end_date": "2027-03-07",
+    "total_contract_value": 3343927.36,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2309683.25
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 577420.81
+      }
+    ]
+  }
+]

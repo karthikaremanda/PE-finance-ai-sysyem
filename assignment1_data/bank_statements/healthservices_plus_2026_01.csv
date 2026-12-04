@@ -1,0 +1,14 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2026-01-01,Beginning Balance,,,5392368.325841241,healthservices_plus,HealthServices Plus,2026-01
+2026-01-02,Customer Payment - Monroe-Carpenter,,297972.92898271955,5690341.25482396,healthservices_plus,HealthServices Plus,2026-01
+2026-01-03,"Vendor Payment - Burns, Hernandez and Ryan",62790.58100924744,,5627550.673814713,healthservices_plus,HealthServices Plus,2026-01
+2026-01-06,Vendor Payment - Cook-Hines,19137.53897828673,,5608413.134836426,healthservices_plus,HealthServices Plus,2026-01
+2026-01-08,Vendor Payment - Gibson-Morris,85841.69095709371,,5522571.443879332,healthservices_plus,HealthServices Plus,2026-01
+2026-01-10,Customer Payment - Pollard and Sons,,489664.2544453292,6012235.698324662,healthservices_plus,HealthServices Plus,2026-01
+2026-01-11,"Customer Payment - Reyes, Chase and Jenkins",,452135.8640057602,6464371.562330422,healthservices_plus,HealthServices Plus,2026-01
+2026-01-11,Vendor Payment - Garner-Thornton,182469.73230372742,,6281901.830026695,healthservices_plus,HealthServices Plus,2026-01
+2026-01-16,Payroll,510416.6666666667,,5771485.163360028,healthservices_plus,HealthServices Plus,2026-01
+2026-01-24,Customer Payment - Hughes-Alvarado,,124723.63466669137,5896208.798026719,healthservices_plus,HealthServices Plus,2026-01
+2026-01-24,"Vendor Payment - Pollard, Simpson and Johnson",104867.55974272179,,5791341.238283997,healthservices_plus,HealthServices Plus,2026-01
+2026-01-25,"Customer Payment - Sanford, Rivera and Garcia",,101362.98618933445,5892704.224473332,healthservices_plus,HealthServices Plus,2026-01
+2026-01-27,Vendor Payment - Garcia-Lozano,126656.09669194483,,5766048.127781387,healthservices_plus,HealthServices Plus,2026-01

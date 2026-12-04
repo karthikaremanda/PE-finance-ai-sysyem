@@ -1,0 +1,20 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-12-01,Beginning Balance,,,17733810.477822497,logisticspro,LogisticsPro,2025-12
+2025-12-02,Vendor Payment - Russell-Daniels,185249.82208731954,,17548560.65573518,logisticspro,LogisticsPro,2025-12
+2025-12-04,Customer Payment - Brown-Wall,,74986.26476411775,17623546.9204993,logisticspro,LogisticsPro,2025-12
+2025-12-05,Vendor Payment - Stein-Silva,115726.67910683672,,17507820.241392463,logisticspro,LogisticsPro,2025-12
+2025-12-09,"Vendor Payment - Smith, Gilmore and Johnston",63732.21482739495,,17444088.026565067,logisticspro,LogisticsPro,2025-12
+2025-12-10,Vendor Payment - Smith-Bell,73119.0584799911,,17370968.968085077,logisticspro,LogisticsPro,2025-12
+2025-12-11,Vendor Payment - Castaneda-Ashley,131047.99315664408,,17239920.97492843,logisticspro,LogisticsPro,2025-12
+2025-12-13,Customer Payment - Medina-Navarro,,183044.54372561836,17422965.51865405,logisticspro,LogisticsPro,2025-12
+2025-12-16,Payroll,1166666.6666666667,,16256298.851987382,logisticspro,LogisticsPro,2025-12
+2025-12-19,"Vendor Payment - Hurst, Freeman and Nelson",37028.49555759493,,16219270.356429787,logisticspro,LogisticsPro,2025-12
+2025-12-21,Customer Payment - Johnson-Rogers,,496263.2330176033,16715533.58944739,logisticspro,LogisticsPro,2025-12
+2025-12-23,"Vendor Payment - Yates, Ramsey and Pittman",41328.107547376305,,16674205.481900014,logisticspro,LogisticsPro,2025-12
+2025-12-24,Customer Payment - Hooper PLC,,369559.6882540418,17043765.170154057,logisticspro,LogisticsPro,2025-12
+2025-12-24,Vendor Payment - Meadows PLC,74870.80122481668,,16968894.36892924,logisticspro,LogisticsPro,2025-12
+2025-12-26,"Customer Payment - Alvarado, Miller and Patterson",,52261.948674411404,17021156.31760365,logisticspro,LogisticsPro,2025-12
+2025-12-26,Vendor Payment - White-Green,181905.60491922242,,16839250.71268443,logisticspro,LogisticsPro,2025-12
+2025-12-27,Vendor Payment - Lewis-Murphy,43666.57519212631,,16795584.137492303,logisticspro,LogisticsPro,2025-12
+2025-12-28,Vendor Payment - Ramirez-Bean,188891.2529540438,,16606692.88453826,logisticspro,LogisticsPro,2025-12
+2025-12-30,Vendor Payment - King-Miller,146252.90800971678,,16460439.976528542,logisticspro,LogisticsPro,2025-12

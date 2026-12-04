@@ -1,0 +1,18 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-12-01,Beginning Balance,,,29150545.59107152,retailco,RetailCo,2025-12
+2025-12-02,"Customer Payment - Bentley, Byrd and Orr",,53917.76617814461,29204463.357249666,retailco,RetailCo,2025-12
+2025-12-02,"Vendor Payment - Carroll, Sullivan and Bass",49381.86602285685,,29155081.49122681,retailco,RetailCo,2025-12
+2025-12-03,Vendor Payment - Mitchell-Jordan,13898.95479857179,,29141182.53642824,retailco,RetailCo,2025-12
+2025-12-06,"Vendor Payment - Lawson, Morris and Ramos",180665.23215111467,,28960517.304277126,retailco,RetailCo,2025-12
+2025-12-07,"Vendor Payment - Lewis, Kennedy and Santana",197478.52928516126,,28763038.774991963,retailco,RetailCo,2025-12
+2025-12-08,"Vendor Payment - Jackson, Miller and Robertson",167569.70448389428,,28595469.07050807,retailco,RetailCo,2025-12
+2025-12-10,"Customer Payment - Harvey, Davis and Crane",,265323.2523151828,28860792.322823253,retailco,RetailCo,2025-12
+2025-12-12,Customer Payment - Chambers and Sons,,128409.5307404208,28989201.853563674,retailco,RetailCo,2025-12
+2025-12-16,Customer Payment - Hernandez Inc,,206178.06582472773,29195379.919388402,retailco,RetailCo,2025-12
+2025-12-16,Payroll,2916666.6666666665,,26278713.252721734,retailco,RetailCo,2025-12
+2025-12-18,Customer Payment - Riggs PLC,,70232.64871619802,26348945.90143793,retailco,RetailCo,2025-12
+2025-12-18,Vendor Payment - Gibson Ltd,116885.488241879,,26232060.413196053,retailco,RetailCo,2025-12
+2025-12-20,"Customer Payment - Lee, Horton and Snyder",,285242.0637028414,26517302.476898894,retailco,RetailCo,2025-12
+2025-12-23,Customer Payment - Hernandez Ltd,,409873.0611284238,26927175.538027316,retailco,RetailCo,2025-12
+2025-12-23,Vendor Payment - Stafford Inc,142720.81878973605,,26784454.71923758,retailco,RetailCo,2025-12
+2025-12-30,Vendor Payment - Robinson-Brock,35014.1818707191,,26749440.537366863,retailco,RetailCo,2025-12

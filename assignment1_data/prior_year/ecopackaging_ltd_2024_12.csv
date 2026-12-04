@@ -1,0 +1,37 @@
+account_code,account_name,debit,credit,balance,account_type,company_id,company_name,period
+1000,Cash and Cash Equivalents,9808670.793199558,0.0,9808670.793199558,Asset,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+1100,Accounts Receivable,10081360.175025156,0.0,10081360.175025156,Asset,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+1150,Allowance for Doubtful Accounts,0.0,106007.13015644724,-106007.13015644724,Asset,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+1200,Inventory - Raw Materials,7314911.173065923,0.0,7314911.173065923,Asset,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+1210,Inventory - Work in Process,6100060.352734773,0.0,6100060.352734773,Asset,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+1220,Inventory - Finished Goods,5475044.526253152,0.0,5475044.526253152,Asset,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+1300,Prepaid Expenses,1217669.4583948492,0.0,1217669.4583948492,Asset,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+1400,"Property, Plant & Equipment",24000000.0,0.0,24000000.0,Asset,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+1450,Accumulated Depreciation,0.0,9000000.0,-9000000.0,Asset,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+1500,Intangible Assets,18000000.0,0.0,18000000.0,Asset,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+1550,Accumulated Amortization,0.0,4800000.0,-4800000.0,Asset,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+2000,Accounts Payable,0.0,3179159.917326134,-3179159.917326134,Liability,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+2100,Accrued Expenses,0.0,1239739.5587596172,-1239739.5587596172,Liability,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+2150,Accrued Payroll,0.0,1583894.2573684321,-1583894.2573684321,Liability,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+2200,Deferred Revenue,0.0,0.0,0.0,Liability,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+2300,Current Portion of Long-term Debt,0.0,89565527.08644408,-89565527.08644408,Liability,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+2400,Long-term Debt,0.0,80200507.56330225,-80200507.56330225,Liability,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+3000,Common Stock,0.0,30000000.0,-30000000.0,Equity,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+3100,Retained Earnings,137798742.58779097,0.0,137798742.58779097,Equity,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+4000,Product Sales,0.0,5300356.507822362,-5300356.507822362,Revenue,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+5000,Cost of Goods Sold - Materials,1272085.5618773669,0.0,1272085.5618773669,COGS,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+5100,Cost of Goods Sold - Labor,1272085.5618773669,0.0,1272085.5618773669,COGS,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+5200,Cost of Goods Sold - Overhead,1272085.5618773669,0.0,1272085.5618773669,COGS,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+6000,Salaries and Wages,519434.9377665915,0.0,519434.9377665915,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+6100,Employee Benefits,118727.98577522092,0.0,118727.98577522092,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+6200,Rent,74204.99110951308,0.0,74204.99110951308,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+6300,Utilities,58215.32991507417,0.0,58215.32991507417,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+6400,Insurance,42457.46088078973,0.0,42457.46088078973,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+6500,Professional Fees,18411.287820299858,0.0,18411.287820299858,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+7000,Sales and Marketing,118727.98577522092,0.0,118727.98577522092,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+7100,Advertising,48221.18240040486,0.0,48221.18240040486,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+7200,Travel and Entertainment,71689.45880027594,0.0,71689.45880027594,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+8000,Research and Development,178091.97866283136,0.0,178091.97866283136,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+9000,Depreciation Expense,44522.99466570784,0.0,44522.99466570784,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+9100,Amortization Expense,44522.99466570784,0.0,44522.99466570784,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12
+9500,Interest Expense,25247.68084519991,0.0,25247.68084519991,Operating Expense,ecopackaging_ltd,EcoPackaging Ltd,2024-12

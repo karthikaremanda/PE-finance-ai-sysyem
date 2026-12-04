@@ -1,0 +1,552 @@
+[
+  {
+    "contract_id": "CNTR-2025-TECH-001",
+    "customer": "Jackson-Edwards",
+    "company": "techforge_saas",
+    "start_date": "2025-02-23",
+    "end_date": "2026-02-23",
+    "total_contract_value": 2027748.02,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1567855.18
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 276680.33,
+        "completion_percentage": 75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-TECH-002",
+    "customer": "Joseph Ltd",
+    "company": "techforge_saas",
+    "start_date": "2024-02-26",
+    "end_date": "2026-02-25",
+    "total_contract_value": 1832795.5,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1427051.76
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 251832.66,
+        "completion_percentage": 75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-TECH-003",
+    "customer": "Hill-Ward",
+    "company": "techforge_saas",
+    "start_date": "2024-05-18",
+    "end_date": "2027-05-18",
+    "total_contract_value": 280689.11,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 238585.74
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 42103.37,
+        "completion_percentage": 100
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-TECH-004",
+    "customer": "Quinn, Humphrey and Ford",
+    "company": "techforge_saas",
+    "start_date": "2024-03-20",
+    "end_date": "2026-03-20",
+    "total_contract_value": 507445.28,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 431328.49
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 76116.79,
+        "completion_percentage": 25
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-TECH-005",
+    "customer": "Hampton-Tucker",
+    "company": "techforge_saas",
+    "start_date": "2024-07-22",
+    "end_date": "2025-07-22",
+    "total_contract_value": 1473237.89,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1252252.21
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 220985.68,
+        "completion_percentage": 86
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-TECH-006",
+    "customer": "Thompson PLC",
+    "company": "techforge_saas",
+    "start_date": "2024-03-14",
+    "end_date": "2025-03-14",
+    "total_contract_value": 1731538.49,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1471807.72
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 259730.77,
+        "completion_percentage": 100
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-TECH-007",
+    "customer": "Wilkinson and Sons",
+    "company": "techforge_saas",
+    "start_date": "2024-08-24",
+    "end_date": "2027-08-24",
+    "total_contract_value": 1296616.09,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1102123.68
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 194492.41,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-008",
+    "customer": "Gonzalez, Gross and Sims",
+    "company": "techforge_saas",
+    "start_date": "2025-04-17",
+    "end_date": "2028-04-16",
+    "total_contract_value": 552455.62,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 469587.28
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 82868.34,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-009",
+    "customer": "Jones, Smith and Hunter",
+    "company": "techforge_saas",
+    "start_date": "2025-09-22",
+    "end_date": "2028-09-21",
+    "total_contract_value": 1111160.5,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 769520.91
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 135797.81,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-TECH-010",
+    "customer": "Hess PLC",
+    "company": "techforge_saas",
+    "start_date": "2024-04-26",
+    "end_date": "2027-04-26",
+    "total_contract_value": 1809118.38,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1537750.62
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 271367.76,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-011",
+    "customer": "Hammond-Lewis",
+    "company": "techforge_saas",
+    "start_date": "2025-06-30",
+    "end_date": "2026-06-30",
+    "total_contract_value": 603512.29,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 512985.45
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 90526.84,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-012",
+    "customer": "Arnold PLC",
+    "company": "techforge_saas",
+    "start_date": "2025-11-15",
+    "end_date": "2027-11-15",
+    "total_contract_value": 660269.96,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 561229.47
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 99040.49,
+        "completion_percentage": 100
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-013",
+    "customer": "Kennedy, Rowe and Diaz",
+    "company": "techforge_saas",
+    "start_date": "2025-03-03",
+    "end_date": "2028-03-02",
+    "total_contract_value": 1952208.35,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1659377.1
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 292831.25,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-014",
+    "customer": "Vance PLC",
+    "company": "techforge_saas",
+    "start_date": "2025-10-10",
+    "end_date": "2026-10-10",
+    "total_contract_value": 1289045.66,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 967809.52
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 170789.92,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-015",
+    "customer": "Vincent, Anderson and Mason",
+    "company": "techforge_saas",
+    "start_date": "2025-09-29",
+    "end_date": "2027-09-29",
+    "total_contract_value": 860708.73,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 731602.42
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 129106.31,
+        "completion_percentage": 100
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-016",
+    "customer": "Sanders PLC",
+    "company": "techforge_saas",
+    "start_date": "2025-10-31",
+    "end_date": "2026-10-31",
+    "total_contract_value": 1435844.33,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1039494.25
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 183440.16,
+        "completion_percentage": 100
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-017",
+    "customer": "Bates PLC",
+    "company": "techforge_saas",
+    "start_date": "2025-07-26",
+    "end_date": "2028-07-25",
+    "total_contract_value": 1417937.59,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1205246.95
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 212690.64,
+        "completion_percentage": 75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-018",
+    "customer": "Martin, Palmer and Griffin",
+    "company": "techforge_saas",
+    "start_date": "2025-04-06",
+    "end_date": "2028-04-05",
+    "total_contract_value": 836792.89,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 711273.96
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 125518.93,
+        "completion_percentage": 100
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-019",
+    "customer": "Knight PLC",
+    "company": "techforge_saas",
+    "start_date": "2025-11-18",
+    "end_date": "2027-11-18",
+    "total_contract_value": 1436785.74,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1221267.88
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 215517.86,
+        "completion_percentage": 25
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-020",
+    "customer": "Brennan, Thomas and Dennis",
+    "company": "techforge_saas",
+    "start_date": "2025-04-08",
+    "end_date": "2028-04-07",
+    "total_contract_value": 524587.57,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 393620.68
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 69462.47,
+        "completion_percentage": 25
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-TECH-021",
+    "customer": "Williams-Juarez",
+    "company": "techforge_saas",
+    "start_date": "2025-08-29",
+    "end_date": "2028-08-28",
+    "total_contract_value": 1198699.29,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1018894.4
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 179804.89,
+        "completion_percentage": 75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-TECH-022",
+    "customer": "Brown LLC",
+    "company": "techforge_saas",
+    "start_date": "2024-06-12",
+    "end_date": "2027-06-12",
+    "total_contract_value": 2191922.7,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1863134.3
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 328788.41,
+        "completion_percentage": 25
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-TECH-023",
+    "customer": "Williams and Sons",
+    "company": "techforge_saas",
+    "start_date": "2024-03-30",
+    "end_date": "2027-03-30",
+    "total_contract_value": 974470.39,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 828299.83
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 146170.56,
+        "completion_percentage": 75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-TECH-024",
+    "customer": "Velez, Ward and Harrison",
+    "company": "techforge_saas",
+    "start_date": "2024-02-21",
+    "end_date": "2026-02-20",
+    "total_contract_value": 1980630.55,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1683535.97
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 297094.58,
+        "completion_percentage": 25
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-TECH-025",
+    "customer": "Keith-Williams",
+    "company": "techforge_saas",
+    "start_date": "2024-08-19",
+    "end_date": "2027-08-19",
+    "total_contract_value": 1636349.2,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Software subscription",
+        "revenue_recognition": "ratable",
+        "value": 1390896.82
+      },
+      {
+        "description": "Implementation services",
+        "revenue_recognition": "milestone",
+        "value": 245452.38,
+        "completion_percentage": 25
+      }
+    ]
+  }
+]

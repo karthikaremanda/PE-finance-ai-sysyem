@@ -1,0 +1,41 @@
+transaction_id,date,selling_entity_id,selling_entity_name,buying_entity_id,buying_entity_name,description,amount,gl_account
+IC-202512-001,2025-12-07,logisticspro,LogisticsPro,precisionmfg_inc,PrecisionMfg Inc,Management Fees,24547.72499024561,7000
+IC-202512-002,2025-12-14,logisticspro,LogisticsPro,precisionmfg_inc,PrecisionMfg Inc,Shared Services,99073.27915296612,6500
+IC-202512-003,2025-12-21,logisticspro,LogisticsPro,techforge_saas,TechForge SaaS,Inventory/Supplies,68606.09729200543,5000
+IC-202512-004,2025-12-13,healthservices_plus,HealthServices Plus,dataanalytics_corp,DataAnalytics Corp,Software Licenses,19204.85597246623,7000
+IC-202512-005,2025-12-17,industrialsupply_co,IndustrialSupply Co,dataanalytics_corp,DataAnalytics Corp,Management Fees,20172.879247132667,7000
+IC-202512-006,2025-12-24,dataanalytics_corp,DataAnalytics Corp,industrialsupply_co,IndustrialSupply Co,Shared Services,79173.7040581411,6500
+IC-202512-007,2025-12-03,dataanalytics_corp,DataAnalytics Corp,precisionmfg_inc,PrecisionMfg Inc,Inventory/Supplies,75252.94831290055,5000
+IC-202512-008,2025-12-16,ecopackaging_ltd,EcoPackaging Ltd,precisionmfg_inc,PrecisionMfg Inc,Software Licenses,22327.730285026842,7000
+IC-202512-009,2025-12-04,precisionmfg_inc,PrecisionMfg Inc,ecopackaging_ltd,EcoPackaging Ltd,Management Fees,36126.511621251324,7000
+IC-202512-010,2025-12-15,dataanalytics_corp,DataAnalytics Corp,ecopackaging_ltd,EcoPackaging Ltd,Shared Services,33526.4856284794,6500
+IC-202512-011,2025-12-27,ecopackaging_ltd,EcoPackaging Ltd,techforge_saas,TechForge SaaS,Inventory/Supplies,58404.93503428106,5000
+IC-202512-012,2025-12-15,healthservices_plus,HealthServices Plus,logisticspro,LogisticsPro,Software Licenses,24635.973865212552,7000
+IC-202512-013,2025-12-05,logisticspro,LogisticsPro,precisionmfg_inc,PrecisionMfg Inc,Management Fees,35403.56423638875,7000
+IC-202512-014,2025-12-15,retailco,RetailCo,precisionmfg_inc,PrecisionMfg Inc,Shared Services,85962.78464696258,6500
+IC-202512-015,2025-12-17,logisticspro,LogisticsPro,dataanalytics_corp,DataAnalytics Corp,Inventory/Supplies,247805.6716700348,5000
+IC-202512-016,2025-12-06,dataanalytics_corp,DataAnalytics Corp,precisionmfg_inc,PrecisionMfg Inc,Software Licenses,10046.14499678813,7000
+IC-202512-017,2025-12-09,precisionmfg_inc,PrecisionMfg Inc,ecopackaging_ltd,EcoPackaging Ltd,Management Fees,11305.827101826744,7000
+IC-202512-018,2025-12-20,ecopackaging_ltd,EcoPackaging Ltd,techforge_saas,TechForge SaaS,Shared Services,91401.86319638768,6500
+IC-202512-019,2025-12-13,precisionmfg_inc,PrecisionMfg Inc,ecopackaging_ltd,EcoPackaging Ltd,Inventory/Supplies,207350.06703088738,5000
+IC-202512-020,2025-12-27,healthservices_plus,HealthServices Plus,dataanalytics_corp,DataAnalytics Corp,Software Licenses,14449.867100130272,7000
+IC-202512-021,2025-12-21,logisticspro,LogisticsPro,dataanalytics_corp,DataAnalytics Corp,Management Fees,28918.853843820405,7000
+IC-202512-022,2025-12-08,retailco,RetailCo,healthservices_plus,HealthServices Plus,Shared Services,86665.36571784099,6500
+IC-202512-023,2025-12-22,industrialsupply_co,IndustrialSupply Co,healthservices_plus,HealthServices Plus,Inventory/Supplies,106912.46035257951,5000
+IC-202512-024,2025-12-13,industrialsupply_co,IndustrialSupply Co,precisionmfg_inc,PrecisionMfg Inc,Software Licenses,12891.521511952928,7000
+IC-202512-025,2025-12-26,ecopackaging_ltd,EcoPackaging Ltd,precisionmfg_inc,PrecisionMfg Inc,Management Fees,21869.1056441636,7000
+IC-202512-026,2025-12-05,precisionmfg_inc,PrecisionMfg Inc,techforge_saas,TechForge SaaS,Shared Services,74927.19307940855,6500
+IC-202512-027,2025-12-10,ecopackaging_ltd,EcoPackaging Ltd,industrialsupply_co,IndustrialSupply Co,Inventory/Supplies,199970.15288729325,5000
+IC-202512-028,2025-12-21,healthservices_plus,HealthServices Plus,logisticspro,LogisticsPro,Software Licenses,22473.971869326902,7000
+IC-202512-029,2025-12-04,dataanalytics_corp,DataAnalytics Corp,healthservices_plus,HealthServices Plus,Management Fees,31358.69890191055,7000
+IC-202512-030,2025-12-22,ecopackaging_ltd,EcoPackaging Ltd,industrialsupply_co,IndustrialSupply Co,Shared Services,47453.38825381266,6500
+IC-202512-031,2025-12-04,ecopackaging_ltd,EcoPackaging Ltd,logisticspro,LogisticsPro,Inventory/Supplies,168057.10859063195,5000
+IC-202512-032,2025-12-02,logisticspro,LogisticsPro,precisionmfg_inc,PrecisionMfg Inc,Software Licenses,5548.406199453153,7000
+IC-202512-033,2025-12-11,logisticspro,LogisticsPro,industrialsupply_co,IndustrialSupply Co,Management Fees,11791.138020186729,7000
+IC-202512-034,2025-12-09,dataanalytics_corp,DataAnalytics Corp,techforge_saas,TechForge SaaS,Shared Services,67679.10737467854,6500
+IC-202512-035,2025-12-14,ecopackaging_ltd,EcoPackaging Ltd,industrialsupply_co,IndustrialSupply Co,Inventory/Supplies,245490.42359807357,5000
+IC-202512-036,2025-12-11,techforge_saas,TechForge SaaS,dataanalytics_corp,DataAnalytics Corp,Software Licenses,14757.02394384813,7000
+IC-202512-037,2025-12-14,healthservices_plus,HealthServices Plus,retailco,RetailCo,Management Fees,45536.14689234725,7000
+IC-202512-038,2025-12-03,ecopackaging_ltd,EcoPackaging Ltd,precisionmfg_inc,PrecisionMfg Inc,Shared Services,63312.60858780682,6500
+IC-202512-039,2025-12-15,precisionmfg_inc,PrecisionMfg Inc,techforge_saas,TechForge SaaS,Inventory/Supplies,88924.76734097439,5000
+IC-202512-040,2025-12-16,techforge_saas,TechForge SaaS,precisionmfg_inc,PrecisionMfg Inc,Software Licenses,13880.874984044058,7000

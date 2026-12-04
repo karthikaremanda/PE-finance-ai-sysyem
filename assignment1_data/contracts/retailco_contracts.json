@@ -1,0 +1,527 @@
+[
+  {
+    "contract_id": "CNTR-2025-RETA-001",
+    "customer": "Mills PLC",
+    "company": "retailco",
+    "start_date": "2025-01-21",
+    "end_date": "2027-01-21",
+    "total_contract_value": 6351303.72,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 5081042.98
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1270260.74
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-002",
+    "customer": "Barnes, Hernandez and Davis",
+    "company": "retailco",
+    "start_date": "2025-12-11",
+    "end_date": "2028-12-10",
+    "total_contract_value": 4580614.67,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3664491.74
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 916122.93
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-RETA-003",
+    "customer": "Valenzuela-Greene",
+    "company": "retailco",
+    "start_date": "2024-07-21",
+    "end_date": "2025-07-21",
+    "total_contract_value": 8595896.2,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 6876716.96
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1719179.24
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-004",
+    "customer": "Gordon, Wilson and Olson",
+    "company": "retailco",
+    "start_date": "2025-01-18",
+    "end_date": "2027-01-18",
+    "total_contract_value": 8510753.02,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 6808602.42
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1702150.6
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-RETA-005",
+    "customer": "Winters PLC",
+    "company": "retailco",
+    "start_date": "2024-09-14",
+    "end_date": "2027-09-14",
+    "total_contract_value": 6400061.62,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 5120049.3
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1280012.32
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-RETA-006",
+    "customer": "Prince Ltd",
+    "company": "retailco",
+    "start_date": "2024-11-21",
+    "end_date": "2025-11-21",
+    "total_contract_value": 8059878.8,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 6447903.04
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1611975.76
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-RETA-007",
+    "customer": "Reynolds, Fisher and Golden",
+    "company": "retailco",
+    "start_date": "2024-03-24",
+    "end_date": "2027-03-24",
+    "total_contract_value": 2126333.43,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1701066.74
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 425266.69
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-008",
+    "customer": "Moreno, Perez and Lang",
+    "company": "retailco",
+    "start_date": "2025-02-24",
+    "end_date": "2026-02-24",
+    "total_contract_value": 7145667.76,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 5716534.21
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1429133.55
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-009",
+    "customer": "Bell-Ballard",
+    "company": "retailco",
+    "start_date": "2025-10-01",
+    "end_date": "2027-10-01",
+    "total_contract_value": 8429513.09,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 5905394.02
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1476348.5
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-RETA-010",
+    "customer": "Johnston, Coleman and Scott",
+    "company": "retailco",
+    "start_date": "2024-01-31",
+    "end_date": "2027-01-30",
+    "total_contract_value": 4654772.2,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3723817.76
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 930954.44
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-RETA-011",
+    "customer": "Kent Inc",
+    "company": "retailco",
+    "start_date": "2024-06-14",
+    "end_date": "2026-06-14",
+    "total_contract_value": 2027726.42,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1622181.14
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 405545.28
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-012",
+    "customer": "George-Stephens",
+    "company": "retailco",
+    "start_date": "2025-06-28",
+    "end_date": "2027-06-28",
+    "total_contract_value": 3822746.12,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3058196.9
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 764549.22
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-013",
+    "customer": "Lopez-Fletcher",
+    "company": "retailco",
+    "start_date": "2025-09-28",
+    "end_date": "2028-09-27",
+    "total_contract_value": 9266459.3,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 7413167.44
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1853291.86
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-014",
+    "customer": "Lane Inc",
+    "company": "retailco",
+    "start_date": "2025-10-22",
+    "end_date": "2027-10-22",
+    "total_contract_value": 1211302.94,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 837394.6
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 209348.65
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-RETA-015",
+    "customer": "Smith, Pena and Watts",
+    "company": "retailco",
+    "start_date": "2024-01-08",
+    "end_date": "2026-01-07",
+    "total_contract_value": 8456711.9,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 6765369.52
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1691342.38
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-016",
+    "customer": "Ortiz-Rodriguez",
+    "company": "retailco",
+    "start_date": "2025-05-31",
+    "end_date": "2028-05-30",
+    "total_contract_value": 8681513.12,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 6945210.5
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1736302.62
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-RETA-017",
+    "customer": "Pearson-King",
+    "company": "retailco",
+    "start_date": "2024-12-04",
+    "end_date": "2026-12-04",
+    "total_contract_value": 3042779.08,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2238732.63
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 559683.16
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-018",
+    "customer": "Henderson, Diaz and Hill",
+    "company": "retailco",
+    "start_date": "2025-11-25",
+    "end_date": "2028-11-24",
+    "total_contract_value": 2754804.36,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2203843.49
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 550960.87
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-019",
+    "customer": "Sanders, Harris and Arnold",
+    "company": "retailco",
+    "start_date": "2025-09-14",
+    "end_date": "2027-09-14",
+    "total_contract_value": 8597567.27,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 6878053.82
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1719513.45
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-020",
+    "customer": "Olson, Wood and Peters",
+    "company": "retailco",
+    "start_date": "2025-05-09",
+    "end_date": "2027-05-09",
+    "total_contract_value": 8290572.65,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 6632458.12
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1658114.53
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-021",
+    "customer": "Hinton-Lane",
+    "company": "retailco",
+    "start_date": "2025-01-02",
+    "end_date": "2026-01-02",
+    "total_contract_value": 8597311.88,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 6877849.5
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1719462.38
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-RETA-022",
+    "customer": "Sanders, Taylor and Shields",
+    "company": "retailco",
+    "start_date": "2024-05-23",
+    "end_date": "2025-05-23",
+    "total_contract_value": 9351263.66,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 7481010.93
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1870252.73
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-023",
+    "customer": "Adkins Group",
+    "company": "retailco",
+    "start_date": "2025-11-26",
+    "end_date": "2026-11-26",
+    "total_contract_value": 2011967.24,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1609573.79
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 402393.45
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-024",
+    "customer": "Avery, Garcia and Romero",
+    "company": "retailco",
+    "start_date": "2025-01-11",
+    "end_date": "2027-01-11",
+    "total_contract_value": 6925337.4,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 5540269.92
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1385067.48
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-RETA-025",
+    "customer": "Owen-Mendez",
+    "company": "retailco",
+    "start_date": "2025-12-22",
+    "end_date": "2027-12-22",
+    "total_contract_value": 2191527.03,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1753221.62
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 438305.41
+      }
+    ]
+  }
+]

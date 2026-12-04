@@ -1,0 +1,1009 @@
+company_id,company_name,accrual_type,gl_account,frequency,amount,last_booked_date
+techforge_saas,TechForge SaaS,Rent Expense,6200,monthly,187500.0,2025-10-31
+techforge_saas,TechForge SaaS,Utilities,6300,monthly,75000.0,2025-12-31
+techforge_saas,TechForge SaaS,Insurance,6400,quarterly,450000.0,2025-12-31
+techforge_saas,TechForge SaaS,Professional Fees,6500,monthly,112500.0,2025-12-31
+techforge_saas,TechForge SaaS,Bonus Accrual,6000,annual,2250000.0,2025-12-31
+techforge_saas,TechForge SaaS,"Travel Expense Accrual - Fisher, Wilson and Brown",7200,monthly,33011.13760198266,2025-07-07
+techforge_saas,TechForge SaaS,Contractor Fees Accrual - Strickland-Palmer,6500,monthly,61017.560565838095,2025-05-23
+techforge_saas,TechForge SaaS,Equipment Maintenance - Hayes and Sons,6300,quarterly,25366.21998357574,2025-03-05
+techforge_saas,TechForge SaaS,"Commission Accrual - Williams, Logan and Camacho",6000,monthly,14535.195952508338,2025-02-20
+techforge_saas,TechForge SaaS,"Server Hosting Accrual - Turner, Schneider and Johnson",6300,monthly,7630.705874887176,2025-02-25
+techforge_saas,TechForge SaaS,Equipment Maintenance - Boone-Simmons,6300,quarterly,34258.10571553607,2025-12-10
+techforge_saas,TechForge SaaS,Commission Accrual - Henry Group,6000,monthly,39692.48584394158,2025-10-03
+techforge_saas,TechForge SaaS,Audit Fees Accrual - Lam LLC,6500,annual,18468.897405801883,2025-04-05
+techforge_saas,TechForge SaaS,"Property Tax Accrual - Hernandez, Martinez and Weber",6300,annual,32127.489122595125,2025-12-19
+techforge_saas,TechForge SaaS,"Consulting Fees Accrual - Kelley, Nguyen and Vang",6500,monthly,17902.502487658174,2025-08-09
+techforge_saas,TechForge SaaS,"Software License Accrual - Phillips, Wagner and Jordan",6300,monthly,60397.88375443684,2025-12-23
+techforge_saas,TechForge SaaS,"Property Tax Accrual - Wilson, Pena and Rich",6300,annual,64036.350000279,2025-01-19
+techforge_saas,TechForge SaaS,"Travel Expense Accrual - Le, Lewis and Hayes",7200,monthly,49461.76037630585,2025-03-17
+techforge_saas,TechForge SaaS,Interest Expense Accrual - Gutierrez Group,9500,monthly,68106.42748802804,2025-06-08
+techforge_saas,TechForge SaaS,Property Tax Accrual - Perry-Davis,6300,annual,21458.4622410791,2025-12-16
+techforge_saas,TechForge SaaS,Software License Accrual - Edwards-Scott,6300,monthly,38352.33915506724,2025-01-13
+techforge_saas,TechForge SaaS,Equipment Maintenance - Mcdaniel Group,6300,quarterly,65831.21136633832,2025-10-02
+techforge_saas,TechForge SaaS,Software License Accrual - Davis Inc,6300,monthly,14202.026873581684,2025-08-18
+techforge_saas,TechForge SaaS,Commission Accrual - Reynolds Ltd,6000,monthly,64549.70667981364,2025-09-23
+techforge_saas,TechForge SaaS,"Legal Fees Accrual - Watson, Anderson and Brown",6500,monthly,51441.685127153316,2025-11-26
+techforge_saas,TechForge SaaS,"Property Tax Accrual - Hoffman, Santiago and Jenkins",6300,annual,25555.860593799967,2025-12-03
+techforge_saas,TechForge SaaS,"Warranty Provision - Pugh, Henderson and Moon",5200,annual,65126.03578430561,2025-03-26
+techforge_saas,TechForge SaaS,Marketing Campaign Accrual - Schmitt PLC,7000,quarterly,52388.998109399174,2025-07-27
+techforge_saas,TechForge SaaS,Contractor Fees Accrual - Bell-Lane,6500,monthly,65826.678452154,2025-06-27
+techforge_saas,TechForge SaaS,Commission Accrual - Moore Group,6000,monthly,13132.69186982975,2025-01-08
+techforge_saas,TechForge SaaS,Contractor Fees Accrual - Boone LLC,6500,monthly,49837.15256100464,2025-03-27
+techforge_saas,TechForge SaaS,"Property Tax Accrual - Richardson, Farmer and Andrews",6300,annual,15781.165515140643,2025-08-07
+techforge_saas,TechForge SaaS,Warranty Provision - Bruce-Villegas,5200,annual,72112.3930355731,2025-06-07
+techforge_saas,TechForge SaaS,"Server Hosting Accrual - Austin, Day and Johnson",6300,monthly,17610.62111325449,2025-11-11
+techforge_saas,TechForge SaaS,"Freight/Shipping Accrual - Gallegos, Adams and White",5200,monthly,42859.8112543551,2025-02-04
+techforge_saas,TechForge SaaS,"Marketing Campaign Accrual - Farmer, Dorsey and Bell",7000,quarterly,40166.84674237691,2025-01-03
+techforge_saas,TechForge SaaS,Marketing Campaign Accrual - Kane PLC,7000,quarterly,73663.46381870168,2025-03-20
+techforge_saas,TechForge SaaS,"Consulting Fees Accrual - Morales, Thomas and Schultz",6500,monthly,32408.441107856757,2025-01-24
+techforge_saas,TechForge SaaS,Software License Accrual - Davis PLC,6300,monthly,11772.070740205107,2025-02-22
+techforge_saas,TechForge SaaS,Consulting Fees Accrual - Bennett Group,6500,monthly,26985.18449152086,2025-06-27
+techforge_saas,TechForge SaaS,Audit Fees Accrual - Moore-Collins,6500,annual,48735.53840709058,2025-08-15
+techforge_saas,TechForge SaaS,Property Tax Accrual - Frank-Bradley,6300,annual,48611.01957687473,2025-09-02
+techforge_saas,TechForge SaaS,Contractor Fees Accrual - Ware and Sons,6500,monthly,73403.28467458433,2025-04-17
+techforge_saas,TechForge SaaS,Equipment Maintenance - Webster Inc,6300,quarterly,73274.24082161146,2025-12-14
+techforge_saas,TechForge SaaS,"Interest Expense Accrual - Miller, Ramos and Coleman",9500,monthly,15976.241153394785,2025-02-22
+techforge_saas,TechForge SaaS,"Commission Accrual - Ramos, Nelson and Fischer",6000,monthly,66443.91715429978,2025-09-06
+techforge_saas,TechForge SaaS,Consulting Fees Accrual - Reed Inc,6500,monthly,73770.19228986501,2025-06-02
+techforge_saas,TechForge SaaS,Legal Fees Accrual - Gregory-Watkins,6500,monthly,35902.7462527094,2025-09-24
+techforge_saas,TechForge SaaS,"Consulting Fees Accrual - Estrada, Williams and Foster",6500,monthly,33329.12784698314,2025-05-21
+techforge_saas,TechForge SaaS,"Travel Expense Accrual - Brown, Harris and Dougherty",7200,monthly,17694.525607099997,2025-02-26
+techforge_saas,TechForge SaaS,Legal Fees Accrual - Duran LLC,6500,monthly,13537.02440026804,2025-10-23
+techforge_saas,TechForge SaaS,Audit Fees Accrual - Wilson-Jimenez,6500,annual,70071.21534304564,2025-07-02
+techforge_saas,TechForge SaaS,Consulting Fees Accrual - Thompson-James,6500,monthly,46218.5707479677,2025-07-25
+techforge_saas,TechForge SaaS,"Marketing Campaign Accrual - Hall, Hansen and Barnett",7000,quarterly,22246.733964229094,2025-03-09
+techforge_saas,TechForge SaaS,Marketing Campaign Accrual - Jones-Hensley,7000,quarterly,18302.250078750556,2025-05-10
+techforge_saas,TechForge SaaS,Interest Expense Accrual - Graham Group,9500,monthly,11260.126624376895,2025-11-04
+techforge_saas,TechForge SaaS,Travel Expense Accrual - Atkins PLC,7200,monthly,63876.40805020369,2025-06-02
+techforge_saas,TechForge SaaS,Commission Accrual - Berry-Mckinney,6000,monthly,57390.466731607194,2025-11-14
+techforge_saas,TechForge SaaS,Legal Fees Accrual - Roberts-Sullivan,6500,monthly,55337.07970007064,2025-01-01
+techforge_saas,TechForge SaaS,Legal Fees Accrual - Jackson-Meza,6500,monthly,12238.772879718432,2025-04-18
+techforge_saas,TechForge SaaS,Warranty Provision - Collier-Gillespie,5200,annual,30456.27585993734,2025-01-10
+techforge_saas,TechForge SaaS,Interest Expense Accrual - Kim Inc,9500,monthly,57143.254941596104,2025-12-06
+techforge_saas,TechForge SaaS,Consulting Fees Accrual - Graham Group,6500,monthly,20331.894860233067,2025-07-18
+techforge_saas,TechForge SaaS,"Freight/Shipping Accrual - Miller, Harrell and Reese",5200,monthly,23308.600487379324,2025-01-13
+techforge_saas,TechForge SaaS,Contractor Fees Accrual - Cook and Sons,6500,monthly,60921.12714215685,2025-01-05
+techforge_saas,TechForge SaaS,Warranty Provision - Dixon Inc,5200,annual,51885.55761668001,2025-10-17
+techforge_saas,TechForge SaaS,"Audit Fees Accrual - Hicks, Bullock and Bailey",6500,annual,65455.04184701016,2025-03-26
+techforge_saas,TechForge SaaS,"Audit Fees Accrual - Mullen, Brewer and Hernandez",6500,annual,36577.26901721927,2025-03-07
+techforge_saas,TechForge SaaS,Contractor Fees Accrual - Thomas and Sons,6500,monthly,26601.62236777198,2025-07-08
+techforge_saas,TechForge SaaS,Travel Expense Accrual - Morrison Ltd,7200,monthly,21463.098028698074,2025-01-04
+techforge_saas,TechForge SaaS,Consulting Fees Accrual - Thompson Ltd,6500,monthly,32153.27771268081,2025-02-11
+techforge_saas,TechForge SaaS,Equipment Maintenance - Marshall-Elliott,6300,quarterly,54079.00477271222,2025-09-27
+techforge_saas,TechForge SaaS,"Server Hosting Accrual - Cole, Glass and Cunningham",6300,monthly,71725.51138681361,2025-08-19
+techforge_saas,TechForge SaaS,"Travel Expense Accrual - Downs, Morris and Maddox",7200,monthly,27784.80588026079,2025-08-27
+techforge_saas,TechForge SaaS,Travel Expense Accrual - Hernandez-Jones,7200,monthly,74422.10521125878,2025-06-17
+techforge_saas,TechForge SaaS,Legal Fees Accrual - Welch-Hogan,6500,monthly,20391.67447613853,2025-07-19
+techforge_saas,TechForge SaaS,"Travel Expense Accrual - Brown, Romero and Collins",7200,monthly,43332.90685435042,2025-07-03
+techforge_saas,TechForge SaaS,Consulting Fees Accrual - Johnson-Wood,6500,monthly,30601.76522473718,2025-06-11
+techforge_saas,TechForge SaaS,Software License Accrual - Jones-Lin,6300,monthly,61310.42725498366,2025-03-09
+techforge_saas,TechForge SaaS,Freight/Shipping Accrual - Gilbert PLC,5200,monthly,11359.550160168408,2025-02-23
+techforge_saas,TechForge SaaS,Freight/Shipping Accrual - Ford-Spencer,5200,monthly,24987.216833362796,2025-07-25
+techforge_saas,TechForge SaaS,"Consulting Fees Accrual - Huang, Cole and Pacheco",6500,monthly,69001.2903137354,2025-03-24
+techforge_saas,TechForge SaaS,"Commission Accrual - Lopez, Jacobs and Mason",6000,monthly,12574.029402789494,2025-12-02
+techforge_saas,TechForge SaaS,Property Tax Accrual - Hayes LLC,6300,annual,57963.12590909506,2025-01-20
+techforge_saas,TechForge SaaS,"Marketing Campaign Accrual - Miller, Lucas and Williams",7000,quarterly,42554.949566383424,2025-05-01
+techforge_saas,TechForge SaaS,"Property Tax Accrual - Kim, Gonzales and Mills",6300,annual,37702.511046796906,2025-05-21
+techforge_saas,TechForge SaaS,Server Hosting Accrual - Cox LLC,6300,monthly,35105.064098488016,2025-06-08
+techforge_saas,TechForge SaaS,Freight/Shipping Accrual - Ortiz-Morgan,5200,monthly,40214.35753057549,2025-01-04
+techforge_saas,TechForge SaaS,"Freight/Shipping Accrual - Williams, Mccoy and Cook",5200,monthly,39550.67754559705,2025-01-25
+techforge_saas,TechForge SaaS,Warranty Provision - Davis-Gregory,5200,annual,67033.63366336792,2025-12-21
+techforge_saas,TechForge SaaS,Commission Accrual - King-York,6000,monthly,39639.222579740046,2025-02-14
+techforge_saas,TechForge SaaS,"Equipment Maintenance - Marks, Cook and Aguilar",6300,quarterly,31774.097764944698,2025-07-19
+techforge_saas,TechForge SaaS,Audit Fees Accrual - Rangel LLC,6500,annual,15689.115925446085,2025-01-05
+techforge_saas,TechForge SaaS,"Server Hosting Accrual - Hale, Myers and Larson",6300,monthly,60496.39000854776,2025-09-20
+techforge_saas,TechForge SaaS,Legal Fees Accrual - Collins Group,6500,monthly,14848.844816337123,2025-05-26
+techforge_saas,TechForge SaaS,"Travel Expense Accrual - Conner, Li and Santiago",7200,monthly,60260.408329867765,2025-06-13
+techforge_saas,TechForge SaaS,"Legal Fees Accrual - Osborn, Gaines and Davis",6500,monthly,6586.56506050996,2025-10-13
+techforge_saas,TechForge SaaS,"Commission Accrual - Henderson, Cox and Cox",6000,monthly,22340.448800074475,2025-11-26
+techforge_saas,TechForge SaaS,Legal Fees Accrual - Bean LLC,6500,monthly,6820.882762568089,2025-07-27
+techforge_saas,TechForge SaaS,Interest Expense Accrual - Lee-Cooke,9500,monthly,54049.38185632551,2025-02-23
+techforge_saas,TechForge SaaS,Freight/Shipping Accrual - Jones Inc,5200,monthly,11493.63093044681,2025-07-06
+techforge_saas,TechForge SaaS,"Commission Accrual - Wise, Conley and Stephenson",6000,monthly,37789.12650596693,2025-10-03
+techforge_saas,TechForge SaaS,Property Tax Accrual - Stanley PLC,6300,annual,17431.14603772762,2025-02-01
+techforge_saas,TechForge SaaS,Interest Expense Accrual - Harper and Sons,9500,monthly,41591.55161404884,2025-07-03
+techforge_saas,TechForge SaaS,Freight/Shipping Accrual - White Ltd,5200,monthly,48312.13332436977,2025-02-11
+techforge_saas,TechForge SaaS,"Commission Accrual - Lamb, Martin and Kim",6000,monthly,62198.091280488065,2025-04-06
+techforge_saas,TechForge SaaS,Commission Accrual - Diaz-Ball,6000,monthly,47865.723152317914,2025-10-02
+techforge_saas,TechForge SaaS,Consulting Fees Accrual - Bishop-Goodwin,6500,monthly,61774.85434767205,2025-12-17
+techforge_saas,TechForge SaaS,Legal Fees Accrual - Young-Allen,6500,monthly,17764.034058538644,2025-10-19
+techforge_saas,TechForge SaaS,Server Hosting Accrual - Mckee-Lee,6300,monthly,46567.365773312486,2025-09-15
+techforge_saas,TechForge SaaS,"Consulting Fees Accrual - Valentine, Joyce and Murray",6500,monthly,62459.83269644846,2025-01-14
+techforge_saas,TechForge SaaS,Warranty Provision - Strickland-Shaw,5200,annual,60816.8839098269,2025-02-04
+techforge_saas,TechForge SaaS,Audit Fees Accrual - Burch-Montoya,6500,annual,66712.48269776927,2025-09-23
+techforge_saas,TechForge SaaS,"Server Hosting Accrual - Taylor, Wright and Davidson",6300,monthly,5556.088053805616,2025-10-01
+techforge_saas,TechForge SaaS,Warranty Provision - Spencer-Garcia,5200,annual,7721.535818105223,2025-05-16
+techforge_saas,TechForge SaaS,"Warranty Provision - Rosales, Mitchell and Hines",5200,annual,9953.823397383208,2025-09-13
+techforge_saas,TechForge SaaS,Contractor Fees Accrual - Cole-Palmer,6500,monthly,14235.381640514854,2025-08-01
+techforge_saas,TechForge SaaS,Legal Fees Accrual - Davis-Lozano,6500,monthly,20251.430514427797,2025-09-02
+techforge_saas,TechForge SaaS,Interest Expense Accrual - Wilkerson-Arias,9500,monthly,21245.482098544988,2025-08-09
+techforge_saas,TechForge SaaS,Software License Accrual - Brown-Shaw,6300,monthly,69731.74363705142,2025-05-18
+techforge_saas,TechForge SaaS,Consulting Fees Accrual - Hughes Inc,6500,monthly,18412.849360496297,2025-11-21
+techforge_saas,TechForge SaaS,Marketing Campaign Accrual - Walker-Flores,7000,quarterly,35368.70791032247,2025-08-10
+techforge_saas,TechForge SaaS,Equipment Maintenance - Combs Ltd,6300,quarterly,66208.73517488228,2025-10-16
+techforge_saas,TechForge SaaS,Software License Accrual - Moody-Taylor,6300,monthly,69049.85201698038,2025-02-17
+techforge_saas,TechForge SaaS,Interest Expense Accrual - Lowery-Kennedy,9500,monthly,67179.35930294868,2025-04-18
+techforge_saas,TechForge SaaS,Warranty Provision - Blake Group,5200,annual,56327.35354116451,2025-08-15
+precisionmfg_inc,PrecisionMfg Inc,Rent Expense,6200,monthly,500000.0,2025-12-31
+precisionmfg_inc,PrecisionMfg Inc,Utilities,6300,monthly,200000.0,2025-12-31
+precisionmfg_inc,PrecisionMfg Inc,Insurance,6400,quarterly,1200000.0,2025-12-31
+precisionmfg_inc,PrecisionMfg Inc,Professional Fees,6500,monthly,300000.0,2025-12-31
+precisionmfg_inc,PrecisionMfg Inc,Bonus Accrual,6000,annual,6000000.0,2025-12-31
+precisionmfg_inc,PrecisionMfg Inc,Warranty Provision - Gilbert-Bullock,5200,annual,20357.266213186995,2025-11-15
+precisionmfg_inc,PrecisionMfg Inc,Server Hosting Accrual - Scott and Sons,6300,monthly,53125.922499588996,2025-03-26
+precisionmfg_inc,PrecisionMfg Inc,"Software License Accrual - Bentley, Lynch and Henderson",6300,monthly,102603.04391768813,2025-10-26
+precisionmfg_inc,PrecisionMfg Inc,Consulting Fees Accrual - Young-Martinez,6500,monthly,192694.6391061376,2025-02-21
+precisionmfg_inc,PrecisionMfg Inc,Property Tax Accrual - Barnes PLC,6300,annual,76813.47574496202,2025-10-19
+precisionmfg_inc,PrecisionMfg Inc,Legal Fees Accrual - Brown-Copeland,6500,monthly,66854.08081720151,2025-12-17
+precisionmfg_inc,PrecisionMfg Inc,Contractor Fees Accrual - Carlson-Smith,6500,monthly,74951.31796427905,2025-11-17
+precisionmfg_inc,PrecisionMfg Inc,"Commission Accrual - Andrews, Higgins and Carter",6000,monthly,168258.1045405456,2025-08-20
+precisionmfg_inc,PrecisionMfg Inc,Software License Accrual - Mendez and Sons,6300,monthly,188788.54128914306,2025-07-14
+precisionmfg_inc,PrecisionMfg Inc,"Consulting Fees Accrual - Butler, Beck and Miller",6500,monthly,113473.13525504239,2025-08-22
+precisionmfg_inc,PrecisionMfg Inc,Consulting Fees Accrual - Jones-Fox,6500,monthly,94731.55356749932,2025-09-10
+precisionmfg_inc,PrecisionMfg Inc,"Travel Expense Accrual - Hartman, Romero and Smith",7200,monthly,138013.68365897707,2025-10-08
+precisionmfg_inc,PrecisionMfg Inc,Equipment Maintenance - Williams-Hughes,6300,quarterly,98198.75030090408,2025-06-16
+precisionmfg_inc,PrecisionMfg Inc,Software License Accrual - King-Smith,6300,monthly,45419.76292225517,2025-09-14
+precisionmfg_inc,PrecisionMfg Inc,Warranty Provision - Cooper Ltd,5200,annual,31440.205564888067,2025-07-01
+precisionmfg_inc,PrecisionMfg Inc,"Freight/Shipping Accrual - Fuller, Ingram and Moss",5200,monthly,15104.854268537707,2025-04-03
+precisionmfg_inc,PrecisionMfg Inc,Software License Accrual - Anderson-Bell,6300,monthly,110957.7980330121,2025-10-11
+precisionmfg_inc,PrecisionMfg Inc,Audit Fees Accrual - Li-Thompson,6500,annual,91149.95861846521,2025-01-12
+precisionmfg_inc,PrecisionMfg Inc,"Freight/Shipping Accrual - Marshall, Dominguez and Welch",5200,monthly,109759.37464662307,2025-08-02
+precisionmfg_inc,PrecisionMfg Inc,Server Hosting Accrual - Brown Group,6300,monthly,33455.474503967474,2025-12-16
+precisionmfg_inc,PrecisionMfg Inc,Software License Accrual - Carter Inc,6300,monthly,20218.573193701803,2025-10-09
+precisionmfg_inc,PrecisionMfg Inc,Commission Accrual - Blackwell LLC,6000,monthly,56047.20207598484,2025-07-17
+precisionmfg_inc,PrecisionMfg Inc,Consulting Fees Accrual - Robertson-Hays,6500,monthly,36289.95816875611,2025-02-20
+precisionmfg_inc,PrecisionMfg Inc,"Software License Accrual - Kennedy, Johnson and Lucas",6300,monthly,148342.1230938716,2025-03-23
+precisionmfg_inc,PrecisionMfg Inc,Server Hosting Accrual - Kelly-Norman,6300,monthly,143164.48283383143,2025-04-14
+precisionmfg_inc,PrecisionMfg Inc,"Property Tax Accrual - Rivera, Martinez and Richardson",6300,annual,74911.81141121434,2025-06-13
+precisionmfg_inc,PrecisionMfg Inc,Software License Accrual - Paul-Kline,6300,monthly,32682.392154257388,2025-12-20
+precisionmfg_inc,PrecisionMfg Inc,Warranty Provision - Morgan-Lopez,5200,annual,126685.30347562843,2025-05-19
+precisionmfg_inc,PrecisionMfg Inc,"Contractor Fees Accrual - Jimenez, Glass and Stone",6500,monthly,99952.77528125409,2025-03-06
+precisionmfg_inc,PrecisionMfg Inc,Software License Accrual - Acosta Inc,6300,monthly,175233.44011431254,2025-11-05
+precisionmfg_inc,PrecisionMfg Inc,Commission Accrual - Morrison-Short,6000,monthly,171034.0502803999,2025-11-15
+precisionmfg_inc,PrecisionMfg Inc,"Property Tax Accrual - Carter, Garcia and Murphy",6300,annual,41444.957186094565,2025-07-21
+precisionmfg_inc,PrecisionMfg Inc,Marketing Campaign Accrual - Parker-Morrison,7000,quarterly,32630.24181657609,2025-03-06
+precisionmfg_inc,PrecisionMfg Inc,Legal Fees Accrual - Jackson-Wallace,6500,monthly,108434.6613875366,2025-08-21
+precisionmfg_inc,PrecisionMfg Inc,Interest Expense Accrual - Williams-Berg,9500,monthly,116351.48565339825,2025-08-10
+precisionmfg_inc,PrecisionMfg Inc,Contractor Fees Accrual - Mendez-Graham,6500,monthly,150361.26682702676,2025-07-14
+precisionmfg_inc,PrecisionMfg Inc,"Commission Accrual - Whitney, Gould and Jones",6000,monthly,146656.58810940807,2025-12-06
+precisionmfg_inc,PrecisionMfg Inc,"Server Hosting Accrual - Sullivan, Palmer and Brady",6300,monthly,27615.81405395128,2025-02-09
+precisionmfg_inc,PrecisionMfg Inc,Freight/Shipping Accrual - Cisneros and Sons,5200,monthly,147956.12178193158,2025-01-03
+precisionmfg_inc,PrecisionMfg Inc,"Consulting Fees Accrual - Gregory, Kim and Martinez",6500,monthly,164198.68082679412,2025-01-12
+precisionmfg_inc,PrecisionMfg Inc,Commission Accrual - Osborne LLC,6000,monthly,124110.80742755585,2025-02-10
+precisionmfg_inc,PrecisionMfg Inc,Marketing Campaign Accrual - Reyes-Bradley,7000,quarterly,127266.90315222368,2025-04-18
+precisionmfg_inc,PrecisionMfg Inc,"Marketing Campaign Accrual - Hernandez, Cole and Watson",7000,quarterly,33580.39986561771,2025-12-17
+precisionmfg_inc,PrecisionMfg Inc,Freight/Shipping Accrual - Hines-Berry,5200,monthly,122426.22408955607,2025-08-19
+precisionmfg_inc,PrecisionMfg Inc,"Warranty Provision - Richardson, Edwards and Ramirez",5200,annual,128442.11753238234,2025-12-09
+precisionmfg_inc,PrecisionMfg Inc,Audit Fees Accrual - Johnson and Sons,6500,annual,110444.75475796238,2025-11-21
+precisionmfg_inc,PrecisionMfg Inc,Software License Accrual - Holmes-Mcintyre,6300,monthly,47535.62207891086,2025-04-16
+precisionmfg_inc,PrecisionMfg Inc,Contractor Fees Accrual - Green LLC,6500,monthly,157139.70397519766,2025-10-12
+precisionmfg_inc,PrecisionMfg Inc,"Equipment Maintenance - Griffin, Davies and Mitchell",6300,quarterly,135078.41350615176,2025-06-18
+precisionmfg_inc,PrecisionMfg Inc,Marketing Campaign Accrual - Gonzalez-Taylor,7000,quarterly,162972.2017500738,2025-12-18
+precisionmfg_inc,PrecisionMfg Inc,Consulting Fees Accrual - Hayes Ltd,6500,monthly,187244.86112406026,2025-08-23
+precisionmfg_inc,PrecisionMfg Inc,Commission Accrual - Osborn-Cochran,6000,monthly,64697.13883323936,2025-10-06
+precisionmfg_inc,PrecisionMfg Inc,Travel Expense Accrual - Contreras-Mckinney,7200,monthly,16975.45926178266,2025-12-22
+precisionmfg_inc,PrecisionMfg Inc,"Server Hosting Accrual - Daniels, Vance and York",6300,monthly,171920.35432831806,2025-10-06
+precisionmfg_inc,PrecisionMfg Inc,"Legal Fees Accrual - Mckinney, Graves and Thompson",6500,monthly,128468.64708308935,2025-06-24
+precisionmfg_inc,PrecisionMfg Inc,Property Tax Accrual - Hicks-Martinez,6300,annual,26226.575730917117,2025-08-21
+precisionmfg_inc,PrecisionMfg Inc,Contractor Fees Accrual - Conner and Sons,6500,monthly,44123.95847361822,2025-09-07
+precisionmfg_inc,PrecisionMfg Inc,Contractor Fees Accrual - Johnson-Spencer,6500,monthly,100323.31251754165,2025-02-24
+precisionmfg_inc,PrecisionMfg Inc,Server Hosting Accrual - Mcdonald-Bird,6300,monthly,30170.467174018773,2025-12-16
+precisionmfg_inc,PrecisionMfg Inc,Freight/Shipping Accrual - Salazar Inc,5200,monthly,47042.07158473981,2025-09-20
+precisionmfg_inc,PrecisionMfg Inc,Freight/Shipping Accrual - Parker Ltd,5200,monthly,21769.838530007703,2025-10-25
+precisionmfg_inc,PrecisionMfg Inc,"Warranty Provision - Mendoza, Jenkins and Ortiz",5200,annual,160467.76836311517,2025-09-20
+precisionmfg_inc,PrecisionMfg Inc,"Contractor Fees Accrual - Jones, Compton and Day",6500,monthly,168491.18055960385,2025-07-08
+precisionmfg_inc,PrecisionMfg Inc,Legal Fees Accrual - Owens-Holmes,6500,monthly,170358.7596689847,2025-02-15
+precisionmfg_inc,PrecisionMfg Inc,Legal Fees Accrual - Humphrey PLC,6500,monthly,84719.6821688509,2025-04-03
+precisionmfg_inc,PrecisionMfg Inc,"Property Tax Accrual - Matthews, Saunders and Anderson",6300,annual,119746.48532105541,2025-06-18
+precisionmfg_inc,PrecisionMfg Inc,"Consulting Fees Accrual - Bartlett, Brown and Martinez",6500,monthly,76537.74939441161,2025-08-12
+precisionmfg_inc,PrecisionMfg Inc,Marketing Campaign Accrual - Torres and Sons,7000,quarterly,28903.987085863282,2025-04-17
+precisionmfg_inc,PrecisionMfg Inc,Warranty Provision - Donovan-Perez,5200,annual,175025.83536739755,2025-10-04
+precisionmfg_inc,PrecisionMfg Inc,"Legal Fees Accrual - Jacobson, Singleton and King",6500,monthly,124150.50837452764,2025-08-25
+precisionmfg_inc,PrecisionMfg Inc,"Software License Accrual - Huber, Hill and Weber",6300,monthly,171154.48467319,2025-02-05
+precisionmfg_inc,PrecisionMfg Inc,"Consulting Fees Accrual - Ferguson, Shaw and Jackson",6500,monthly,101583.29455761718,2025-07-27
+precisionmfg_inc,PrecisionMfg Inc,"Travel Expense Accrual - Moore, Hopkins and Le",7200,monthly,42254.24826463703,2025-12-24
+precisionmfg_inc,PrecisionMfg Inc,"Audit Fees Accrual - Morgan, Bradshaw and Williams",6500,annual,20682.616021684727,2025-08-18
+precisionmfg_inc,PrecisionMfg Inc,Interest Expense Accrual - Miller Ltd,9500,monthly,113991.69002450236,2025-10-22
+precisionmfg_inc,PrecisionMfg Inc,"Equipment Maintenance - Baker, Clark and Armstrong",6300,quarterly,70303.8815052982,2025-03-26
+precisionmfg_inc,PrecisionMfg Inc,"Contractor Fees Accrual - Fowler, Jimenez and Burton",6500,monthly,116251.44503600703,2025-10-12
+precisionmfg_inc,PrecisionMfg Inc,Audit Fees Accrual - May-Turner,6500,annual,13045.349726473394,2025-12-18
+precisionmfg_inc,PrecisionMfg Inc,Equipment Maintenance - Ballard Ltd,6300,quarterly,173526.88613988817,2025-12-02
+precisionmfg_inc,PrecisionMfg Inc,Marketing Campaign Accrual - Evans-Jones,7000,quarterly,84877.1290271556,2025-10-24
+precisionmfg_inc,PrecisionMfg Inc,Server Hosting Accrual - Moore Group,6300,monthly,33961.911251328005,2025-08-09
+precisionmfg_inc,PrecisionMfg Inc,Marketing Campaign Accrual - Marshall-Peterson,7000,quarterly,112094.69440020443,2025-11-10
+precisionmfg_inc,PrecisionMfg Inc,Software License Accrual - Edwards Ltd,6300,monthly,128466.00913699408,2025-05-14
+precisionmfg_inc,PrecisionMfg Inc,Audit Fees Accrual - Gross-Valencia,6500,annual,170544.46219161927,2025-08-07
+precisionmfg_inc,PrecisionMfg Inc,Contractor Fees Accrual - Anderson-Wood,6500,monthly,86450.87963726885,2025-03-15
+precisionmfg_inc,PrecisionMfg Inc,"Software License Accrual - Rodriguez, Allen and Martinez",6300,monthly,153725.70671789325,2025-01-04
+precisionmfg_inc,PrecisionMfg Inc,Warranty Provision - Wright-Davis,5200,annual,142201.04371874165,2025-05-23
+precisionmfg_inc,PrecisionMfg Inc,Equipment Maintenance - Dougherty-Lin,6300,quarterly,95552.59398390223,2025-01-27
+precisionmfg_inc,PrecisionMfg Inc,Commission Accrual - Wright-Grimes,6000,monthly,49728.49927202671,2025-07-27
+precisionmfg_inc,PrecisionMfg Inc,Consulting Fees Accrual - Li PLC,6500,monthly,156121.6153003476,2025-04-08
+precisionmfg_inc,PrecisionMfg Inc,"Marketing Campaign Accrual - Edwards, Hines and Jimenez",7000,quarterly,70401.88801692388,2025-12-12
+precisionmfg_inc,PrecisionMfg Inc,"Freight/Shipping Accrual - Owens, Koch and Jimenez",5200,monthly,165164.49620830847,2025-01-09
+precisionmfg_inc,PrecisionMfg Inc,Server Hosting Accrual - Landry PLC,6300,monthly,86575.94914371996,2025-04-22
+precisionmfg_inc,PrecisionMfg Inc,Server Hosting Accrual - Levy-Lewis,6300,monthly,167617.50797139003,2025-05-02
+precisionmfg_inc,PrecisionMfg Inc,Consulting Fees Accrual - Williams-Campbell,6500,monthly,45516.971593874914,2025-07-10
+precisionmfg_inc,PrecisionMfg Inc,"Equipment Maintenance - Khan, Pena and Ruiz",6300,quarterly,138557.27437497623,2025-11-10
+precisionmfg_inc,PrecisionMfg Inc,"Travel Expense Accrual - Smith, Rodriguez and Anderson",7200,monthly,62357.68749874391,2025-01-07
+precisionmfg_inc,PrecisionMfg Inc,Contractor Fees Accrual - Luna-Gallagher,6500,monthly,129218.90076555382,2025-05-19
+precisionmfg_inc,PrecisionMfg Inc,Freight/Shipping Accrual - Williams-Williams,5200,monthly,16165.704590228388,2025-06-15
+precisionmfg_inc,PrecisionMfg Inc,"Marketing Campaign Accrual - Lee, Tran and Jones",7000,quarterly,85833.95908454356,2025-06-19
+precisionmfg_inc,PrecisionMfg Inc,"Freight/Shipping Accrual - Cole, Pierce and Bryan",5200,monthly,67853.18062726577,2025-04-18
+precisionmfg_inc,PrecisionMfg Inc,"Contractor Fees Accrual - Becker, Wilson and Hester",6500,monthly,74374.47410492114,2025-07-12
+precisionmfg_inc,PrecisionMfg Inc,Audit Fees Accrual - Brooks-Hatfield,6500,annual,162349.63200603312,2025-03-09
+precisionmfg_inc,PrecisionMfg Inc,"Equipment Maintenance - Mcmillan, Fischer and Gonzalez",6300,quarterly,171595.80338243343,2025-11-03
+precisionmfg_inc,PrecisionMfg Inc,"Consulting Fees Accrual - Morales, Williams and Williams",6500,monthly,51566.62459806714,2025-07-02
+precisionmfg_inc,PrecisionMfg Inc,"Interest Expense Accrual - Cook, Wells and Bryant",9500,monthly,122680.67609379794,2025-09-13
+precisionmfg_inc,PrecisionMfg Inc,"Audit Fees Accrual - Barry, Taylor and Velazquez",6500,annual,151050.28804705854,2025-10-16
+precisionmfg_inc,PrecisionMfg Inc,Server Hosting Accrual - Martin-Ewing,6300,monthly,53773.461483319,2025-02-10
+precisionmfg_inc,PrecisionMfg Inc,"Legal Fees Accrual - Kirby, Wheeler and Romero",6500,monthly,41923.80991660893,2025-10-17
+precisionmfg_inc,PrecisionMfg Inc,"Warranty Provision - Patel, Erickson and Evans",5200,annual,20904.450300771976,2025-03-14
+precisionmfg_inc,PrecisionMfg Inc,Freight/Shipping Accrual - Richardson Ltd,5200,monthly,138067.19481074178,2025-10-17
+precisionmfg_inc,PrecisionMfg Inc,Consulting Fees Accrual - Whitney PLC,6500,monthly,136300.4489330608,2025-06-04
+precisionmfg_inc,PrecisionMfg Inc,Legal Fees Accrual - Robles-Swanson,6500,monthly,63639.62850003684,2025-04-07
+precisionmfg_inc,PrecisionMfg Inc,"Commission Accrual - Soto, Carlson and Baker",6000,monthly,11397.078465341127,2025-08-08
+precisionmfg_inc,PrecisionMfg Inc,"Commission Accrual - Patton, Parsons and Lane",6000,monthly,161504.92800247794,2025-08-16
+precisionmfg_inc,PrecisionMfg Inc,"Property Tax Accrual - Williams, Castillo and Warren",6300,annual,107753.02443928739,2025-07-24
+precisionmfg_inc,PrecisionMfg Inc,"Legal Fees Accrual - Harvey, Randall and Hernandez",6500,monthly,146279.75641449372,2025-09-15
+precisionmfg_inc,PrecisionMfg Inc,"Equipment Maintenance - Allen, Armstrong and Graves",6300,quarterly,174229.59062663492,2025-04-16
+precisionmfg_inc,PrecisionMfg Inc,Consulting Fees Accrual - Smith LLC,6500,monthly,83349.6777738488,2025-04-03
+precisionmfg_inc,PrecisionMfg Inc,Travel Expense Accrual - Hernandez-Vaughn,7200,monthly,140933.00719419407,2025-02-25
+precisionmfg_inc,PrecisionMfg Inc,Audit Fees Accrual - Shaw-Carr,6500,annual,101306.38875889094,2025-01-12
+retailco,RetailCo,Rent Expense,6200,monthly,833333.3333333334,2025-12-31
+retailco,RetailCo,Utilities,6300,monthly,333333.3333333333,2025-12-31
+retailco,RetailCo,Insurance,6400,quarterly,1999999.9999999998,2025-12-31
+retailco,RetailCo,Professional Fees,6500,monthly,499999.99999999994,2025-12-31
+retailco,RetailCo,Bonus Accrual,6000,annual,10000000.0,2025-12-31
+retailco,RetailCo,Commission Accrual - Salas-Fitzgerald,6000,monthly,26298.362255856526,2025-04-12
+retailco,RetailCo,Freight/Shipping Accrual - Thornton PLC,5200,monthly,278380.4596725246,2025-05-20
+retailco,RetailCo,Commission Accrual - Hoffman Ltd,6000,monthly,324417.6787530701,2025-05-21
+retailco,RetailCo,Legal Fees Accrual - Fox-Edwards,6500,monthly,165312.16662993171,2025-03-13
+retailco,RetailCo,Audit Fees Accrual - Stevens PLC,6500,annual,72296.16498603839,2025-04-04
+retailco,RetailCo,Software License Accrual - Payne-Lowe,6300,monthly,263681.89422934706,2025-12-07
+retailco,RetailCo,"Interest Expense Accrual - Becker, Lara and Baker",9500,monthly,69291.91654308724,2025-04-27
+retailco,RetailCo,Audit Fees Accrual - Lee-Wright,6500,annual,276505.8051195626,2025-07-10
+retailco,RetailCo,"Freight/Shipping Accrual - Evans, David and Hendrix",5200,monthly,120923.02819144158,2025-07-05
+retailco,RetailCo,Freight/Shipping Accrual - Bush-Vaughn,5200,monthly,162445.86815936182,2025-06-27
+retailco,RetailCo,Server Hosting Accrual - Stewart-Bailey,6300,monthly,240111.51318169278,2025-05-08
+retailco,RetailCo,"Legal Fees Accrual - Hill, Martinez and Rhodes",6500,monthly,244811.30146320612,2025-07-14
+retailco,RetailCo,Marketing Campaign Accrual - Huang-Foster,7000,quarterly,259191.6681264683,2025-01-09
+retailco,RetailCo,Legal Fees Accrual - Blevins-Ballard,6500,monthly,261920.44098793375,2025-09-20
+retailco,RetailCo,Equipment Maintenance - Williams-Moses,6300,quarterly,313011.6089108939,2025-11-19
+retailco,RetailCo,Software License Accrual - Reed Group,6300,monthly,194612.83028122672,2025-08-01
+retailco,RetailCo,"Consulting Fees Accrual - Scott, Mendoza and Harris",6500,monthly,153732.64166810454,2025-01-04
+retailco,RetailCo,"Freight/Shipping Accrual - Nelson, Hoffman and Nelson",5200,monthly,96109.93271010167,2025-06-25
+retailco,RetailCo,Legal Fees Accrual - Gilbert PLC,6500,monthly,265310.13006723305,2025-11-21
+retailco,RetailCo,Server Hosting Accrual - Sanchez Ltd,6300,monthly,310187.3946795236,2025-08-14
+retailco,RetailCo,"Commission Accrual - Perez, Hall and Garcia",6000,monthly,32660.674254555408,2025-06-22
+retailco,RetailCo,Interest Expense Accrual - Love-Garcia,9500,monthly,320309.42651029653,2025-08-21
+retailco,RetailCo,Audit Fees Accrual - Smith PLC,6500,annual,119370.8117267061,2025-09-19
+retailco,RetailCo,Legal Fees Accrual - Russell Group,6500,monthly,332951.0963416239,2025-03-10
+retailco,RetailCo,Marketing Campaign Accrual - Santos-Avila,7000,quarterly,140884.56314912325,2025-08-03
+retailco,RetailCo,Interest Expense Accrual - Morris-Brewer,9500,monthly,155861.59822808456,2025-06-13
+retailco,RetailCo,Commission Accrual - Pearson and Sons,6000,monthly,40205.95948058929,2025-12-13
+retailco,RetailCo,"Audit Fees Accrual - Rodgers, Jefferson and Johnson",6500,annual,112686.26488401266,2025-07-16
+retailco,RetailCo,Commission Accrual - Butler and Sons,6000,monthly,141087.95627488286,2025-05-13
+retailco,RetailCo,Legal Fees Accrual - Osborn Group,6500,monthly,304705.20718513237,2025-01-02
+retailco,RetailCo,Property Tax Accrual - Lopez-Curry,6300,annual,316983.69171649095,2025-07-22
+retailco,RetailCo,Freight/Shipping Accrual - Mcdowell-Smith,5200,monthly,320902.99587759585,2025-04-09
+retailco,RetailCo,"Legal Fees Accrual - Morrison, Hebert and Rogers",6500,monthly,24279.725166038643,2025-02-04
+retailco,RetailCo,Property Tax Accrual - Hays-Daniels,6300,annual,248834.11974331987,2025-07-18
+retailco,RetailCo,Marketing Campaign Accrual - Small-Anderson,7000,quarterly,319350.3299388019,2025-07-17
+retailco,RetailCo,"Commission Accrual - Mcdonald, Lee and Rodriguez",6000,monthly,145120.99882495854,2025-04-06
+retailco,RetailCo,Interest Expense Accrual - Simon Ltd,9500,monthly,286883.7757777523,2025-12-04
+retailco,RetailCo,Contractor Fees Accrual - Higgins-Smith,6500,monthly,35365.87907845278,2025-04-19
+retailco,RetailCo,Contractor Fees Accrual - Gibbs-Bradley,6500,monthly,236740.54215513403,2025-02-10
+retailco,RetailCo,Interest Expense Accrual - Thompson Ltd,9500,monthly,228201.02940195447,2025-02-17
+retailco,RetailCo,Consulting Fees Accrual - Wilcox-Robertson,6500,monthly,261181.47541168204,2025-03-23
+retailco,RetailCo,Legal Fees Accrual - Morales Inc,6500,monthly,300313.3459131196,2025-12-09
+retailco,RetailCo,Server Hosting Accrual - Holden Group,6300,monthly,169988.12685174568,2025-03-22
+retailco,RetailCo,Warranty Provision - Boyle-Smith,5200,annual,124988.65430822584,2025-12-20
+retailco,RetailCo,Legal Fees Accrual - Young-Molina,6500,monthly,76043.07808767709,2025-01-10
+retailco,RetailCo,Warranty Provision - Turner-Sharp,5200,annual,19544.227734551834,2025-07-22
+retailco,RetailCo,Audit Fees Accrual - Green LLC,6500,annual,284185.9007095796,2025-11-18
+retailco,RetailCo,"Warranty Provision - Young, Contreras and Marshall",5200,annual,60825.90813163405,2025-02-12
+retailco,RetailCo,Contractor Fees Accrual - Sullivan PLC,6500,monthly,201316.82313863438,2025-02-07
+retailco,RetailCo,"Software License Accrual - Carrillo, Vaughn and Fowler",6300,monthly,45942.34706173775,2025-06-27
+retailco,RetailCo,Interest Expense Accrual - Richardson-Walker,9500,monthly,291235.72442,2025-08-19
+retailco,RetailCo,Property Tax Accrual - Mendoza Group,6300,annual,190944.57163227114,2025-12-04
+retailco,RetailCo,"Commission Accrual - Zhang, Brooks and Miles",6000,monthly,322763.7032837674,2025-09-12
+retailco,RetailCo,Audit Fees Accrual - Todd-Pham,6500,annual,183263.10419632166,2025-06-23
+retailco,RetailCo,Software License Accrual - Gill Ltd,6300,monthly,89601.08781624456,2025-07-04
+retailco,RetailCo,"Contractor Fees Accrual - Marks, Miller and Griffin",6500,monthly,60673.514097431114,2025-07-25
+retailco,RetailCo,"Server Hosting Accrual - Cox, Stark and Rodriguez",6300,monthly,317031.43704607314,2025-12-18
+retailco,RetailCo,"Freight/Shipping Accrual - Leach, Harris and Herrera",5200,monthly,114665.35721139029,2025-12-07
+retailco,RetailCo,Audit Fees Accrual - Murphy PLC,6500,annual,263465.63727278786,2025-12-26
+retailco,RetailCo,Legal Fees Accrual - Wilson-Harris,6500,monthly,93173.7375379916,2025-09-19
+retailco,RetailCo,"Server Hosting Accrual - Burns, Nolan and Griffin",6300,monthly,137281.9481644765,2025-07-23
+retailco,RetailCo,Audit Fees Accrual - Chavez PLC,6500,annual,36963.32516145557,2025-06-13
+retailco,RetailCo,Freight/Shipping Accrual - Bryant-Brown,5200,monthly,104784.75925927704,2025-02-12
+retailco,RetailCo,Consulting Fees Accrual - Chambers-Parker,6500,monthly,274684.66138249193,2025-05-18
+retailco,RetailCo,Property Tax Accrual - Foster Inc,6300,annual,313644.8366619379,2025-06-10
+retailco,RetailCo,"Property Tax Accrual - Robinson, Jones and Henderson",6300,annual,39677.43606736629,2025-12-16
+retailco,RetailCo,"Legal Fees Accrual - Brown, Mcknight and Michael",6500,monthly,213074.36883768812,2025-08-02
+retailco,RetailCo,Software License Accrual - Andersen Group,6300,monthly,45029.24103349837,2025-08-17
+retailco,RetailCo,Software License Accrual - Mitchell and Sons,6300,monthly,84288.5705886081,2025-05-10
+retailco,RetailCo,Interest Expense Accrual - Cannon Ltd,9500,monthly,85526.76186879138,2025-03-21
+retailco,RetailCo,"Contractor Fees Accrual - Stuart, Brooks and Vance",6500,monthly,290971.89301658096,2025-08-27
+retailco,RetailCo,Property Tax Accrual - Kane-Knox,6300,annual,270043.56787149067,2025-09-05
+retailco,RetailCo,Contractor Fees Accrual - Miller-Brandt,6500,monthly,243591.9946706765,2025-03-24
+retailco,RetailCo,"Server Hosting Accrual - Anderson, Dalton and Wilson",6300,monthly,153539.83550976095,2025-04-14
+retailco,RetailCo,"Consulting Fees Accrual - Long, Anderson and Irwin",6500,monthly,20655.527069399202,2025-06-17
+retailco,RetailCo,Software License Accrual - Avila LLC,6300,monthly,115730.82921600301,2025-03-17
+retailco,RetailCo,Interest Expense Accrual - Nunez-Stephens,9500,monthly,331098.76416458725,2025-04-02
+retailco,RetailCo,"Software License Accrual - Gray, Hall and Murray",6300,monthly,72407.83909635904,2025-11-26
+retailco,RetailCo,Travel Expense Accrual - Hill Ltd,7200,monthly,112963.30139090653,2025-07-03
+retailco,RetailCo,Property Tax Accrual - Johnson Ltd,6300,annual,275095.9117561828,2025-12-24
+retailco,RetailCo,Marketing Campaign Accrual - Mendez-Mayer,7000,quarterly,236091.40592118303,2025-07-13
+retailco,RetailCo,Interest Expense Accrual - Allen Inc,9500,monthly,49731.53367440404,2025-12-13
+retailco,RetailCo,Contractor Fees Accrual - Wheeler Group,6500,monthly,161688.35125501957,2025-09-08
+retailco,RetailCo,"Travel Expense Accrual - Powers, Brennan and Sanchez",7200,monthly,196618.39515177664,2025-03-03
+retailco,RetailCo,Contractor Fees Accrual - Morales and Sons,6500,monthly,122362.58907210262,2025-11-07
+retailco,RetailCo,"Marketing Campaign Accrual - Robinson, Shields and Brown",7000,quarterly,196946.5783971973,2025-10-20
+retailco,RetailCo,"Audit Fees Accrual - Holder, Young and Hendricks",6500,annual,157465.42500606983,2025-11-13
+retailco,RetailCo,"Commission Accrual - Flores, Harper and Chambers",6000,monthly,110540.88111898181,2025-06-09
+retailco,RetailCo,Software License Accrual - Young-Walter,6300,monthly,118889.76792515258,2025-02-16
+retailco,RetailCo,"Interest Expense Accrual - Boyd, Gutierrez and Hill",9500,monthly,192093.50428635886,2025-07-17
+retailco,RetailCo,"Equipment Maintenance - Fry, Hobbs and Buck",6300,quarterly,291438.9976744257,2025-07-27
+retailco,RetailCo,"Consulting Fees Accrual - Shelton, Peters and Williams",6500,monthly,262361.1305820694,2025-02-22
+retailco,RetailCo,Software License Accrual - David-Powers,6300,monthly,52755.864254426364,2025-12-17
+retailco,RetailCo,"Equipment Maintenance - Flores, Butler and Hernandez",6300,quarterly,174856.97281481253,2025-01-20
+retailco,RetailCo,Legal Fees Accrual - White-Medina,6500,monthly,161815.10181833027,2025-05-07
+retailco,RetailCo,Audit Fees Accrual - Atkinson LLC,6500,annual,219004.95695820678,2025-05-05
+retailco,RetailCo,"Consulting Fees Accrual - Thomas, Ford and Brown",6500,monthly,174742.376128888,2025-10-15
+retailco,RetailCo,Freight/Shipping Accrual - Faulkner-Grant,5200,monthly,153470.01032794814,2025-12-18
+retailco,RetailCo,Commission Accrual - Price LLC,6000,monthly,68395.57575199955,2025-06-06
+retailco,RetailCo,Property Tax Accrual - Rivera Inc,6300,annual,171371.78103941475,2025-02-13
+retailco,RetailCo,Interest Expense Accrual - Boone-Davis,9500,monthly,101262.28879237227,2025-05-23
+retailco,RetailCo,"Server Hosting Accrual - Calderon, Williams and Bennett",6300,monthly,291533.2041001118,2025-04-24
+retailco,RetailCo,"Equipment Maintenance - Morrison, Russo and Lopez",6300,quarterly,40504.92693969664,2025-10-13
+retailco,RetailCo,"Warranty Provision - Ramsey, Hansen and Mendoza",5200,annual,86289.61951684266,2025-07-10
+retailco,RetailCo,Marketing Campaign Accrual - Turner-Stout,7000,quarterly,58952.50716757065,2025-05-23
+retailco,RetailCo,Server Hosting Accrual - Giles Ltd,6300,monthly,209952.41893086914,2025-10-16
+retailco,RetailCo,Property Tax Accrual - Burgess Group,6300,annual,249708.12868508382,2025-06-26
+retailco,RetailCo,Property Tax Accrual - Dominguez Ltd,6300,annual,154973.30898490708,2025-03-24
+retailco,RetailCo,Equipment Maintenance - Sanders and Sons,6300,quarterly,311379.54759475944,2025-01-06
+retailco,RetailCo,"Freight/Shipping Accrual - Morris, Campbell and Owens",5200,monthly,40404.01376550413,2025-01-21
+retailco,RetailCo,"Commission Accrual - Howard, Green and Hunt",6000,monthly,325239.1150355172,2025-02-27
+retailco,RetailCo,Software License Accrual - Owens-Lang,6300,monthly,276915.7855384191,2025-02-27
+retailco,RetailCo,"Legal Fees Accrual - Harrison, Franco and Rocha",6500,monthly,179505.22023422623,2025-03-07
+retailco,RetailCo,Legal Fees Accrual - Edwards-Williams,6500,monthly,305409.21368749154,2025-06-20
+retailco,RetailCo,Property Tax Accrual - Figueroa Inc,6300,annual,84010.35739525856,2025-02-18
+retailco,RetailCo,Consulting Fees Accrual - Tran-Silva,6500,monthly,238808.04879730256,2025-10-05
+retailco,RetailCo,"Interest Expense Accrual - Butler, Hernandez and Rivera",9500,monthly,151849.99714404583,2025-12-06
+retailco,RetailCo,Equipment Maintenance - Hudson-Sanchez,6300,quarterly,316512.0621746575,2025-02-12
+retailco,RetailCo,"Software License Accrual - Pena, Cohen and Scott",6300,monthly,183017.4504093951,2025-01-15
+retailco,RetailCo,Travel Expense Accrual - Levy-May,7200,monthly,306060.8252685688,2025-03-10
+retailco,RetailCo,Marketing Campaign Accrual - Murray-Oconnor,7000,quarterly,129173.25850835882,2025-05-13
+healthservices_plus,HealthServices Plus,Rent Expense,6200,monthly,145833.33333333334,2025-12-31
+healthservices_plus,HealthServices Plus,Utilities,6300,monthly,58333.33333333333,2025-12-31
+healthservices_plus,HealthServices Plus,Insurance,6400,quarterly,349999.99999999994,2025-12-31
+healthservices_plus,HealthServices Plus,Professional Fees,6500,monthly,87499.99999999999,2025-12-31
+healthservices_plus,HealthServices Plus,Bonus Accrual,6000,annual,1750000.0,2025-12-31
+healthservices_plus,HealthServices Plus,Freight/Shipping Accrual - Jackson-Cortez,5200,monthly,42557.4447084896,2025-12-26
+healthservices_plus,HealthServices Plus,Contractor Fees Accrual - White-Preston,6500,monthly,21927.450177130635,2025-11-16
+healthservices_plus,HealthServices Plus,"Legal Fees Accrual - Bernard, Warren and Combs",6500,monthly,3577.1215567109157,2025-03-20
+healthservices_plus,HealthServices Plus,Equipment Maintenance - Landry Ltd,6300,quarterly,27800.84255383538,2025-07-11
+healthservices_plus,HealthServices Plus,Marketing Campaign Accrual - Duran Group,7000,quarterly,51093.273346659254,2025-11-06
+healthservices_plus,HealthServices Plus,Freight/Shipping Accrual - Kirby and Sons,5200,monthly,16474.63427601118,2025-11-06
+healthservices_plus,HealthServices Plus,Consulting Fees Accrual - Mann Inc,6500,monthly,54878.739275836146,2025-08-08
+healthservices_plus,HealthServices Plus,Legal Fees Accrual - Wagner LLC,6500,monthly,33427.4559975006,2025-06-21
+healthservices_plus,HealthServices Plus,Contractor Fees Accrual - Williamson Ltd,6500,monthly,53407.92778547097,2025-05-24
+healthservices_plus,HealthServices Plus,"Software License Accrual - Durham, Hopkins and Smith",6300,monthly,31402.128413989914,2025-02-25
+healthservices_plus,HealthServices Plus,"Equipment Maintenance - Arnold, Smith and Moreno",6300,quarterly,33200.56500682294,2025-10-10
+healthservices_plus,HealthServices Plus,Equipment Maintenance - Nichols-Mitchell,6300,quarterly,43229.65335043918,2025-04-20
+healthservices_plus,HealthServices Plus,"Equipment Maintenance - Li, Craig and Drake",6300,quarterly,13127.112774652362,2025-06-07
+healthservices_plus,HealthServices Plus,Commission Accrual - Rodriguez Inc,6000,monthly,24894.394330575768,2025-06-16
+healthservices_plus,HealthServices Plus,"Travel Expense Accrual - Hernandez, Lee and Fox",7200,monthly,14158.116979502529,2025-05-01
+healthservices_plus,HealthServices Plus,Interest Expense Accrual - Adams-Sanders,9500,monthly,22291.13126726127,2025-11-24
+healthservices_plus,HealthServices Plus,Equipment Maintenance - Chung-Stevens,6300,quarterly,4391.213620138328,2025-03-17
+healthservices_plus,HealthServices Plus,Warranty Provision - Branch and Sons,5200,annual,49377.979944275525,2025-08-23
+healthservices_plus,HealthServices Plus,Equipment Maintenance - Sutton-Abbott,6300,quarterly,40335.70891489624,2025-07-10
+healthservices_plus,HealthServices Plus,"Software License Accrual - Frey, Santos and Johnson",6300,monthly,18643.802676885847,2025-10-14
+healthservices_plus,HealthServices Plus,Audit Fees Accrual - Gray-Tran,6500,annual,40389.180943924875,2025-05-27
+healthservices_plus,HealthServices Plus,Legal Fees Accrual - Walsh Ltd,6500,monthly,7206.556839154928,2025-10-20
+healthservices_plus,HealthServices Plus,Interest Expense Accrual - Miller Group,9500,monthly,8771.456643628244,2025-03-06
+healthservices_plus,HealthServices Plus,"Equipment Maintenance - Mueller, Knight and Hodge",6300,quarterly,20778.83402268063,2025-05-02
+healthservices_plus,HealthServices Plus,Freight/Shipping Accrual - Jacobson Inc,5200,monthly,41889.946370173355,2025-07-02
+healthservices_plus,HealthServices Plus,Server Hosting Accrual - Lewis Ltd,6300,monthly,40202.756149757166,2025-04-07
+healthservices_plus,HealthServices Plus,"Contractor Fees Accrual - Alvarez, Williams and Jones",6500,monthly,18773.316936231586,2025-01-01
+healthservices_plus,HealthServices Plus,Legal Fees Accrual - Lam-Elliott,6500,monthly,26856.07766859901,2025-05-20
+healthservices_plus,HealthServices Plus,Equipment Maintenance - White LLC,6300,quarterly,35046.853429076255,2025-03-14
+healthservices_plus,HealthServices Plus,Commission Accrual - Ali PLC,6000,monthly,12663.91987278419,2025-06-12
+healthservices_plus,HealthServices Plus,Equipment Maintenance - Goodwin Ltd,6300,quarterly,53613.770145660324,2025-01-24
+healthservices_plus,HealthServices Plus,Freight/Shipping Accrual - Hickman-Evans,5200,monthly,44976.63276524419,2025-12-04
+healthservices_plus,HealthServices Plus,"Contractor Fees Accrual - Allen, Davenport and Price",6500,monthly,11041.556709274591,2025-01-19
+healthservices_plus,HealthServices Plus,"Travel Expense Accrual - Rivera, Campos and Taylor",7200,monthly,52518.82598688558,2025-09-02
+healthservices_plus,HealthServices Plus,"Warranty Provision - Ramsey, Mason and Mccann",5200,annual,49061.778443530355,2025-10-19
+healthservices_plus,HealthServices Plus,Software License Accrual - Davis and Sons,6300,monthly,27741.762624513023,2025-03-13
+healthservices_plus,HealthServices Plus,Freight/Shipping Accrual - Peterson PLC,5200,monthly,3045.422089811136,2025-02-07
+healthservices_plus,HealthServices Plus,"Interest Expense Accrual - Sanders, Ayala and Johnson",9500,monthly,22564.546572585325,2025-07-07
+healthservices_plus,HealthServices Plus,Warranty Provision - Bowers-Hayes,5200,annual,28286.690012656036,2025-12-07
+healthservices_plus,HealthServices Plus,Legal Fees Accrual - Kelly Group,6500,monthly,52559.78845729412,2025-05-16
+healthservices_plus,HealthServices Plus,Audit Fees Accrual - Lopez-Willis,6500,annual,53178.78081345267,2025-07-04
+healthservices_plus,HealthServices Plus,Software License Accrual - Miller-Montgomery,6300,monthly,28013.952889692937,2025-04-13
+healthservices_plus,HealthServices Plus,Legal Fees Accrual - Marquez Inc,6500,monthly,28910.39416828576,2025-03-16
+healthservices_plus,HealthServices Plus,Consulting Fees Accrual - Moore-Dawson,6500,monthly,8071.3814299732385,2025-09-23
+healthservices_plus,HealthServices Plus,"Interest Expense Accrual - Moore, Price and Ward",9500,monthly,31444.2930192112,2025-03-01
+healthservices_plus,HealthServices Plus,Marketing Campaign Accrual - Smith LLC,7000,quarterly,10751.671962822185,2025-06-24
+healthservices_plus,HealthServices Plus,Warranty Provision - Ward-Nelson,5200,annual,43572.70740352984,2025-05-21
+healthservices_plus,HealthServices Plus,Software License Accrual - Miller Group,6300,monthly,12162.858708892427,2025-04-20
+healthservices_plus,HealthServices Plus,Marketing Campaign Accrual - Hawkins-Hunt,7000,quarterly,12056.760654755511,2025-09-18
+healthservices_plus,HealthServices Plus,Travel Expense Accrual - Johnson LLC,7200,monthly,15628.889911055336,2025-04-12
+healthservices_plus,HealthServices Plus,"Commission Accrual - Davis, George and Nguyen",6000,monthly,3895.8816490802938,2025-06-26
+healthservices_plus,HealthServices Plus,Marketing Campaign Accrual - Smith-Gutierrez,7000,quarterly,26800.348307004584,2025-12-19
+healthservices_plus,HealthServices Plus,Interest Expense Accrual - Hardy PLC,9500,monthly,26456.743509465316,2025-01-05
+healthservices_plus,HealthServices Plus,Audit Fees Accrual - Armstrong and Sons,6500,annual,41252.677502451515,2025-11-01
+healthservices_plus,HealthServices Plus,"Property Tax Accrual - James, Taylor and Turner",6300,annual,15456.202267135972,2025-10-15
+healthservices_plus,HealthServices Plus,Property Tax Accrual - Thomas-Jackson,6300,annual,47169.9693630707,2025-03-09
+healthservices_plus,HealthServices Plus,Property Tax Accrual - Fisher-Washington,6300,annual,50414.1220700495,2025-02-16
+healthservices_plus,HealthServices Plus,Software License Accrual - Ward and Sons,6300,monthly,37864.37259697904,2025-07-14
+healthservices_plus,HealthServices Plus,"Commission Accrual - Weber, Wheeler and Gonzalez",6000,monthly,7255.884239075477,2025-05-17
+healthservices_plus,HealthServices Plus,Freight/Shipping Accrual - Taylor Inc,5200,monthly,54796.45126422716,2025-10-11
+healthservices_plus,HealthServices Plus,Legal Fees Accrual - Cook-Oliver,6500,monthly,55719.57239986988,2025-10-09
+healthservices_plus,HealthServices Plus,Legal Fees Accrual - Alexander-Jordan,6500,monthly,16928.07262158686,2025-04-18
+healthservices_plus,HealthServices Plus,"Interest Expense Accrual - Mccann, Taylor and Flores",9500,monthly,17958.46039529795,2025-02-14
+healthservices_plus,HealthServices Plus,"Interest Expense Accrual - Harris, Edwards and Oconnell",9500,monthly,17167.19279062906,2025-08-10
+healthservices_plus,HealthServices Plus,Equipment Maintenance - Carter-Neal,6300,quarterly,40631.07024852726,2025-04-18
+healthservices_plus,HealthServices Plus,Audit Fees Accrual - Faulkner-Casey,6500,annual,11012.851340414829,2025-12-07
+healthservices_plus,HealthServices Plus,Warranty Provision - Bennett-Velasquez,5200,annual,39063.911668688896,2025-03-18
+healthservices_plus,HealthServices Plus,Consulting Fees Accrual - Diaz-Frederick,6500,monthly,12556.999193165833,2025-06-13
+healthservices_plus,HealthServices Plus,Freight/Shipping Accrual - Vargas PLC,5200,monthly,53321.69535065836,2025-04-26
+healthservices_plus,HealthServices Plus,Interest Expense Accrual - Maldonado PLC,9500,monthly,47554.57255095353,2025-04-23
+healthservices_plus,HealthServices Plus,Consulting Fees Accrual - Benton Group,6500,monthly,40538.3399358785,2025-04-05
+healthservices_plus,HealthServices Plus,"Contractor Fees Accrual - Clark, Salinas and Guerra",6500,monthly,30784.351736967823,2025-12-05
+healthservices_plus,HealthServices Plus,Travel Expense Accrual - Fuentes Group,7200,monthly,57695.51434864377,2025-09-10
+healthservices_plus,HealthServices Plus,"Legal Fees Accrual - Porter, Schultz and Allen",6500,monthly,19509.69816617216,2025-02-12
+healthservices_plus,HealthServices Plus,"Equipment Maintenance - Moore, Henderson and Bennett",6300,quarterly,48134.216663426036,2025-09-09
+healthservices_plus,HealthServices Plus,Freight/Shipping Accrual - Ewing-Mendoza,5200,monthly,25051.872129626514,2025-03-14
+healthservices_plus,HealthServices Plus,Software License Accrual - Ferguson-Mclean,6300,monthly,25978.919113341235,2025-07-12
+healthservices_plus,HealthServices Plus,"Property Tax Accrual - Barnes, Johnson and Schmitt",6300,annual,48405.382596665055,2025-09-02
+healthservices_plus,HealthServices Plus,"Equipment Maintenance - Woodard, Herrera and Little",6300,quarterly,10875.684701313567,2025-12-12
+healthservices_plus,HealthServices Plus,Audit Fees Accrual - Rodriguez and Sons,6500,annual,16422.163409698987,2025-05-26
+healthservices_plus,HealthServices Plus,"Freight/Shipping Accrual - Ortega, Jackson and Salazar",5200,monthly,42184.00482796698,2025-08-11
+healthservices_plus,HealthServices Plus,"Interest Expense Accrual - Terrell, Byrd and Ross",9500,monthly,44636.96424464752,2025-07-06
+healthservices_plus,HealthServices Plus,Travel Expense Accrual - Sheppard-Jordan,7200,monthly,32553.470423082752,2025-03-26
+healthservices_plus,HealthServices Plus,Interest Expense Accrual - Garcia and Sons,9500,monthly,48139.81195675209,2025-05-06
+healthservices_plus,HealthServices Plus,"Warranty Provision - Burgess, Grant and Watts",5200,annual,24545.544908041033,2025-01-10
+healthservices_plus,HealthServices Plus,Server Hosting Accrual - Griffin Group,6300,monthly,25689.73310940192,2025-02-11
+healthservices_plus,HealthServices Plus,Commission Accrual - Barton-Chapman,6000,monthly,53357.83962940154,2025-02-21
+healthservices_plus,HealthServices Plus,"Software License Accrual - Hernandez, Cuevas and Webb",6300,monthly,8101.417133058595,2025-12-22
+healthservices_plus,HealthServices Plus,Marketing Campaign Accrual - Perry-Nixon,7000,quarterly,16021.318053227655,2025-02-11
+healthservices_plus,HealthServices Plus,Equipment Maintenance - Guerra Ltd,6300,quarterly,20650.892933592957,2025-08-02
+healthservices_plus,HealthServices Plus,Interest Expense Accrual - Bailey LLC,9500,monthly,56065.918426483186,2025-03-20
+healthservices_plus,HealthServices Plus,Contractor Fees Accrual - Mueller-Boyd,6500,monthly,50785.00827264393,2025-05-11
+healthservices_plus,HealthServices Plus,Contractor Fees Accrual - Alvarez-Kim,6500,monthly,41142.59828858799,2025-11-08
+healthservices_plus,HealthServices Plus,"Freight/Shipping Accrual - Chavez, Jones and Williams",5200,monthly,27039.13846539805,2025-03-18
+healthservices_plus,HealthServices Plus,"Freight/Shipping Accrual - Wilson, Sweeney and Wong",5200,monthly,44509.322408019616,2025-12-09
+healthservices_plus,HealthServices Plus,"Legal Fees Accrual - Marsh, Spears and Yang",6500,monthly,27449.275984028733,2025-03-01
+healthservices_plus,HealthServices Plus,"Commission Accrual - Thompson, Moore and Castro",6000,monthly,24135.8753612307,2025-12-08
+healthservices_plus,HealthServices Plus,Marketing Campaign Accrual - Hall-Sullivan,7000,quarterly,27309.99321530279,2025-05-05
+healthservices_plus,HealthServices Plus,Legal Fees Accrual - Lopez Ltd,6500,monthly,25949.37292078235,2025-06-15
+healthservices_plus,HealthServices Plus,Equipment Maintenance - Foster-Mclaughlin,6300,quarterly,4533.164864445357,2025-11-23
+healthservices_plus,HealthServices Plus,Legal Fees Accrual - Cole Group,6500,monthly,29954.469155061313,2025-02-21
+healthservices_plus,HealthServices Plus,Consulting Fees Accrual - Smith-Lewis,6500,monthly,53441.58492893214,2025-07-01
+healthservices_plus,HealthServices Plus,Freight/Shipping Accrual - Goodwin-Stokes,5200,monthly,27383.34241516511,2025-01-06
+healthservices_plus,HealthServices Plus,Audit Fees Accrual - Ray PLC,6500,annual,53720.22850616388,2025-02-06
+healthservices_plus,HealthServices Plus,Freight/Shipping Accrual - Diaz and Sons,5200,monthly,42744.58432265911,2025-11-09
+healthservices_plus,HealthServices Plus,Contractor Fees Accrual - Wilson-Lambert,6500,monthly,37205.561944525674,2025-01-23
+healthservices_plus,HealthServices Plus,Consulting Fees Accrual - Rose-Fowler,6500,monthly,16539.113364167675,2025-06-14
+healthservices_plus,HealthServices Plus,"Travel Expense Accrual - Price, Long and Wilson",7200,monthly,28585.635428786012,2025-10-07
+healthservices_plus,HealthServices Plus,Server Hosting Accrual - Bruce-Williamson,6300,monthly,37914.750984970546,2025-06-19
+healthservices_plus,HealthServices Plus,"Commission Accrual - Mccarthy, Evans and Mendez",6000,monthly,28214.865733509945,2025-08-18
+healthservices_plus,HealthServices Plus,Interest Expense Accrual - Powers LLC,9500,monthly,37438.70328182907,2025-09-10
+healthservices_plus,HealthServices Plus,Marketing Campaign Accrual - Allen Inc,7000,quarterly,19674.43060850902,2025-09-15
+healthservices_plus,HealthServices Plus,Software License Accrual - Brooks and Sons,6300,monthly,25434.2444659088,2025-02-19
+healthservices_plus,HealthServices Plus,"Freight/Shipping Accrual - Price, Carlson and Andrews",5200,monthly,26132.017540607572,2025-06-03
+healthservices_plus,HealthServices Plus,Freight/Shipping Accrual - Lopez-Reid,5200,monthly,57478.58092417627,2025-06-23
+healthservices_plus,HealthServices Plus,"Legal Fees Accrual - Ellison, Arias and Thompson",6500,monthly,42533.9551101164,2025-02-07
+healthservices_plus,HealthServices Plus,Interest Expense Accrual - Burns and Sons,9500,monthly,12602.668078536526,2025-05-03
+healthservices_plus,HealthServices Plus,Warranty Provision - Edwards Group,5200,annual,18956.265394997048,2025-04-05
+healthservices_plus,HealthServices Plus,"Legal Fees Accrual - Brown, Howard and Smith",6500,monthly,40235.34331050855,2025-02-12
+healthservices_plus,HealthServices Plus,Equipment Maintenance - Lee Group,6300,quarterly,31132.503924927554,2025-05-13
+healthservices_plus,HealthServices Plus,"Contractor Fees Accrual - Wagner, Simpson and Cohen",6500,monthly,24495.350289872575,2025-04-11
+logisticspro,LogisticsPro,Rent Expense,6200,monthly,333333.3333333334,2025-12-31
+logisticspro,LogisticsPro,Utilities,6300,monthly,133333.33333333334,2025-12-31
+logisticspro,LogisticsPro,Insurance,6400,quarterly,800000.0,2025-12-31
+logisticspro,LogisticsPro,Professional Fees,6500,monthly,200000.0,2025-12-31
+logisticspro,LogisticsPro,Bonus Accrual,6000,annual,4000000.0,2025-12-31
+logisticspro,LogisticsPro,Commission Accrual - Mckinney-Wallace,6000,monthly,108067.90664938805,2025-03-16
+logisticspro,LogisticsPro,Travel Expense Accrual - Miller Inc,7200,monthly,11930.914114486084,2025-10-09
+logisticspro,LogisticsPro,Warranty Provision - Carter LLC,5200,annual,53040.99493764182,2025-01-19
+logisticspro,LogisticsPro,Audit Fees Accrual - Medina and Sons,6500,annual,40721.87563452841,2025-02-06
+logisticspro,LogisticsPro,Property Tax Accrual - Cunningham-Barton,6300,annual,58338.790326593204,2025-03-26
+logisticspro,LogisticsPro,Consulting Fees Accrual - Dunn-Wilson,6500,monthly,100656.17723810296,2025-01-21
+logisticspro,LogisticsPro,Property Tax Accrual - Adams PLC,6300,annual,86857.4493561902,2025-02-09
+logisticspro,LogisticsPro,Travel Expense Accrual - Weaver-Sherman,7200,monthly,104165.97965093816,2025-09-01
+logisticspro,LogisticsPro,"Marketing Campaign Accrual - Alexander, Robinson and Coleman",7000,quarterly,113596.88013771702,2025-11-06
+logisticspro,LogisticsPro,"Commission Accrual - Greer, Potter and Evans",6000,monthly,104432.5644624806,2025-04-13
+logisticspro,LogisticsPro,Legal Fees Accrual - Cole LLC,6500,monthly,121649.75752902264,2025-08-26
+logisticspro,LogisticsPro,Software License Accrual - Gonzales Inc,6300,monthly,33977.23693078567,2025-07-12
+logisticspro,LogisticsPro,Audit Fees Accrual - Clark Ltd,6500,annual,32115.436360166175,2025-06-23
+logisticspro,LogisticsPro,"Consulting Fees Accrual - Norris, Callahan and Bishop",6500,monthly,25394.64212923528,2025-05-11
+logisticspro,LogisticsPro,Marketing Campaign Accrual - Martin-Taylor,7000,quarterly,12982.285210560805,2025-01-02
+logisticspro,LogisticsPro,Contractor Fees Accrual - Li Inc,6500,monthly,128890.95619023129,2025-07-14
+logisticspro,LogisticsPro,"Marketing Campaign Accrual - Bell, Campbell and Ryan",7000,quarterly,131162.28159501994,2025-12-11
+logisticspro,LogisticsPro,Commission Accrual - Werner-Carter,6000,monthly,39318.6085058389,2025-08-09
+logisticspro,LogisticsPro,"Warranty Provision - Adams, Hodge and Duke",5200,annual,124753.80529665649,2025-07-05
+logisticspro,LogisticsPro,"Marketing Campaign Accrual - Ochoa, Taylor and Brady",7000,quarterly,49945.44601700419,2025-04-13
+logisticspro,LogisticsPro,Marketing Campaign Accrual - Sellers-Riddle,7000,quarterly,64877.977150699444,2025-06-20
+logisticspro,LogisticsPro,"Audit Fees Accrual - Martinez, Cline and Wright",6500,annual,22573.73300995369,2025-09-26
+logisticspro,LogisticsPro,"Travel Expense Accrual - Morris, Wright and Bridges",7200,monthly,47636.09497935826,2025-03-01
+logisticspro,LogisticsPro,Legal Fees Accrual - Burns-Ray,6500,monthly,28502.27253332106,2025-03-12
+logisticspro,LogisticsPro,Interest Expense Accrual - Burton-Brooks,9500,monthly,17280.18985611314,2025-03-12
+logisticspro,LogisticsPro,Consulting Fees Accrual - Schultz Inc,6500,monthly,15900.470570409636,2025-06-07
+logisticspro,LogisticsPro,Equipment Maintenance - Robertson-Ramirez,6300,quarterly,10636.738055456452,2025-06-03
+logisticspro,LogisticsPro,Server Hosting Accrual - Gibson-Freeman,6300,monthly,130666.66507492385,2025-05-24
+logisticspro,LogisticsPro,"Contractor Fees Accrual - Smith, Schroeder and Oconnor",6500,monthly,102106.91002322089,2025-08-24
+logisticspro,LogisticsPro,"Audit Fees Accrual - Stanton, Reid and Terry",6500,annual,91440.33414019665,2025-02-20
+logisticspro,LogisticsPro,Server Hosting Accrual - Flynn Group,6300,monthly,44273.45207395211,2025-10-07
+logisticspro,LogisticsPro,Interest Expense Accrual - Donaldson and Sons,9500,monthly,19236.77088982626,2025-08-16
+logisticspro,LogisticsPro,Server Hosting Accrual - Adams-Clayton,6300,monthly,22994.3274426432,2025-02-23
+logisticspro,LogisticsPro,Audit Fees Accrual - Kelley-Anderson,6500,annual,85597.46147472457,2025-11-18
+logisticspro,LogisticsPro,Software License Accrual - Kramer-Shannon,6300,monthly,18907.80732755038,2025-05-22
+logisticspro,LogisticsPro,Interest Expense Accrual - Williams Ltd,9500,monthly,103332.3406477711,2025-02-17
+logisticspro,LogisticsPro,Audit Fees Accrual - Smith-Noble,6500,annual,116435.45388876379,2025-10-05
+logisticspro,LogisticsPro,Server Hosting Accrual - Alexander Inc,6300,monthly,43290.650999709724,2025-03-26
+logisticspro,LogisticsPro,Audit Fees Accrual - Harris-Barker,6500,annual,64080.54502896936,2025-05-14
+logisticspro,LogisticsPro,Legal Fees Accrual - Khan LLC,6500,monthly,16664.44830486556,2025-05-17
+logisticspro,LogisticsPro,Commission Accrual - Baxter LLC,6000,monthly,71712.26312062421,2025-01-26
+logisticspro,LogisticsPro,Consulting Fees Accrual - Pena LLC,6500,monthly,73707.2100981881,2025-03-21
+logisticspro,LogisticsPro,Commission Accrual - Watson Ltd,6000,monthly,49855.76470524806,2025-02-23
+logisticspro,LogisticsPro,Consulting Fees Accrual - Williams Ltd,6500,monthly,113926.10023683442,2025-07-08
+logisticspro,LogisticsPro,Audit Fees Accrual - Barber-Fischer,6500,annual,81134.2944866765,2025-06-17
+logisticspro,LogisticsPro,Property Tax Accrual - Rios-Padilla,6300,annual,36856.046679546285,2025-03-24
+logisticspro,LogisticsPro,Marketing Campaign Accrual - Lewis Inc,7000,quarterly,73516.52827595003,2025-09-04
+logisticspro,LogisticsPro,Freight/Shipping Accrual - Wheeler PLC,5200,monthly,36920.386984456876,2025-05-11
+logisticspro,LogisticsPro,"Warranty Provision - Wallace, Smith and Cooper",5200,annual,105267.59819231067,2025-01-16
+logisticspro,LogisticsPro,Commission Accrual - Mcneil Group,6000,monthly,47598.39418872618,2025-10-16
+logisticspro,LogisticsPro,"Contractor Fees Accrual - Anderson, Jones and Reyes",6500,monthly,17054.693886370434,2025-03-17
+logisticspro,LogisticsPro,"Marketing Campaign Accrual - Shaffer, Garcia and Richardson",7000,quarterly,128965.60297640375,2025-04-16
+logisticspro,LogisticsPro,Legal Fees Accrual - Taylor-Ayala,6500,monthly,30028.457474006893,2025-06-24
+logisticspro,LogisticsPro,Warranty Provision - May Ltd,5200,annual,102872.55217081291,2025-02-09
+logisticspro,LogisticsPro,Server Hosting Accrual - Jones PLC,6300,monthly,90777.51752743356,2025-06-03
+logisticspro,LogisticsPro,Software License Accrual - Bishop and Sons,6300,monthly,104942.90825901966,2025-01-23
+logisticspro,LogisticsPro,Legal Fees Accrual - Bell-Lewis,6500,monthly,126405.558431874,2025-02-15
+logisticspro,LogisticsPro,"Equipment Maintenance - Hernandez, Jenkins and Parks",6300,quarterly,114655.40168423006,2025-10-22
+logisticspro,LogisticsPro,Commission Accrual - Miller Inc,6000,monthly,51320.37056473219,2025-10-24
+logisticspro,LogisticsPro,Warranty Provision - Goodwin PLC,5200,annual,121415.47835638869,2025-10-17
+logisticspro,LogisticsPro,"Consulting Fees Accrual - Cruz, Richmond and Edwards",6500,monthly,69117.14918678164,2025-10-16
+logisticspro,LogisticsPro,Contractor Fees Accrual - Wright Ltd,6500,monthly,126210.40841352183,2025-06-27
+logisticspro,LogisticsPro,Interest Expense Accrual - Wright PLC,9500,monthly,47394.181119523164,2025-04-18
+logisticspro,LogisticsPro,"Consulting Fees Accrual - Griffith, Mitchell and Pugh",6500,monthly,40834.04567734383,2025-10-09
+logisticspro,LogisticsPro,Server Hosting Accrual - Abbott Ltd,6300,monthly,64119.222551255465,2025-08-20
+logisticspro,LogisticsPro,Travel Expense Accrual - Harris-Lawson,7200,monthly,91794.20367048649,2025-03-21
+logisticspro,LogisticsPro,Server Hosting Accrual - Adkins LLC,6300,monthly,7162.994160471813,2025-11-17
+logisticspro,LogisticsPro,"Commission Accrual - Brown, Hurst and Blevins",6000,monthly,71231.96953650276,2025-07-19
+logisticspro,LogisticsPro,Server Hosting Accrual - Cruz-Allen,6300,monthly,81162.63495926163,2025-11-05
+logisticspro,LogisticsPro,"Marketing Campaign Accrual - Wheeler, Rice and Levine",7000,quarterly,102465.94561750392,2025-02-11
+logisticspro,LogisticsPro,Freight/Shipping Accrual - Peck-Anderson,5200,monthly,46373.79891388372,2025-04-15
+logisticspro,LogisticsPro,"Software License Accrual - Fisher, Payne and Thompson",6300,monthly,58663.17040166806,2025-02-06
+logisticspro,LogisticsPro,Commission Accrual - Best-Townsend,6000,monthly,114265.49445761702,2025-03-11
+logisticspro,LogisticsPro,Server Hosting Accrual - Matthews Inc,6300,monthly,52477.703871372076,2025-11-08
+logisticspro,LogisticsPro,Equipment Maintenance - Lewis-Livingston,6300,quarterly,21614.096705120817,2025-02-23
+logisticspro,LogisticsPro,Consulting Fees Accrual - Hunter-Fuller,6500,monthly,71553.00475765967,2025-06-10
+logisticspro,LogisticsPro,"Property Tax Accrual - Wang, Henderson and Morales",6300,annual,132519.90189043438,2025-11-12
+logisticspro,LogisticsPro,"Server Hosting Accrual - Herrera, Jensen and Ramirez",6300,monthly,28630.168386108453,2025-07-14
+logisticspro,LogisticsPro,Contractor Fees Accrual - Miller-Mccall,6500,monthly,30397.260234726593,2025-07-25
+logisticspro,LogisticsPro,Marketing Campaign Accrual - Herrera Group,7000,quarterly,101112.9221192636,2025-03-16
+logisticspro,LogisticsPro,"Travel Expense Accrual - Walters, Davenport and Becker",7200,monthly,69174.13308923118,2025-04-12
+logisticspro,LogisticsPro,Audit Fees Accrual - Collins Group,6500,annual,99123.64577620401,2025-05-04
+logisticspro,LogisticsPro,"Server Hosting Accrual - Ashley, Allen and Sanchez",6300,monthly,68600.45068220393,2025-09-25
+logisticspro,LogisticsPro,Property Tax Accrual - Wilson-Salazar,6300,annual,78425.6343077918,2025-05-26
+logisticspro,LogisticsPro,Audit Fees Accrual - Parker Ltd,6500,annual,13357.946561756313,2025-03-17
+logisticspro,LogisticsPro,"Legal Fees Accrual - Yang, Wilson and Zimmerman",6500,monthly,112615.70006764229,2025-02-06
+logisticspro,LogisticsPro,"Travel Expense Accrual - Smith, Crawford and Reed",7200,monthly,7934.652004157282,2025-12-04
+logisticspro,LogisticsPro,"Server Hosting Accrual - Logan, Le and Jackson",6300,monthly,31707.43839450175,2025-02-15
+logisticspro,LogisticsPro,Commission Accrual - Brady LLC,6000,monthly,70981.93923593749,2025-07-14
+logisticspro,LogisticsPro,"Server Hosting Accrual - Tanner, Wise and Johnson",6300,monthly,37201.48380851998,2025-06-19
+logisticspro,LogisticsPro,Contractor Fees Accrual - Nelson-Brown,6500,monthly,23846.038027593033,2025-02-24
+logisticspro,LogisticsPro,"Marketing Campaign Accrual - Proctor, Burton and Crawford",7000,quarterly,19452.605903810523,2025-06-02
+logisticspro,LogisticsPro,"Contractor Fees Accrual - Ward, Porter and Bradley",6500,monthly,125414.28183721993,2025-11-22
+logisticspro,LogisticsPro,Travel Expense Accrual - Moore-Ayala,7200,monthly,24557.53508336393,2025-02-12
+logisticspro,LogisticsPro,"Server Hosting Accrual - Craig, Wilson and Yang",6300,monthly,33178.76960566642,2025-12-08
+logisticspro,LogisticsPro,Server Hosting Accrual - Williams Inc,6300,monthly,6827.2897426287645,2025-05-02
+logisticspro,LogisticsPro,Warranty Provision - Williams LLC,5200,annual,89032.30900519712,2025-03-20
+logisticspro,LogisticsPro,Equipment Maintenance - Mora-White,6300,quarterly,124044.30349233687,2025-11-18
+logisticspro,LogisticsPro,Consulting Fees Accrual - Tran Ltd,6500,monthly,57619.65239991532,2025-08-08
+logisticspro,LogisticsPro,"Freight/Shipping Accrual - Rios, Walker and Wright",5200,monthly,119241.98127503452,2025-05-08
+logisticspro,LogisticsPro,"Software License Accrual - Flores, Mckenzie and Duncan",6300,monthly,51089.90647899735,2025-05-01
+logisticspro,LogisticsPro,Legal Fees Accrual - Shaw Inc,6500,monthly,40606.08168020073,2025-08-07
+logisticspro,LogisticsPro,Freight/Shipping Accrual - Walker PLC,5200,monthly,25845.322898570772,2025-02-07
+logisticspro,LogisticsPro,Contractor Fees Accrual - Finley Inc,6500,monthly,30781.69293095773,2025-07-14
+logisticspro,LogisticsPro,Marketing Campaign Accrual - Cline-Ayala,7000,quarterly,22040.443776158492,2025-04-10
+logisticspro,LogisticsPro,Audit Fees Accrual - Murphy-Tran,6500,annual,51624.61878928205,2025-09-07
+logisticspro,LogisticsPro,Travel Expense Accrual - Wood LLC,7200,monthly,122103.29672074511,2025-03-12
+logisticspro,LogisticsPro,"Freight/Shipping Accrual - Mueller, Stevenson and Sanchez",5200,monthly,129796.71582677725,2025-03-16
+logisticspro,LogisticsPro,Server Hosting Accrual - Vargas-Snyder,6300,monthly,89091.75534894803,2025-03-23
+logisticspro,LogisticsPro,Commission Accrual - Oconnor PLC,6000,monthly,91005.23816923593,2025-07-14
+logisticspro,LogisticsPro,Audit Fees Accrual - Hernandez Group,6500,annual,75589.29358199278,2025-10-09
+logisticspro,LogisticsPro,Property Tax Accrual - Hall LLC,6300,annual,83517.38558286715,2025-10-25
+logisticspro,LogisticsPro,"Software License Accrual - Franco, Wiley and Tapia",6300,monthly,18247.32738914984,2025-09-19
+logisticspro,LogisticsPro,Commission Accrual - Blake Group,6000,monthly,28703.803939428453,2025-11-08
+logisticspro,LogisticsPro,"Freight/Shipping Accrual - Acosta, Garcia and Moreno",5200,monthly,57375.116665362715,2025-03-19
+logisticspro,LogisticsPro,Server Hosting Accrual - Barnes Inc,6300,monthly,90708.77704963663,2025-01-16
+logisticspro,LogisticsPro,Freight/Shipping Accrual - Dawson Inc,5200,monthly,66578.80853509935,2025-06-03
+logisticspro,LogisticsPro,Marketing Campaign Accrual - Morse PLC,7000,quarterly,130136.27696925141,2025-11-16
+logisticspro,LogisticsPro,Audit Fees Accrual - Haynes-Watson,6500,annual,13108.10032720401,2025-06-11
+logisticspro,LogisticsPro,"Warranty Provision - Miller, Davis and Anderson",5200,annual,45054.99641551288,2025-11-02
+logisticspro,LogisticsPro,Interest Expense Accrual - Jones-Bradley,9500,monthly,90827.01296840586,2025-01-10
+industrialsupply_co,IndustrialSupply Co,Rent Expense,6200,monthly,625000.0,2025-12-31
+industrialsupply_co,IndustrialSupply Co,Utilities,6300,monthly,250000.0,2025-12-31
+industrialsupply_co,IndustrialSupply Co,Insurance,6400,quarterly,1500000.0,2025-12-31
+industrialsupply_co,IndustrialSupply Co,Professional Fees,6500,monthly,375000.0,2025-12-31
+industrialsupply_co,IndustrialSupply Co,Bonus Accrual,6000,annual,7500000.0,2025-12-31
+industrialsupply_co,IndustrialSupply Co,Audit Fees Accrual - Bates-Anderson,6500,annual,240883.03012790476,2025-08-05
+industrialsupply_co,IndustrialSupply Co,Travel Expense Accrual - Green-Edwards,7200,monthly,99084.5265359678,2025-06-12
+industrialsupply_co,IndustrialSupply Co,Contractor Fees Accrual - Haynes-Moss,6500,monthly,203416.7229840954,2025-11-01
+industrialsupply_co,IndustrialSupply Co,Warranty Provision - Chavez-Hall,5200,annual,103687.41461473686,2025-08-05
+industrialsupply_co,IndustrialSupply Co,Legal Fees Accrual - Taylor PLC,6500,monthly,115127.6062404582,2025-09-10
+industrialsupply_co,IndustrialSupply Co,Audit Fees Accrual - Moore and Sons,6500,annual,84449.47737389494,2025-07-03
+industrialsupply_co,IndustrialSupply Co,Audit Fees Accrual - Owens-Russell,6500,annual,238529.32151775257,2025-05-22
+industrialsupply_co,IndustrialSupply Co,"Software License Accrual - Howard, Townsend and Hayes",6300,monthly,178355.26817885812,2025-03-23
+industrialsupply_co,IndustrialSupply Co,Consulting Fees Accrual - Baker-Wilson,6500,monthly,184582.50342521933,2025-06-11
+industrialsupply_co,IndustrialSupply Co,Contractor Fees Accrual - Aguirre LLC,6500,monthly,17653.772627941133,2025-03-17
+industrialsupply_co,IndustrialSupply Co,"Consulting Fees Accrual - Terry, Williams and Huff",6500,monthly,103311.29112713662,2025-06-05
+industrialsupply_co,IndustrialSupply Co,Warranty Provision - Hernandez-Dawson,5200,annual,15709.49004771836,2025-02-15
+industrialsupply_co,IndustrialSupply Co,Server Hosting Accrual - Foster-Williams,6300,monthly,214044.0560759602,2025-01-15
+industrialsupply_co,IndustrialSupply Co,Consulting Fees Accrual - Green-Ewing,6500,monthly,171797.7397926177,2025-09-01
+industrialsupply_co,IndustrialSupply Co,Server Hosting Accrual - Crane Group,6300,monthly,58685.08580579952,2025-05-26
+industrialsupply_co,IndustrialSupply Co,"Marketing Campaign Accrual - Adkins, Wright and Murray",7000,quarterly,32538.087904144944,2025-06-24
+industrialsupply_co,IndustrialSupply Co,Property Tax Accrual - Martinez Inc,6300,annual,133508.35739074796,2025-01-20
+industrialsupply_co,IndustrialSupply Co,Interest Expense Accrual - Anderson Group,9500,monthly,113745.70788331363,2025-08-10
+industrialsupply_co,IndustrialSupply Co,Interest Expense Accrual - Parks-Pace,9500,monthly,238301.86938800954,2025-03-11
+industrialsupply_co,IndustrialSupply Co,Server Hosting Accrual - Aguilar LLC,6300,monthly,219478.52866737975,2025-01-17
+industrialsupply_co,IndustrialSupply Co,Interest Expense Accrual - Johnson Inc,9500,monthly,182830.59367360495,2025-06-04
+industrialsupply_co,IndustrialSupply Co,Commission Accrual - Orr Group,6000,monthly,112608.905846194,2025-07-24
+industrialsupply_co,IndustrialSupply Co,Contractor Fees Accrual - Davis LLC,6500,monthly,110928.08615497871,2025-06-04
+industrialsupply_co,IndustrialSupply Co,Equipment Maintenance - Williams Group,6300,quarterly,80491.46725158596,2025-08-03
+industrialsupply_co,IndustrialSupply Co,Equipment Maintenance - Jackson PLC,6300,quarterly,172104.69351787708,2025-06-11
+industrialsupply_co,IndustrialSupply Co,Commission Accrual - Underwood-Foster,6000,monthly,111705.78465608179,2025-07-22
+industrialsupply_co,IndustrialSupply Co,Equipment Maintenance - Reyes Group,6300,quarterly,245251.29750924403,2025-01-26
+industrialsupply_co,IndustrialSupply Co,Equipment Maintenance - Gomez and Sons,6300,quarterly,249842.36649608225,2025-07-12
+industrialsupply_co,IndustrialSupply Co,Commission Accrual - Ramirez-Stephenson,6000,monthly,21413.05616380324,2025-07-07
+industrialsupply_co,IndustrialSupply Co,Freight/Shipping Accrual - Mendez PLC,5200,monthly,118611.12317070022,2025-10-08
+industrialsupply_co,IndustrialSupply Co,Interest Expense Accrual - Holland Group,9500,monthly,121323.64124740128,2025-07-23
+industrialsupply_co,IndustrialSupply Co,Software License Accrual - Andrade-Mendoza,6300,monthly,214014.52485926318,2025-12-17
+industrialsupply_co,IndustrialSupply Co,Audit Fees Accrual - Ramirez and Sons,6500,annual,124078.52634406186,2025-02-27
+industrialsupply_co,IndustrialSupply Co,Contractor Fees Accrual - Gonzalez-Wilkerson,6500,monthly,132133.3657151146,2025-04-10
+industrialsupply_co,IndustrialSupply Co,"Server Hosting Accrual - Wright, Mcknight and Stephens",6300,monthly,158669.71234129646,2025-07-08
+industrialsupply_co,IndustrialSupply Co,Consulting Fees Accrual - Mayo Ltd,6500,monthly,62220.24485372346,2025-07-21
+industrialsupply_co,IndustrialSupply Co,Equipment Maintenance - Castillo-Harrington,6300,quarterly,209057.4370704239,2025-10-11
+industrialsupply_co,IndustrialSupply Co,Travel Expense Accrual - Durham-Shaw,7200,monthly,155127.0074490235,2025-12-11
+industrialsupply_co,IndustrialSupply Co,Interest Expense Accrual - Nelson-Johnson,9500,monthly,165829.01977807953,2025-07-07
+industrialsupply_co,IndustrialSupply Co,"Travel Expense Accrual - Robinson, Huang and Osborne",7200,monthly,133234.42829659063,2025-07-05
+industrialsupply_co,IndustrialSupply Co,Commission Accrual - Stokes Group,6000,monthly,146676.2443174624,2025-08-17
+industrialsupply_co,IndustrialSupply Co,"Software License Accrual - Howard, Silva and Hall",6300,monthly,190663.19782671775,2025-01-10
+industrialsupply_co,IndustrialSupply Co,Server Hosting Accrual - Garcia Ltd,6300,monthly,78499.14242209205,2025-11-16
+industrialsupply_co,IndustrialSupply Co,Contractor Fees Accrual - Adams Ltd,6500,monthly,117143.239589054,2025-10-17
+industrialsupply_co,IndustrialSupply Co,Warranty Provision - Gallagher and Sons,5200,annual,201617.84969891526,2025-02-20
+industrialsupply_co,IndustrialSupply Co,"Legal Fees Accrual - Bradford, Salinas and Kelly",6500,monthly,169329.7597471053,2025-08-24
+industrialsupply_co,IndustrialSupply Co,Contractor Fees Accrual - Thompson PLC,6500,monthly,87214.56293584079,2025-05-09
+industrialsupply_co,IndustrialSupply Co,Software License Accrual - Drake-Wolfe,6300,monthly,23848.074111833776,2025-12-12
+industrialsupply_co,IndustrialSupply Co,"Commission Accrual - Johnson, Haynes and Meza",6000,monthly,106562.93839092336,2025-09-07
+industrialsupply_co,IndustrialSupply Co,"Freight/Shipping Accrual - Thomas, Vaughan and Copeland",5200,monthly,222906.50218031346,2025-09-07
+industrialsupply_co,IndustrialSupply Co,Audit Fees Accrual - Weaver-Thompson,6500,annual,201867.49134186612,2025-06-26
+industrialsupply_co,IndustrialSupply Co,Server Hosting Accrual - Davis and Sons,6300,monthly,123003.41367803176,2025-03-02
+industrialsupply_co,IndustrialSupply Co,"Travel Expense Accrual - Robinson, Fox and Smith",7200,monthly,151852.67825474392,2025-09-05
+industrialsupply_co,IndustrialSupply Co,"Audit Fees Accrual - Harris, Anderson and Love",6500,annual,104470.9364483253,2025-09-26
+industrialsupply_co,IndustrialSupply Co,Software License Accrual - Brown-Hernandez,6300,monthly,183844.17481352336,2025-11-10
+industrialsupply_co,IndustrialSupply Co,"Contractor Fees Accrual - Stark, Schroeder and Mathis",6500,monthly,129067.44655116019,2025-05-06
+industrialsupply_co,IndustrialSupply Co,Warranty Provision - Yu-Brooks,5200,annual,170641.21947636583,2025-07-09
+industrialsupply_co,IndustrialSupply Co,"Freight/Shipping Accrual - Foster, Garcia and Turner",5200,monthly,42457.69377883612,2025-06-14
+industrialsupply_co,IndustrialSupply Co,Travel Expense Accrual - Daugherty Ltd,7200,monthly,17496.264334361298,2025-11-20
+industrialsupply_co,IndustrialSupply Co,Property Tax Accrual - Conner-Yu,6300,annual,59573.98799343592,2025-05-18
+industrialsupply_co,IndustrialSupply Co,"Audit Fees Accrual - Stewart, Mann and Hoffman",6500,annual,242593.48901222856,2025-08-01
+industrialsupply_co,IndustrialSupply Co,"Warranty Provision - Buchanan, Walker and Chapman",5200,annual,143525.89235403467,2025-02-18
+industrialsupply_co,IndustrialSupply Co,Commission Accrual - Gray Ltd,6000,monthly,34986.73524488883,2025-06-23
+industrialsupply_co,IndustrialSupply Co,"Consulting Fees Accrual - Phillips, Thompson and Smith",6500,monthly,155144.07443195584,2025-06-25
+industrialsupply_co,IndustrialSupply Co,"Equipment Maintenance - Fry, Myers and Gamble",6300,quarterly,108857.17574297509,2025-06-20
+industrialsupply_co,IndustrialSupply Co,"Audit Fees Accrual - Johnson, Guzman and Mccall",6500,annual,245700.57075837086,2025-12-17
+industrialsupply_co,IndustrialSupply Co,"Warranty Provision - Walker, Cunningham and Zuniga",5200,annual,76161.20700242647,2025-04-18
+industrialsupply_co,IndustrialSupply Co,Equipment Maintenance - Rivera Inc,6300,quarterly,140303.7398844556,2025-11-27
+industrialsupply_co,IndustrialSupply Co,Legal Fees Accrual - Reed LLC,6500,monthly,194508.42913238014,2025-07-10
+industrialsupply_co,IndustrialSupply Co,Warranty Provision - Fields Inc,5200,annual,166285.9514479137,2025-11-09
+industrialsupply_co,IndustrialSupply Co,"Consulting Fees Accrual - Santiago, Daniel and Rogers",6500,monthly,166863.62331439866,2025-04-05
+industrialsupply_co,IndustrialSupply Co,Legal Fees Accrual - Baker and Sons,6500,monthly,40302.79808319238,2025-06-12
+industrialsupply_co,IndustrialSupply Co,"Marketing Campaign Accrual - Jones, Scott and Rodriguez",7000,quarterly,185296.22091514766,2025-03-18
+industrialsupply_co,IndustrialSupply Co,Marketing Campaign Accrual - Williams Group,7000,quarterly,160361.65698528566,2025-03-15
+industrialsupply_co,IndustrialSupply Co,"Travel Expense Accrual - Barnes, Jackson and Gutierrez",7200,monthly,39191.65891923739,2025-02-20
+industrialsupply_co,IndustrialSupply Co,Warranty Provision - Bell-Bennett,5200,annual,113288.35618773822,2025-01-17
+industrialsupply_co,IndustrialSupply Co,Server Hosting Accrual - Kramer-Lane,6300,monthly,28127.07672636926,2025-07-14
+industrialsupply_co,IndustrialSupply Co,"Commission Accrual - Perez, Hayes and Lloyd",6000,monthly,64203.7022285927,2025-04-21
+industrialsupply_co,IndustrialSupply Co,Marketing Campaign Accrual - Phillips LLC,7000,quarterly,224187.05970653324,2025-07-25
+industrialsupply_co,IndustrialSupply Co,Commission Accrual - Lynn-Jones,6000,monthly,65172.629334217265,2025-01-07
+industrialsupply_co,IndustrialSupply Co,Legal Fees Accrual - Barron and Sons,6500,monthly,246054.46485938597,2025-08-11
+industrialsupply_co,IndustrialSupply Co,"Interest Expense Accrual - Jones, Mcmahon and Spence",9500,monthly,32631.961676254126,2025-04-04
+industrialsupply_co,IndustrialSupply Co,Server Hosting Accrual - Wheeler-Austin,6300,monthly,229845.4698461628,2025-07-19
+industrialsupply_co,IndustrialSupply Co,Freight/Shipping Accrual - Bush-Reynolds,5200,monthly,231752.5690416176,2025-08-16
+industrialsupply_co,IndustrialSupply Co,"Legal Fees Accrual - Martin, Preston and Moore",6500,monthly,213308.8175746331,2025-07-11
+industrialsupply_co,IndustrialSupply Co,Equipment Maintenance - Rivera and Sons,6300,quarterly,67814.18667925188,2025-02-07
+industrialsupply_co,IndustrialSupply Co,Interest Expense Accrual - Terry-Bowen,9500,monthly,49476.99196703407,2025-07-04
+industrialsupply_co,IndustrialSupply Co,"Warranty Provision - Fernandez, Guerrero and Evans",5200,annual,124528.45713666225,2025-07-13
+industrialsupply_co,IndustrialSupply Co,Marketing Campaign Accrual - Williams PLC,7000,quarterly,249658.19156408682,2025-12-19
+industrialsupply_co,IndustrialSupply Co,"Commission Accrual - Larsen, Hernandez and Ward",6000,monthly,99274.62486828004,2025-05-02
+industrialsupply_co,IndustrialSupply Co,Interest Expense Accrual - Miller-Colon,9500,monthly,226637.41700301052,2025-08-06
+industrialsupply_co,IndustrialSupply Co,"Equipment Maintenance - Greene, Gonzalez and Johnson",6300,quarterly,64853.99766199581,2025-09-07
+industrialsupply_co,IndustrialSupply Co,Property Tax Accrual - Little Inc,6300,annual,171462.41138633163,2025-11-07
+industrialsupply_co,IndustrialSupply Co,Audit Fees Accrual - Anthony-Parker,6500,annual,156656.11511513803,2025-10-06
+industrialsupply_co,IndustrialSupply Co,Legal Fees Accrual - Ruiz-Jacobson,6500,monthly,145251.3945642145,2025-12-07
+industrialsupply_co,IndustrialSupply Co,Interest Expense Accrual - Davis-Stephens,9500,monthly,32952.57624526378,2025-01-19
+industrialsupply_co,IndustrialSupply Co,Travel Expense Accrual - Watson Group,7200,monthly,46803.66498683093,2025-12-11
+industrialsupply_co,IndustrialSupply Co,Legal Fees Accrual - Lopez-Williams,6500,monthly,87856.13364677751,2025-05-20
+industrialsupply_co,IndustrialSupply Co,Legal Fees Accrual - Marshall-Perez,6500,monthly,14517.699919212258,2025-02-09
+industrialsupply_co,IndustrialSupply Co,Consulting Fees Accrual - Elliott-Hernandez,6500,monthly,80237.78935516637,2025-01-23
+industrialsupply_co,IndustrialSupply Co,"Consulting Fees Accrual - Contreras, Miller and Cooper",6500,monthly,191796.47819894948,2025-05-26
+industrialsupply_co,IndustrialSupply Co,"Marketing Campaign Accrual - Gutierrez, Avila and Perez",7000,quarterly,153491.5389629982,2025-09-02
+industrialsupply_co,IndustrialSupply Co,Commission Accrual - Randall PLC,6000,monthly,173162.1340794476,2025-04-04
+industrialsupply_co,IndustrialSupply Co,Travel Expense Accrual - Sheppard-Mcdaniel,7200,monthly,178040.59080938745,2025-06-05
+industrialsupply_co,IndustrialSupply Co,Commission Accrual - Armstrong-Young,6000,monthly,112309.28042929118,2025-07-07
+industrialsupply_co,IndustrialSupply Co,Software License Accrual - Miller-Orr,6300,monthly,119933.8466386951,2025-08-04
+industrialsupply_co,IndustrialSupply Co,"Legal Fees Accrual - Johnson, Duncan and Black",6500,monthly,30996.259909181554,2025-08-20
+industrialsupply_co,IndustrialSupply Co,"Equipment Maintenance - Byrd, Oliver and Martinez",6300,quarterly,100491.71630163462,2025-08-03
+industrialsupply_co,IndustrialSupply Co,Interest Expense Accrual - Thompson-Joyce,9500,monthly,169751.55862944256,2025-02-15
+industrialsupply_co,IndustrialSupply Co,Travel Expense Accrual - Stokes and Sons,7200,monthly,33072.19320298983,2025-02-22
+industrialsupply_co,IndustrialSupply Co,Consulting Fees Accrual - Henderson Ltd,6500,monthly,93176.99688890194,2025-01-05
+industrialsupply_co,IndustrialSupply Co,Freight/Shipping Accrual - Harris-Carson,5200,monthly,71848.30652733878,2025-09-14
+industrialsupply_co,IndustrialSupply Co,Contractor Fees Accrual - Flowers LLC,6500,monthly,177590.95628711977,2025-03-17
+industrialsupply_co,IndustrialSupply Co,Consulting Fees Accrual - Bartlett-Sloan,6500,monthly,105202.37257461924,2025-12-12
+industrialsupply_co,IndustrialSupply Co,Equipment Maintenance - Miller PLC,6300,quarterly,226703.5232903611,2025-08-17
+industrialsupply_co,IndustrialSupply Co,Marketing Campaign Accrual - Arnold-Gates,7000,quarterly,154143.4799269596,2025-04-11
+industrialsupply_co,IndustrialSupply Co,"Interest Expense Accrual - Ellis, Marks and Buchanan",9500,monthly,136780.4842088093,2025-10-10
+industrialsupply_co,IndustrialSupply Co,"Warranty Provision - Matthews, Harrington and Rodriguez",5200,annual,206915.89221361312,2025-04-24
+industrialsupply_co,IndustrialSupply Co,Server Hosting Accrual - Hernandez PLC,6300,monthly,85733.6288980972,2025-07-27
+industrialsupply_co,IndustrialSupply Co,"Freight/Shipping Accrual - Chang, Ayers and Buckley",5200,monthly,156293.0652600188,2025-05-06
+industrialsupply_co,IndustrialSupply Co,"Legal Fees Accrual - Chan, Floyd and Dillon",6500,monthly,36688.7254713159,2025-06-09
+dataanalytics_corp,DataAnalytics Corp,Rent Expense,6200,monthly,104166.66666666667,2025-12-31
+dataanalytics_corp,DataAnalytics Corp,Utilities,6300,monthly,41666.666666666664,2025-12-31
+dataanalytics_corp,DataAnalytics Corp,Insurance,6400,quarterly,249999.99999999997,2025-12-31
+dataanalytics_corp,DataAnalytics Corp,Professional Fees,6500,monthly,62499.99999999999,2025-12-31
+dataanalytics_corp,DataAnalytics Corp,Bonus Accrual,6000,annual,1250000.0,2025-12-31
+dataanalytics_corp,DataAnalytics Corp,Contractor Fees Accrual - Humphrey-Baker,6500,monthly,25444.259790302363,2025-10-08
+dataanalytics_corp,DataAnalytics Corp,"Property Tax Accrual - Washington, Lynch and Johnson",6300,annual,14184.042875831838,2025-06-06
+dataanalytics_corp,DataAnalytics Corp,Travel Expense Accrual - Powell-Montgomery,7200,monthly,32937.869418345916,2025-01-14
+dataanalytics_corp,DataAnalytics Corp,"Software License Accrual - Steele, Williams and Preston",6300,monthly,13397.890676259956,2025-06-11
+dataanalytics_corp,DataAnalytics Corp,Server Hosting Accrual - Vaughn-Williams,6300,monthly,24086.55306204214,2025-07-07
+dataanalytics_corp,DataAnalytics Corp,Warranty Provision - Mccall-Prince,5200,annual,34454.125377497854,2025-01-13
+dataanalytics_corp,DataAnalytics Corp,Audit Fees Accrual - Morgan LLC,6500,annual,39602.927912463136,2025-08-24
+dataanalytics_corp,DataAnalytics Corp,Interest Expense Accrual - Ramirez-Vasquez,9500,monthly,37980.13535303517,2025-07-09
+dataanalytics_corp,DataAnalytics Corp,"Freight/Shipping Accrual - Cohen, Compton and Perez",5200,monthly,19888.074632050302,2025-06-15
+dataanalytics_corp,DataAnalytics Corp,Property Tax Accrual - Mccann-Ramos,6300,annual,25911.761888572077,2025-06-03
+dataanalytics_corp,DataAnalytics Corp,Contractor Fees Accrual - Adams-Butler,6500,monthly,12678.54230560761,2025-04-10
+dataanalytics_corp,DataAnalytics Corp,"Travel Expense Accrual - Davis, Alexander and Mcintyre",7200,monthly,29226.13043264362,2025-02-18
+dataanalytics_corp,DataAnalytics Corp,Commission Accrual - Figueroa-Malone,6000,monthly,9920.953283007328,2025-02-20
+dataanalytics_corp,DataAnalytics Corp,Interest Expense Accrual - Nicholson-Robertson,9500,monthly,9142.289033616895,2025-08-20
+dataanalytics_corp,DataAnalytics Corp,Audit Fees Accrual - Jones Ltd,6500,annual,22713.126611160857,2025-07-06
+dataanalytics_corp,DataAnalytics Corp,"Consulting Fees Accrual - Powell, Deleon and Warren",6500,monthly,7426.231740335832,2025-11-01
+dataanalytics_corp,DataAnalytics Corp,"Audit Fees Accrual - Johnson, Lee and Whitaker",6500,annual,16293.780403137522,2025-03-02
+dataanalytics_corp,DataAnalytics Corp,Marketing Campaign Accrual - Wright Group,7000,quarterly,31630.39676726076,2025-07-21
+dataanalytics_corp,DataAnalytics Corp,Contractor Fees Accrual - Hull Ltd,6500,monthly,4966.793027830823,2025-12-22
+dataanalytics_corp,DataAnalytics Corp,Software License Accrual - Hill Group,6300,monthly,8099.215556264527,2025-01-24
+dataanalytics_corp,DataAnalytics Corp,"Consulting Fees Accrual - Sanders, Leblanc and Maldonado",6500,monthly,36651.888733118416,2025-11-24
+dataanalytics_corp,DataAnalytics Corp,Server Hosting Accrual - Watson PLC,6300,monthly,7296.835768584889,2025-08-13
+dataanalytics_corp,DataAnalytics Corp,Contractor Fees Accrual - Thompson-Harrell,6500,monthly,36697.972838310845,2025-02-16
+dataanalytics_corp,DataAnalytics Corp,"Travel Expense Accrual - Arnold, Cooper and Monroe",7200,monthly,28027.674146609505,2025-01-11
+dataanalytics_corp,DataAnalytics Corp,Property Tax Accrual - Curry-Barker,6300,annual,2781.7875904031484,2025-05-17
+dataanalytics_corp,DataAnalytics Corp,Freight/Shipping Accrual - Johnson-Williams,5200,monthly,17951.584515479786,2025-10-11
+dataanalytics_corp,DataAnalytics Corp,"Property Tax Accrual - Chan, Lewis and Walker",6300,annual,4962.477028680695,2025-11-10
+dataanalytics_corp,DataAnalytics Corp,Consulting Fees Accrual - Byrd LLC,6500,monthly,18520.76523725748,2025-10-10
+dataanalytics_corp,DataAnalytics Corp,"Freight/Shipping Accrual - Ortiz, Smith and Deleon",5200,monthly,28281.97069184397,2025-08-26
+dataanalytics_corp,DataAnalytics Corp,"Freight/Shipping Accrual - Smith, Buck and Holland",5200,monthly,13748.595891302148,2025-08-07
+dataanalytics_corp,DataAnalytics Corp,"Commission Accrual - Owen, Walker and Franklin",6000,monthly,17083.671430078426,2025-09-22
+dataanalytics_corp,DataAnalytics Corp,Audit Fees Accrual - Marquez-Fletcher,6500,annual,35779.08787474821,2025-01-09
+dataanalytics_corp,DataAnalytics Corp,Software License Accrual - Coleman-Bennett,6300,monthly,23659.551759037317,2025-04-08
+dataanalytics_corp,DataAnalytics Corp,Equipment Maintenance - Stevens-Robinson,6300,quarterly,5984.146201762303,2025-09-22
+dataanalytics_corp,DataAnalytics Corp,Audit Fees Accrual - Byrd-Holloway,6500,annual,34689.884950695196,2025-11-07
+dataanalytics_corp,DataAnalytics Corp,Interest Expense Accrual - Silva-Smith,9500,monthly,8177.71153054911,2025-07-16
+dataanalytics_corp,DataAnalytics Corp,"Marketing Campaign Accrual - Levy, Franco and Hoffman",7000,quarterly,25489.0038115451,2025-03-05
+dataanalytics_corp,DataAnalytics Corp,"Commission Accrual - Lynch, Evans and Rodriguez",6000,monthly,34841.75652527779,2025-05-17
+dataanalytics_corp,DataAnalytics Corp,Freight/Shipping Accrual - Rogers LLC,5200,monthly,33218.929053747124,2025-08-01
+dataanalytics_corp,DataAnalytics Corp,"Audit Fees Accrual - Nguyen, Hill and Douglas",6500,annual,34037.440285830744,2025-04-18
+dataanalytics_corp,DataAnalytics Corp,"Warranty Provision - Evans, Hernandez and Cannon",5200,annual,39032.59791613998,2025-08-24
+dataanalytics_corp,DataAnalytics Corp,Software License Accrual - Trujillo PLC,6300,monthly,28384.50517660819,2025-09-13
+dataanalytics_corp,DataAnalytics Corp,Audit Fees Accrual - Guerrero-Becker,6500,annual,37254.44267076086,2025-08-02
+dataanalytics_corp,DataAnalytics Corp,"Legal Fees Accrual - Johnson, Jimenez and Phillips",6500,monthly,32334.9590902469,2025-09-03
+dataanalytics_corp,DataAnalytics Corp,Interest Expense Accrual - Sullivan-Doyle,9500,monthly,35866.34481426773,2025-10-01
+dataanalytics_corp,DataAnalytics Corp,"Freight/Shipping Accrual - Erickson, Armstrong and Lee",5200,monthly,28967.213106712214,2025-12-15
+dataanalytics_corp,DataAnalytics Corp,"Property Tax Accrual - Reeves, Parks and Little",6300,annual,18229.1468725492,2025-09-26
+dataanalytics_corp,DataAnalytics Corp,Travel Expense Accrual - Knox-Powers,7200,monthly,22600.116096155158,2025-07-07
+dataanalytics_corp,DataAnalytics Corp,"Contractor Fees Accrual - Evans, Jackson and Sandoval",6500,monthly,2139.871913550745,2025-09-27
+dataanalytics_corp,DataAnalytics Corp,"Interest Expense Accrual - White, Davis and Anderson",9500,monthly,9111.667655315068,2025-02-09
+dataanalytics_corp,DataAnalytics Corp,Server Hosting Accrual - Hardy-Hansen,6300,monthly,4584.5360546162665,2025-01-19
+dataanalytics_corp,DataAnalytics Corp,Server Hosting Accrual - Arroyo LLC,6300,monthly,8577.517035502851,2025-02-09
+dataanalytics_corp,DataAnalytics Corp,"Consulting Fees Accrual - Davis, Kelly and Garner",6500,monthly,37936.20629602606,2025-04-04
+dataanalytics_corp,DataAnalytics Corp,Marketing Campaign Accrual - Fisher-Eaton,7000,quarterly,36968.02784722447,2025-10-04
+dataanalytics_corp,DataAnalytics Corp,Marketing Campaign Accrual - Green-Carter,7000,quarterly,36521.819968506556,2025-06-12
+dataanalytics_corp,DataAnalytics Corp,Property Tax Accrual - Ruiz Ltd,6300,annual,13453.95042221726,2025-10-05
+dataanalytics_corp,DataAnalytics Corp,"Equipment Maintenance - Carpenter, Oliver and Kennedy",6300,quarterly,14461.567932682714,2025-10-10
+dataanalytics_corp,DataAnalytics Corp,Commission Accrual - Mason Ltd,6000,monthly,16136.02095122643,2025-07-21
+dataanalytics_corp,DataAnalytics Corp,Legal Fees Accrual - Moreno-Gutierrez,6500,monthly,25789.12250081047,2025-12-20
+dataanalytics_corp,DataAnalytics Corp,Freight/Shipping Accrual - Taylor and Sons,5200,monthly,32892.59448392419,2025-02-14
+dataanalytics_corp,DataAnalytics Corp,Legal Fees Accrual - Ortiz-Hudson,6500,monthly,23875.751482874824,2025-10-22
+dataanalytics_corp,DataAnalytics Corp,Software License Accrual - Thomas-Huffman,6300,monthly,17856.4510001564,2025-01-05
+dataanalytics_corp,DataAnalytics Corp,Legal Fees Accrual - Maxwell Group,6500,monthly,12163.691754617685,2025-07-16
+dataanalytics_corp,DataAnalytics Corp,Equipment Maintenance - Welch-Thompson,6300,quarterly,5964.262966891369,2025-01-02
+dataanalytics_corp,DataAnalytics Corp,"Equipment Maintenance - Brown, Hayes and Clark",6300,quarterly,25033.96157951901,2025-12-10
+dataanalytics_corp,DataAnalytics Corp,Property Tax Accrual - Johnston and Sons,6300,annual,23276.7778639956,2025-01-15
+dataanalytics_corp,DataAnalytics Corp,Interest Expense Accrual - Glover-Chan,9500,monthly,18958.432470465257,2025-05-13
+dataanalytics_corp,DataAnalytics Corp,Warranty Provision - Mendez Ltd,5200,annual,9194.754897708486,2025-06-17
+dataanalytics_corp,DataAnalytics Corp,Warranty Provision - Powell-Sanford,5200,annual,33573.63218042981,2025-09-02
+dataanalytics_corp,DataAnalytics Corp,Marketing Campaign Accrual - Smith-Ferguson,7000,quarterly,4249.102753831581,2025-04-22
+dataanalytics_corp,DataAnalytics Corp,"Freight/Shipping Accrual - Watson, Smith and Morris",5200,monthly,36105.326118485544,2025-09-22
+dataanalytics_corp,DataAnalytics Corp,"Commission Accrual - Lee, Rhodes and Sims",6000,monthly,33756.042332173456,2025-02-11
+dataanalytics_corp,DataAnalytics Corp,Freight/Shipping Accrual - Perez LLC,5200,monthly,40311.74673708637,2025-06-18
+dataanalytics_corp,DataAnalytics Corp,Audit Fees Accrual - Anderson-Reyes,6500,annual,4455.370731459473,2025-10-16
+dataanalytics_corp,DataAnalytics Corp,"Server Hosting Accrual - Torres, Brown and Williams",6300,monthly,40170.25343600382,2025-08-16
+dataanalytics_corp,DataAnalytics Corp,Audit Fees Accrual - Bryant-Meyer,6500,annual,5606.635339633682,2025-05-12
+dataanalytics_corp,DataAnalytics Corp,"Contractor Fees Accrual - Morgan, Barron and Cowan",6500,monthly,39100.026823241256,2025-05-18
+dataanalytics_corp,DataAnalytics Corp,Property Tax Accrual - Ferrell-Henry,6300,annual,16596.075628818067,2025-11-11
+dataanalytics_corp,DataAnalytics Corp,Marketing Campaign Accrual - Martin Group,7000,quarterly,13516.560156401574,2025-04-21
+dataanalytics_corp,DataAnalytics Corp,Audit Fees Accrual - Perez Ltd,6500,annual,8691.777920114404,2025-10-02
+dataanalytics_corp,DataAnalytics Corp,Freight/Shipping Accrual - Clark Inc,5200,monthly,22447.07552839427,2025-03-10
+dataanalytics_corp,DataAnalytics Corp,"Commission Accrual - Wagner, Martinez and Dawson",6000,monthly,19850.366557058453,2025-06-14
+dataanalytics_corp,DataAnalytics Corp,Software License Accrual - Brooks Ltd,6300,monthly,11059.195272103756,2025-07-17
+dataanalytics_corp,DataAnalytics Corp,Property Tax Accrual - Wise-Dean,6300,annual,33009.42145980865,2025-01-06
+dataanalytics_corp,DataAnalytics Corp,"Equipment Maintenance - Vang, Stanley and Valdez",6300,quarterly,26940.033273990102,2025-09-08
+dataanalytics_corp,DataAnalytics Corp,Warranty Provision - Williams Inc,5200,annual,27174.79119753416,2025-10-24
+dataanalytics_corp,DataAnalytics Corp,Travel Expense Accrual - Wallace-Martinez,7200,monthly,36632.863435235595,2025-10-10
+dataanalytics_corp,DataAnalytics Corp,Interest Expense Accrual - Wells-Hernandez,9500,monthly,10025.020234968533,2025-09-02
+dataanalytics_corp,DataAnalytics Corp,"Audit Fees Accrual - Jennings, Smith and Fisher",6500,annual,24965.354037991325,2025-12-13
+dataanalytics_corp,DataAnalytics Corp,Property Tax Accrual - Bates LLC,6300,annual,19005.507488042378,2025-05-22
+dataanalytics_corp,DataAnalytics Corp,"Audit Fees Accrual - Obrien, Taylor and Rivas",6500,annual,35963.70542132221,2025-09-16
+dataanalytics_corp,DataAnalytics Corp,Audit Fees Accrual - Hunt PLC,6500,annual,9233.535960177063,2025-06-08
+dataanalytics_corp,DataAnalytics Corp,Freight/Shipping Accrual - Campbell Inc,5200,monthly,12596.175766332995,2025-09-01
+dataanalytics_corp,DataAnalytics Corp,Interest Expense Accrual - Gonzalez-Gonzalez,9500,monthly,5056.948526949323,2025-04-03
+dataanalytics_corp,DataAnalytics Corp,Consulting Fees Accrual - Decker-Dudley,6500,monthly,39418.16905036576,2025-11-14
+dataanalytics_corp,DataAnalytics Corp,Travel Expense Accrual - Warner-Phillips,7200,monthly,6290.191083000375,2025-01-16
+dataanalytics_corp,DataAnalytics Corp,Property Tax Accrual - Kelley and Sons,6300,annual,22270.242722825926,2025-09-03
+dataanalytics_corp,DataAnalytics Corp,"Equipment Maintenance - Fitzpatrick, Rivera and Smith",6300,quarterly,38896.046204229955,2025-02-17
+dataanalytics_corp,DataAnalytics Corp,"Travel Expense Accrual - Davis, Rodriguez and Andrews",7200,monthly,6502.255538594105,2025-08-10
+dataanalytics_corp,DataAnalytics Corp,Freight/Shipping Accrual - Hernandez-Davis,5200,monthly,14752.357748933473,2025-09-19
+dataanalytics_corp,DataAnalytics Corp,"Contractor Fees Accrual - Jones, Cummings and Conway",6500,monthly,3578.9700527456534,2025-03-03
+dataanalytics_corp,DataAnalytics Corp,"Server Hosting Accrual - Hall, Hinton and Phillips",6300,monthly,4155.409146239476,2025-01-04
+dataanalytics_corp,DataAnalytics Corp,Legal Fees Accrual - Williams-Li,6500,monthly,33796.07765901669,2025-09-21
+dataanalytics_corp,DataAnalytics Corp,Server Hosting Accrual - Phelps LLC,6300,monthly,40790.04203444553,2025-11-20
+dataanalytics_corp,DataAnalytics Corp,"Property Tax Accrual - Edwards, Rodgers and Davis",6300,annual,27751.340353015126,2025-11-20
+dataanalytics_corp,DataAnalytics Corp,Contractor Fees Accrual - Smith and Sons,6500,monthly,28696.269562248297,2025-12-08
+dataanalytics_corp,DataAnalytics Corp,"Travel Expense Accrual - Holland, Murphy and Kline",7200,monthly,18389.550882568772,2025-12-16
+dataanalytics_corp,DataAnalytics Corp,"Warranty Provision - Adams, Quinn and Watson",5200,annual,10406.765375282013,2025-04-04
+dataanalytics_corp,DataAnalytics Corp,Warranty Provision - White-Morales,5200,annual,3649.1513014367697,2025-09-04
+dataanalytics_corp,DataAnalytics Corp,Server Hosting Accrual - Nelson-Cruz,6300,monthly,13237.586047241779,2025-10-06
+dataanalytics_corp,DataAnalytics Corp,Freight/Shipping Accrual - Marsh-Banks,5200,monthly,5785.1715590839185,2025-12-26
+dataanalytics_corp,DataAnalytics Corp,Property Tax Accrual - Wilson Ltd,6300,annual,4199.407373940718,2025-01-13
+dataanalytics_corp,DataAnalytics Corp,"Equipment Maintenance - Brown, Dunlap and Moore",6300,quarterly,14641.50898495934,2025-05-02
+dataanalytics_corp,DataAnalytics Corp,Freight/Shipping Accrual - Pruitt-Webb,5200,monthly,32055.402654077956,2025-10-09
+dataanalytics_corp,DataAnalytics Corp,"Legal Fees Accrual - Gregory, White and James",6500,monthly,23366.63940280606,2025-04-15
+dataanalytics_corp,DataAnalytics Corp,Legal Fees Accrual - Carr-Huffman,6500,monthly,32297.09026655906,2025-11-15
+dataanalytics_corp,DataAnalytics Corp,"Audit Fees Accrual - Mcpherson, Anderson and Knapp",6500,annual,11699.920566778821,2025-11-08
+dataanalytics_corp,DataAnalytics Corp,Software License Accrual - Clay Group,6300,monthly,2364.2377445892844,2025-12-20
+dataanalytics_corp,DataAnalytics Corp,Consulting Fees Accrual - Brown Ltd,6500,monthly,23488.639572313154,2025-05-17
+dataanalytics_corp,DataAnalytics Corp,Consulting Fees Accrual - Smith-Oneill,6500,monthly,39924.210661865356,2025-03-22
+dataanalytics_corp,DataAnalytics Corp,"Legal Fees Accrual - Saunders, Ray and Cunningham",6500,monthly,40438.31120742436,2025-12-15
+ecopackaging_ltd,EcoPackaging Ltd,Rent Expense,6200,monthly,250000.0,2025-12-31
+ecopackaging_ltd,EcoPackaging Ltd,Utilities,6300,monthly,100000.0,2025-12-31
+ecopackaging_ltd,EcoPackaging Ltd,Insurance,6400,quarterly,600000.0,2025-12-31
+ecopackaging_ltd,EcoPackaging Ltd,Professional Fees,6500,monthly,150000.0,2025-12-31
+ecopackaging_ltd,EcoPackaging Ltd,Bonus Accrual,6000,annual,3000000.0,2025-12-31
+ecopackaging_ltd,EcoPackaging Ltd,"Audit Fees Accrual - Marks, Stone and Watts",6500,annual,33324.28384627279,2025-07-14
+ecopackaging_ltd,EcoPackaging Ltd,"Consulting Fees Accrual - Davis, Stanley and Wright",6500,monthly,39407.252265444404,2025-07-15
+ecopackaging_ltd,EcoPackaging Ltd,Software License Accrual - Alvarado-Davidson,6300,monthly,12184.884564282198,2025-06-14
+ecopackaging_ltd,EcoPackaging Ltd,Contractor Fees Accrual - Combs PLC,6500,monthly,85735.04743671729,2025-12-11
+ecopackaging_ltd,EcoPackaging Ltd,"Equipment Maintenance - Brown, Schneider and Moore",6300,quarterly,76123.85664884413,2025-09-20
+ecopackaging_ltd,EcoPackaging Ltd,Travel Expense Accrual - Christian-Booth,7200,monthly,17584.550631696202,2025-03-02
+ecopackaging_ltd,EcoPackaging Ltd,Travel Expense Accrual - Walton LLC,7200,monthly,55977.71338005856,2025-08-25
+ecopackaging_ltd,EcoPackaging Ltd,Consulting Fees Accrual - Rivera LLC,6500,monthly,35941.71009988172,2025-09-23
+ecopackaging_ltd,EcoPackaging Ltd,Marketing Campaign Accrual - Hunter PLC,7000,quarterly,45797.55022247674,2025-09-08
+ecopackaging_ltd,EcoPackaging Ltd,"Travel Expense Accrual - Gray, Montoya and Miller",7200,monthly,7951.472373223351,2025-04-15
+ecopackaging_ltd,EcoPackaging Ltd,Legal Fees Accrual - Solis-West,6500,monthly,27795.145853744973,2025-06-22
+ecopackaging_ltd,EcoPackaging Ltd,Consulting Fees Accrual - West-Wilson,6500,monthly,90146.74745555987,2025-09-18
+ecopackaging_ltd,EcoPackaging Ltd,Property Tax Accrual - Mcgee-Smith,6300,annual,72047.10984851356,2025-07-15
+ecopackaging_ltd,EcoPackaging Ltd,Legal Fees Accrual - Gutierrez-Hawkins,6500,monthly,8685.948199244309,2025-11-11
+ecopackaging_ltd,EcoPackaging Ltd,Legal Fees Accrual - Petersen PLC,6500,monthly,40026.777780376324,2025-03-25
+ecopackaging_ltd,EcoPackaging Ltd,"Contractor Fees Accrual - Walsh, Wu and Hart",6500,monthly,40797.00963855019,2025-03-15
+ecopackaging_ltd,EcoPackaging Ltd,"Marketing Campaign Accrual - Powers, Clements and Cox",7000,quarterly,14621.231763945605,2025-04-05
+ecopackaging_ltd,EcoPackaging Ltd,Property Tax Accrual - Velasquez Group,6300,annual,6472.332973488079,2025-09-07
+ecopackaging_ltd,EcoPackaging Ltd,Freight/Shipping Accrual - Castro-Harvey,5200,monthly,23194.525594764076,2025-07-27
+ecopackaging_ltd,EcoPackaging Ltd,Marketing Campaign Accrual - Moran-Cox,7000,quarterly,8460.417113663414,2025-12-27
+ecopackaging_ltd,EcoPackaging Ltd,Property Tax Accrual - Wilson-Malone,6300,annual,89947.30506857426,2025-01-06
+ecopackaging_ltd,EcoPackaging Ltd,Software License Accrual - Smith LLC,6300,monthly,82595.37010956301,2025-03-09
+ecopackaging_ltd,EcoPackaging Ltd,"Equipment Maintenance - Brandt, Carter and Boyd",6300,quarterly,62361.29249015657,2025-11-12
+ecopackaging_ltd,EcoPackaging Ltd,"Consulting Fees Accrual - Rodriguez, Prince and Vasquez",6500,monthly,63604.05181669224,2025-08-04
+ecopackaging_ltd,EcoPackaging Ltd,"Property Tax Accrual - Newton, Ortiz and King",6300,annual,68337.34126266338,2025-10-04
+ecopackaging_ltd,EcoPackaging Ltd,Software License Accrual - Lopez Group,6300,monthly,65432.69843416624,2025-12-11
+ecopackaging_ltd,EcoPackaging Ltd,Server Hosting Accrual - Bryant and Sons,6300,monthly,92111.30574473643,2025-12-16
+ecopackaging_ltd,EcoPackaging Ltd,"Marketing Campaign Accrual - Morgan, Sherman and Williams",7000,quarterly,86981.58441517016,2025-09-12
+ecopackaging_ltd,EcoPackaging Ltd,"Marketing Campaign Accrual - Monroe, Chapman and Barton",7000,quarterly,42506.69187343433,2025-09-18
+ecopackaging_ltd,EcoPackaging Ltd,Consulting Fees Accrual - Ellis-Lawrence,6500,monthly,12441.070239175753,2025-03-20
+ecopackaging_ltd,EcoPackaging Ltd,"Legal Fees Accrual - Taylor, Porter and Moreno",6500,monthly,80552.34565953,2025-01-25
+ecopackaging_ltd,EcoPackaging Ltd,Warranty Provision - Tran Group,5200,annual,88433.98443457292,2025-05-09
+ecopackaging_ltd,EcoPackaging Ltd,"Property Tax Accrual - Webb, Romero and Morse",6300,annual,49436.12416059303,2025-09-22
+ecopackaging_ltd,EcoPackaging Ltd,Consulting Fees Accrual - Holt and Sons,6500,monthly,16375.944907550529,2025-01-02
+ecopackaging_ltd,EcoPackaging Ltd,"Consulting Fees Accrual - Ochoa, Garcia and Sandoval",6500,monthly,57811.64162206044,2025-10-26
+ecopackaging_ltd,EcoPackaging Ltd,"Interest Expense Accrual - Andrade, Gordon and Cruz",9500,monthly,94614.46062804424,2025-10-15
+ecopackaging_ltd,EcoPackaging Ltd,"Server Hosting Accrual - Moon, Farmer and Hill",6300,monthly,46475.263565473324,2025-08-15
+ecopackaging_ltd,EcoPackaging Ltd,Commission Accrual - Waller-Chavez,6000,monthly,37092.61911554858,2025-08-02
+ecopackaging_ltd,EcoPackaging Ltd,Audit Fees Accrual - Taylor PLC,6500,annual,19710.054753921602,2025-03-23
+ecopackaging_ltd,EcoPackaging Ltd,"Legal Fees Accrual - Tanner, Hunt and Cameron",6500,monthly,6273.898117851696,2025-07-04
+ecopackaging_ltd,EcoPackaging Ltd,"Consulting Fees Accrual - Valencia, Joseph and Walls",6500,monthly,12070.699751658989,2025-10-01
+ecopackaging_ltd,EcoPackaging Ltd,"Software License Accrual - Robinson, Clark and Klein",6300,monthly,59527.64162801547,2025-01-17
+ecopackaging_ltd,EcoPackaging Ltd,"Freight/Shipping Accrual - Reed, Chambers and Zavala",5200,monthly,75138.07349543922,2025-07-20
+ecopackaging_ltd,EcoPackaging Ltd,"Equipment Maintenance - Hester, Thompson and Daniels",6300,quarterly,50997.527340646695,2025-12-19
+ecopackaging_ltd,EcoPackaging Ltd,"Contractor Fees Accrual - Morris, Wilson and Bell",6500,monthly,61062.1035630215,2025-11-27
+ecopackaging_ltd,EcoPackaging Ltd,Travel Expense Accrual - Aguilar-Bender,7200,monthly,34435.47609156159,2025-09-27
+ecopackaging_ltd,EcoPackaging Ltd,"Server Hosting Accrual - Butler, Adkins and Skinner",6300,monthly,50788.68774850856,2025-12-01
+ecopackaging_ltd,EcoPackaging Ltd,Legal Fees Accrual - Rich-Henderson,6500,monthly,9101.177631979437,2025-10-05
+ecopackaging_ltd,EcoPackaging Ltd,Consulting Fees Accrual - Mills Inc,6500,monthly,84643.52588465653,2025-06-07
+ecopackaging_ltd,EcoPackaging Ltd,Legal Fees Accrual - Thomas-Santiago,6500,monthly,96935.29569261317,2025-12-21
+ecopackaging_ltd,EcoPackaging Ltd,Consulting Fees Accrual - Adams and Sons,6500,monthly,96107.29671743177,2025-10-22
+ecopackaging_ltd,EcoPackaging Ltd,Software License Accrual - Vega-Thomas,6300,monthly,34710.406037898014,2025-07-26
+ecopackaging_ltd,EcoPackaging Ltd,Interest Expense Accrual - Vaughn LLC,9500,monthly,28250.78256550809,2025-07-05
+ecopackaging_ltd,EcoPackaging Ltd,Commission Accrual - Molina Inc,6000,monthly,14984.267270295639,2025-11-15
+ecopackaging_ltd,EcoPackaging Ltd,Marketing Campaign Accrual - Cervantes-Garcia,7000,quarterly,54126.203431407346,2025-08-12
+ecopackaging_ltd,EcoPackaging Ltd,"Software License Accrual - Stevenson, Hancock and Newton",6300,monthly,36054.85999028262,2025-07-10
+ecopackaging_ltd,EcoPackaging Ltd,"Equipment Maintenance - Price, Dixon and Robles",6300,quarterly,59330.264633600615,2025-08-12
+ecopackaging_ltd,EcoPackaging Ltd,"Travel Expense Accrual - Roberts, Beck and House",7200,monthly,88548.95588362978,2025-10-26
+ecopackaging_ltd,EcoPackaging Ltd,Consulting Fees Accrual - Butler-French,6500,monthly,77736.97198699239,2025-06-17
+ecopackaging_ltd,EcoPackaging Ltd,"Interest Expense Accrual - Edwards, Arnold and Smith",9500,monthly,35828.131671049996,2025-11-18
+ecopackaging_ltd,EcoPackaging Ltd,Commission Accrual - Harris-Melton,6000,monthly,91601.16664158202,2025-08-06
+ecopackaging_ltd,EcoPackaging Ltd,Consulting Fees Accrual - Greer-Pruitt,6500,monthly,20407.420378748353,2025-06-10
+ecopackaging_ltd,EcoPackaging Ltd,"Warranty Provision - Mckinney, Richardson and Chapman",5200,annual,87351.24523757129,2025-09-07
+ecopackaging_ltd,EcoPackaging Ltd,"Interest Expense Accrual - Morrison, Parsons and Brandt",9500,monthly,16996.92989553405,2025-03-03
+ecopackaging_ltd,EcoPackaging Ltd,Legal Fees Accrual - Cole-Lucero,6500,monthly,49808.00236459023,2025-04-02
+ecopackaging_ltd,EcoPackaging Ltd,Interest Expense Accrual - Lopez and Sons,9500,monthly,73396.15624010056,2025-08-06
+ecopackaging_ltd,EcoPackaging Ltd,"Consulting Fees Accrual - Palmer, Bennett and Patterson",6500,monthly,47088.79778034027,2025-01-20
+ecopackaging_ltd,EcoPackaging Ltd,"Property Tax Accrual - Baker, Martin and Singleton",6300,annual,14876.14071167701,2025-05-22
+ecopackaging_ltd,EcoPackaging Ltd,Audit Fees Accrual - Rivera Ltd,6500,annual,30683.11609708051,2025-03-11
+ecopackaging_ltd,EcoPackaging Ltd,Consulting Fees Accrual - Williams LLC,6500,monthly,48871.61574839177,2025-04-09
+ecopackaging_ltd,EcoPackaging Ltd,"Marketing Campaign Accrual - Williams, Randolph and Gilbert",7000,quarterly,75021.03417619664,2025-06-26
+ecopackaging_ltd,EcoPackaging Ltd,"Audit Fees Accrual - Turner, Tyler and Pierce",6500,annual,64775.82333578775,2025-07-19
+ecopackaging_ltd,EcoPackaging Ltd,Interest Expense Accrual - Bowers LLC,9500,monthly,63047.22409648283,2025-05-24
+ecopackaging_ltd,EcoPackaging Ltd,"Warranty Provision - Robinson, White and Jones",5200,annual,48534.06490267956,2025-12-26
+ecopackaging_ltd,EcoPackaging Ltd,"Contractor Fees Accrual - Moore, Daniels and Powell",6500,monthly,90971.37861614182,2025-11-12
+ecopackaging_ltd,EcoPackaging Ltd,Property Tax Accrual - Walker-Lewis,6300,annual,40943.02025985146,2025-11-26
+ecopackaging_ltd,EcoPackaging Ltd,Property Tax Accrual - Rivera-Carter,6300,annual,14590.029755423859,2025-12-14
+ecopackaging_ltd,EcoPackaging Ltd,"Contractor Fees Accrual - Moreno, Barajas and Colon",6500,monthly,48329.455032946214,2025-04-10
+ecopackaging_ltd,EcoPackaging Ltd,"Equipment Maintenance - Smith, Caldwell and Griffin",6300,quarterly,27194.352546613824,2025-12-13
+ecopackaging_ltd,EcoPackaging Ltd,"Equipment Maintenance - Austin, Oliver and Haley",6300,quarterly,34906.48059745399,2025-04-10
+ecopackaging_ltd,EcoPackaging Ltd,"Interest Expense Accrual - Blackwell, James and Hogan",9500,monthly,92611.2152247117,2025-02-25
+ecopackaging_ltd,EcoPackaging Ltd,Interest Expense Accrual - Cruz PLC,9500,monthly,52683.880174181766,2025-10-08
+ecopackaging_ltd,EcoPackaging Ltd,"Property Tax Accrual - Campbell, Pruitt and Short",6300,annual,15740.031944278462,2025-02-22
+ecopackaging_ltd,EcoPackaging Ltd,Legal Fees Accrual - Robertson-Hicks,6500,monthly,21759.131490649186,2025-07-03
+ecopackaging_ltd,EcoPackaging Ltd,Commission Accrual - Williams-Villanueva,6000,monthly,29988.436866198375,2025-05-19
+ecopackaging_ltd,EcoPackaging Ltd,Contractor Fees Accrual - Flores Inc,6500,monthly,30183.47103144343,2025-03-24
+ecopackaging_ltd,EcoPackaging Ltd,Freight/Shipping Accrual - Jackson PLC,5200,monthly,88123.8303650019,2025-06-14
+ecopackaging_ltd,EcoPackaging Ltd,"Legal Fees Accrual - Smith, Jones and Santiago",6500,monthly,93728.80475869865,2025-05-23
+ecopackaging_ltd,EcoPackaging Ltd,Commission Accrual - Hancock Group,6000,monthly,77229.60685492028,2025-04-26
+ecopackaging_ltd,EcoPackaging Ltd,Commission Accrual - Harris Ltd,6000,monthly,48350.09795234142,2025-09-23
+ecopackaging_ltd,EcoPackaging Ltd,"Equipment Maintenance - Rowe, Lucas and Case",6300,quarterly,53365.7715928146,2025-06-09
+ecopackaging_ltd,EcoPackaging Ltd,"Software License Accrual - Parks, Johnson and Love",6300,monthly,14833.729965582444,2025-05-25
+ecopackaging_ltd,EcoPackaging Ltd,Legal Fees Accrual - Miller Inc,6500,monthly,94081.93846103993,2025-11-15
+ecopackaging_ltd,EcoPackaging Ltd,Interest Expense Accrual - Bauer PLC,9500,monthly,97472.45768642412,2025-11-13
+ecopackaging_ltd,EcoPackaging Ltd,Freight/Shipping Accrual - Andrews and Sons,5200,monthly,90033.09141279988,2025-08-09
+ecopackaging_ltd,EcoPackaging Ltd,Freight/Shipping Accrual - Russell-Hayes,5200,monthly,15451.68350711664,2025-08-18
+ecopackaging_ltd,EcoPackaging Ltd,Warranty Provision - Hamilton-Smith,5200,annual,5884.477622423599,2025-07-10
+ecopackaging_ltd,EcoPackaging Ltd,"Interest Expense Accrual - Wilson, Smith and Cortez",9500,monthly,89322.79130192571,2025-12-25
+ecopackaging_ltd,EcoPackaging Ltd,Property Tax Accrual - Avila PLC,6300,annual,71108.74956500607,2025-10-25
+ecopackaging_ltd,EcoPackaging Ltd,Audit Fees Accrual - Haynes Inc,6500,annual,82845.64609868468,2025-07-04
+ecopackaging_ltd,EcoPackaging Ltd,Audit Fees Accrual - Reilly-Rodriguez,6500,annual,71064.01374212382,2025-05-06
+ecopackaging_ltd,EcoPackaging Ltd,"Consulting Fees Accrual - Turner, Miller and Hubbard",6500,monthly,68511.9360358286,2025-10-01
+ecopackaging_ltd,EcoPackaging Ltd,Contractor Fees Accrual - James-Short,6500,monthly,35632.73192251171,2025-09-01
+ecopackaging_ltd,EcoPackaging Ltd,Warranty Provision - Wells PLC,5200,annual,30202.083463174982,2025-06-11
+ecopackaging_ltd,EcoPackaging Ltd,Freight/Shipping Accrual - Taylor Group,5200,monthly,42519.79267203891,2025-01-04
+ecopackaging_ltd,EcoPackaging Ltd,"Contractor Fees Accrual - Phillips, Walters and Evans",6500,monthly,9168.703395030643,2025-05-13
+ecopackaging_ltd,EcoPackaging Ltd,"Interest Expense Accrual - Wong, Bernard and Smith",9500,monthly,29347.775660075666,2025-06-01
+ecopackaging_ltd,EcoPackaging Ltd,"Travel Expense Accrual - Thomas, Williams and Armstrong",7200,monthly,43835.3366407614,2025-06-24
+ecopackaging_ltd,EcoPackaging Ltd,Travel Expense Accrual - Medina-Arroyo,7200,monthly,12567.123123940175,2025-11-18
+ecopackaging_ltd,EcoPackaging Ltd,Software License Accrual - Clark-Figueroa,6300,monthly,51061.58027302984,2025-10-05
+ecopackaging_ltd,EcoPackaging Ltd,"Freight/Shipping Accrual - Cooper, Gutierrez and Brewer",5200,monthly,96572.0211469529,2025-02-07
+ecopackaging_ltd,EcoPackaging Ltd,"Freight/Shipping Accrual - Thomas, White and Jensen",5200,monthly,45866.711302209755,2025-02-17
+ecopackaging_ltd,EcoPackaging Ltd,Consulting Fees Accrual - Lee-White,6500,monthly,46000.51126616338,2025-01-01
+ecopackaging_ltd,EcoPackaging Ltd,"Legal Fees Accrual - Phelps, York and Randolph",6500,monthly,59179.68824351787,2025-10-13
+ecopackaging_ltd,EcoPackaging Ltd,"Warranty Provision - Murray, Dunn and Roberts",5200,annual,88695.38805739724,2025-05-09
+ecopackaging_ltd,EcoPackaging Ltd,Consulting Fees Accrual - King and Sons,6500,monthly,86378.17194136798,2025-08-17
+ecopackaging_ltd,EcoPackaging Ltd,"Contractor Fees Accrual - Carpenter, Lynn and Howard",6500,monthly,85034.09014937964,2025-05-24
+ecopackaging_ltd,EcoPackaging Ltd,"Travel Expense Accrual - Rios, Garcia and Harvey",7200,monthly,15082.351834356847,2025-09-01
+ecopackaging_ltd,EcoPackaging Ltd,Freight/Shipping Accrual - Stewart Group,5200,monthly,97935.21903530003,2025-01-19
+ecopackaging_ltd,EcoPackaging Ltd,Server Hosting Accrual - Jensen-Torres,6300,monthly,38159.98032384738,2025-02-02
+ecopackaging_ltd,EcoPackaging Ltd,"Interest Expense Accrual - Hernandez, Knight and Aguirre",9500,monthly,17258.458844495366,2025-12-14

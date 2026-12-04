@@ -1,0 +1,527 @@
+[
+  {
+    "contract_id": "CNTR-2024-ECOP-001",
+    "customer": "Smith-Mills",
+    "company": "ecopackaging_ltd",
+    "start_date": "2024-02-18",
+    "end_date": "2025-02-17",
+    "total_contract_value": 912609.59,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 730087.67
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 182521.92
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-002",
+    "customer": "Cooper Group",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-07-31",
+    "end_date": "2026-07-31",
+    "total_contract_value": 1234389.92,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 987511.94
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 246877.98
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-ECOP-003",
+    "customer": "Smith, Weeks and Arroyo",
+    "company": "ecopackaging_ltd",
+    "start_date": "2024-02-11",
+    "end_date": "2025-02-10",
+    "total_contract_value": 2871808.57,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2297446.86
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 574361.71
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-004",
+    "customer": "Evans-Cannon",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-09-17",
+    "end_date": "2026-09-17",
+    "total_contract_value": 2163303.68,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1730642.94
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 432660.74
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-ECOP-005",
+    "customer": "Harper-Robles",
+    "company": "ecopackaging_ltd",
+    "start_date": "2024-04-04",
+    "end_date": "2026-04-04",
+    "total_contract_value": 497401.01,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 397920.81
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 99480.2
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-ECOP-006",
+    "customer": "Brooks, Jenkins and Castro",
+    "company": "ecopackaging_ltd",
+    "start_date": "2024-03-17",
+    "end_date": "2026-03-17",
+    "total_contract_value": 1841058.05,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1234867.37
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 308716.84
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-ECOP-007",
+    "customer": "Wright-Espinoza",
+    "company": "ecopackaging_ltd",
+    "start_date": "2024-03-14",
+    "end_date": "2025-03-14",
+    "total_contract_value": 2335337.01,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1550117.76
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 387529.44
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-ECOP-008",
+    "customer": "Price, Gray and Baker",
+    "company": "ecopackaging_ltd",
+    "start_date": "2024-11-27",
+    "end_date": "2026-11-27",
+    "total_contract_value": 1379451.63,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1103561.3
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 275890.33
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-ECOP-009",
+    "customer": "Garrett-Black",
+    "company": "ecopackaging_ltd",
+    "start_date": "2024-04-24",
+    "end_date": "2025-04-24",
+    "total_contract_value": 1666347.13,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1333077.7
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 333269.43
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-010",
+    "customer": "Aguirre, Cohen and Mitchell",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-06-09",
+    "end_date": "2027-06-09",
+    "total_contract_value": 1165766.36,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 932613.09
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 233153.27
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-011",
+    "customer": "Patel, Adams and Lopez",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-09-13",
+    "end_date": "2027-09-13",
+    "total_contract_value": 1233882.93,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 987106.34
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 246776.59
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-012",
+    "customer": "White LLC",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-02-06",
+    "end_date": "2027-02-06",
+    "total_contract_value": 1758761.47,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1407009.18
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 351752.29
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-013",
+    "customer": "Walsh PLC",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-08-19",
+    "end_date": "2028-08-18",
+    "total_contract_value": 2960268.84,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1990666.64
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 497666.66
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-014",
+    "customer": "Nelson-Dean",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-03-04",
+    "end_date": "2028-03-03",
+    "total_contract_value": 2824744.6,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2259795.68
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 564948.92
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-ECOP-015",
+    "customer": "Flores and Sons",
+    "company": "ecopackaging_ltd",
+    "start_date": "2024-12-19",
+    "end_date": "2025-12-19",
+    "total_contract_value": 1857219.79,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1485775.83
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 371443.96
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-016",
+    "customer": "Booker Inc",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-12-09",
+    "end_date": "2027-12-09",
+    "total_contract_value": 527734.31,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 422187.45
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 105546.86
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-ECOP-017",
+    "customer": "Compton LLC",
+    "company": "ecopackaging_ltd",
+    "start_date": "2024-04-02",
+    "end_date": "2026-04-02",
+    "total_contract_value": 1426951.86,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1141561.49
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 285390.37
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-018",
+    "customer": "Martinez-Gonzales",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-07-26",
+    "end_date": "2028-07-25",
+    "total_contract_value": 455587.17,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 364469.74
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 91117.43
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-019",
+    "customer": "Hall and Sons",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-01-12",
+    "end_date": "2027-01-12",
+    "total_contract_value": 1161830.97,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 929464.78
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 232366.19
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-020",
+    "customer": "Snyder LLC",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-01-01",
+    "end_date": "2026-01-01",
+    "total_contract_value": 997830.5,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 798264.4
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 199566.1
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-021",
+    "customer": "Collins-Lloyd",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-07-13",
+    "end_date": "2028-07-12",
+    "total_contract_value": 838500.67,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 670800.54
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 167700.13
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-ECOP-022",
+    "customer": "Ford-Moody",
+    "company": "ecopackaging_ltd",
+    "start_date": "2024-06-19",
+    "end_date": "2026-06-19",
+    "total_contract_value": 2427885.84,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1942308.67
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 485577.17
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-023",
+    "customer": "Miller-Christensen",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-04-17",
+    "end_date": "2028-04-16",
+    "total_contract_value": 2266019.18,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1812815.34
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 453203.84
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-ECOP-024",
+    "customer": "Brown Group",
+    "company": "ecopackaging_ltd",
+    "start_date": "2025-09-06",
+    "end_date": "2027-09-06",
+    "total_contract_value": 497989.28,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 398391.42
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 99597.86
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-ECOP-025",
+    "customer": "Daniels and Sons",
+    "company": "ecopackaging_ltd",
+    "start_date": "2024-12-14",
+    "end_date": "2027-12-14",
+    "total_contract_value": 1995079.38,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1596063.5
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 399015.88
+      }
+    ]
+  }
+]

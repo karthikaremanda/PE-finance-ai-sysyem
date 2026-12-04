@@ -1,0 +1,12 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-12-01,Beginning Balance,,,10622610.618316429,techforge_saas,TechForge SaaS,2025-12
+2025-12-04,Vendor Payment - Hancock and Sons,107698.19760177445,,10514912.420714654,techforge_saas,TechForge SaaS,2025-12
+2025-12-06,Vendor Payment - Johnson-Doyle,152120.89991056666,,10362791.520804087,techforge_saas,TechForge SaaS,2025-12
+2025-12-11,Customer Payment - Patton-Jenkins,,259621.58895040612,10622413.109754493,techforge_saas,TechForge SaaS,2025-12
+2025-12-15,"Customer Payment - Shields, Cochran and Adams",,86100.01090507134,10708513.120659566,techforge_saas,TechForge SaaS,2025-12
+2025-12-16,"Customer Payment - Rodriguez, Brennan and Garrison",,57717.40186183915,10766230.522521405,techforge_saas,TechForge SaaS,2025-12
+2025-12-16,Payroll,656249.9999999999,,10109980.522521405,techforge_saas,TechForge SaaS,2025-12
+2025-12-18,Customer Payment - Gonzalez Group,,280236.07305278466,10390216.595574189,techforge_saas,TechForge SaaS,2025-12
+2025-12-18,Vendor Payment - Torres-Pope,188298.61133304736,,10201917.984241141,techforge_saas,TechForge SaaS,2025-12
+2025-12-20,Vendor Payment - Walker Ltd,131281.22556044703,,10070636.758680694,techforge_saas,TechForge SaaS,2025-12
+2025-12-22,Customer Payment - Ross LLC,,310478.07561601663,10381114.83429671,techforge_saas,TechForge SaaS,2025-12

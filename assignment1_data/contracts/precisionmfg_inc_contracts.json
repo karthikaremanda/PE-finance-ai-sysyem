@@ -1,0 +1,527 @@
+[
+  {
+    "contract_id": "CNTR-2025-PREC-001",
+    "customer": "Nguyen, Padilla and Boyd",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-11-23",
+    "end_date": "2028-11-22",
+    "total_contract_value": 1251273.48,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1001018.78
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 250254.7
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-002",
+    "customer": "Davenport-Baker",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-07-02",
+    "end_date": "2027-07-02",
+    "total_contract_value": 2231264.34,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1785011.47
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 446252.87
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-003",
+    "customer": "Hudson, Bennett and Gray",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-07-04",
+    "end_date": "2027-07-04",
+    "total_contract_value": 5036744.94,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 4029395.95
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1007348.99
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-004",
+    "customer": "Valdez, Houston and Black",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-04-11",
+    "end_date": "2026-04-11",
+    "total_contract_value": 748742.78,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 544736.48
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 136184.12
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-005",
+    "customer": "Kaufman-Walker",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-01-22",
+    "end_date": "2026-01-22",
+    "total_contract_value": 1428588.81,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1142871.05
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 285717.76
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-006",
+    "customer": "Gomez-Parrish",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-06-24",
+    "end_date": "2027-06-24",
+    "total_contract_value": 5167720.64,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 4134176.51
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1033544.13
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-007",
+    "customer": "Sparks-Eaton",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-08-16",
+    "end_date": "2027-08-16",
+    "total_contract_value": 1750174.57,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1400139.66
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 350034.91
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-008",
+    "customer": "Shaw and Sons",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-08-14",
+    "end_date": "2026-08-14",
+    "total_contract_value": 3909146.39,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3127317.11
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 781829.28
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-009",
+    "customer": "Martin-Jones",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-03-26",
+    "end_date": "2026-03-26",
+    "total_contract_value": 5792573.89,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 4634059.11
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1158514.78
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-010",
+    "customer": "Campbell, Hernandez and Moore",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-11-29",
+    "end_date": "2025-11-29",
+    "total_contract_value": 5544940.68,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 4435952.54
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1108988.14
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-011",
+    "customer": "Love, Wilson and Hall",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-11-28",
+    "end_date": "2026-11-28",
+    "total_contract_value": 5137354.71,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 4109883.77
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1027470.94
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-012",
+    "customer": "Cortez-Olson",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-02-26",
+    "end_date": "2026-02-26",
+    "total_contract_value": 2258671.93,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1806937.54
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 451734.39
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-013",
+    "customer": "Mendoza-Garza",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-03-20",
+    "end_date": "2027-03-20",
+    "total_contract_value": 3427319.47,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2741855.58
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 685463.89
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-014",
+    "customer": "Whitaker, Johnson and Williams",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-07-17",
+    "end_date": "2027-07-17",
+    "total_contract_value": 1460073.49,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1168058.79
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 292014.7
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-015",
+    "customer": "Vargas, Taylor and Hunt",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-01-21",
+    "end_date": "2028-01-21",
+    "total_contract_value": 2530863.22,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1726526.23
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 431631.56
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-016",
+    "customer": "Thomas, Jackson and Nielsen",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-09-12",
+    "end_date": "2026-09-12",
+    "total_contract_value": 4303325.3,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3442660.24
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 860665.06
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-017",
+    "customer": "Mullen, Greene and Elliott",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-04-29",
+    "end_date": "2027-04-29",
+    "total_contract_value": 5386263.44,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 4309010.75
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1077252.69
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-018",
+    "customer": "Johns Ltd",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-04-14",
+    "end_date": "2026-04-14",
+    "total_contract_value": 2498555.86,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1998844.69
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 499711.17
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-019",
+    "customer": "Nicholson, Valentine and Robinson",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-08-30",
+    "end_date": "2026-08-30",
+    "total_contract_value": 1103194.93,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 882555.94
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 220638.99
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-020",
+    "customer": "Haney, Dillon and Jackson",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-03-31",
+    "end_date": "2028-03-30",
+    "total_contract_value": 3586396.54,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2869117.23
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 717279.31
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-021",
+    "customer": "Burke-Norton",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-04-30",
+    "end_date": "2025-04-30",
+    "total_contract_value": 4903823.29,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3923058.63
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 980764.66
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-022",
+    "customer": "Hanson PLC",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-02-08",
+    "end_date": "2026-02-07",
+    "total_contract_value": 5386112.29,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 4308889.83
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1077222.46
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-023",
+    "customer": "Jackson-Jennings",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-11-15",
+    "end_date": "2028-11-14",
+    "total_contract_value": 5797258.7,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 4637806.96
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1159451.74
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-PREC-024",
+    "customer": "Carlson-Jones",
+    "company": "precisionmfg_inc",
+    "start_date": "2024-03-02",
+    "end_date": "2027-03-02",
+    "total_contract_value": 2226090.13,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1780872.1
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 445218.03
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-PREC-025",
+    "customer": "Cruz-Rodriguez",
+    "company": "precisionmfg_inc",
+    "start_date": "2025-10-04",
+    "end_date": "2028-10-03",
+    "total_contract_value": 4527720.94,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3622176.75
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 905544.19
+      }
+    ]
+  }
+]

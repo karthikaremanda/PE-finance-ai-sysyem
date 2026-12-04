@@ -1,0 +1,552 @@
+[
+  {
+    "contract_id": "CNTR-2024-DATA-001",
+    "customer": "Welch-Duncan",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-06-06",
+    "end_date": "2026-06-06",
+    "total_contract_value": 1018737.95,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 611242.77
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 407495.18,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-DATA-002",
+    "customer": "Miller LLC",
+    "company": "dataanalytics_corp",
+    "start_date": "2025-10-27",
+    "end_date": "2028-10-26",
+    "total_contract_value": 912627.22,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 547576.33
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 365050.89,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-003",
+    "customer": "Edwards Ltd",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-07-26",
+    "end_date": "2026-07-26",
+    "total_contract_value": 1117922.52,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 670753.51
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 447169.01,
+        "completion_percentage": 75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-004",
+    "customer": "Page-Jacobs",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-07-08",
+    "end_date": "2027-07-08",
+    "total_contract_value": 795105.46,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 477063.28
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 318042.18,
+        "completion_percentage": 75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-005",
+    "customer": "Nelson-Wallace",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-05-12",
+    "end_date": "2027-05-12",
+    "total_contract_value": 452385.22,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 230835.96
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 153890.64,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-006",
+    "customer": "Adkins-Meyer",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-04-24",
+    "end_date": "2025-04-24",
+    "total_contract_value": 327801.46,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 196680.88
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 131120.58,
+        "completion_percentage": 25
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-DATA-007",
+    "customer": "Gutierrez-White",
+    "company": "dataanalytics_corp",
+    "start_date": "2025-05-15",
+    "end_date": "2026-05-15",
+    "total_contract_value": 954875.8,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 572925.48
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 381950.32,
+        "completion_percentage": 75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-008",
+    "customer": "Martinez and Sons",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-08-08",
+    "end_date": "2027-08-08",
+    "total_contract_value": 907122.3,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 544273.38
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 362848.92,
+        "completion_percentage": 100
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-009",
+    "customer": "King, Manning and Brady",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-09-25",
+    "end_date": "2027-09-25",
+    "total_contract_value": 1072868.21,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 643720.93
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 429147.28,
+        "completion_percentage": 100
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-010",
+    "customer": "Jackson Inc",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-04-04",
+    "end_date": "2025-04-04",
+    "total_contract_value": 905553.14,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 543331.88
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 362221.26,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-011",
+    "customer": "Brown Group",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-07-12",
+    "end_date": "2026-07-12",
+    "total_contract_value": 840136.21,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 504081.73
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 336054.48,
+        "completion_percentage": 75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-DATA-012",
+    "customer": "Brown, Wise and Warren",
+    "company": "dataanalytics_corp",
+    "start_date": "2025-05-12",
+    "end_date": "2026-05-12",
+    "total_contract_value": 942294.72,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 565376.83
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 376917.89,
+        "completion_percentage": 25
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-013",
+    "customer": "Garcia PLC",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-06-02",
+    "end_date": "2025-06-02",
+    "total_contract_value": 595109.53,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 320834.05
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 213889.36,
+        "completion_percentage": 90
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-DATA-014",
+    "customer": "Miller Group",
+    "company": "dataanalytics_corp",
+    "start_date": "2025-10-03",
+    "end_date": "2026-10-03",
+    "total_contract_value": 890140.54,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 534084.32
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 356056.22,
+        "completion_percentage": 100
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-015",
+    "customer": "Perez-Rojas",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-08-23",
+    "end_date": "2026-08-23",
+    "total_contract_value": 591695.91,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 355017.55
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 236678.36,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-DATA-016",
+    "customer": "Sims-Anderson",
+    "company": "dataanalytics_corp",
+    "start_date": "2025-05-16",
+    "end_date": "2027-05-16",
+    "total_contract_value": 945237.77,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 567142.66
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 378095.11,
+        "completion_percentage": 75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-DATA-017",
+    "customer": "Johnson Ltd",
+    "company": "dataanalytics_corp",
+    "start_date": "2025-02-19",
+    "end_date": "2027-02-19",
+    "total_contract_value": 601555.3,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 360933.18
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 240622.12,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-018",
+    "customer": "Dalton-Nguyen",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-03-01",
+    "end_date": "2025-03-01",
+    "total_contract_value": 726879.98,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 436127.99
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 290751.99,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-DATA-019",
+    "customer": "Mcdonald-Pitts",
+    "company": "dataanalytics_corp",
+    "start_date": "2025-05-04",
+    "end_date": "2026-05-04",
+    "total_contract_value": 270207.39,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 162124.43
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 108082.96,
+        "completion_percentage": 50
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-020",
+    "customer": "Dunn-Taylor",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-03-22",
+    "end_date": "2027-03-22",
+    "total_contract_value": 1043078.61,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 625847.17
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 417231.44,
+        "completion_percentage": 75
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-DATA-021",
+    "customer": "Ryan, Garza and Bryant",
+    "company": "dataanalytics_corp",
+    "start_date": "2025-03-24",
+    "end_date": "2027-03-24",
+    "total_contract_value": 195076.04,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 117045.62
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 78030.42,
+        "completion_percentage": 100
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-022",
+    "customer": "Fields, Elliott and Mills",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-03-02",
+    "end_date": "2025-03-02",
+    "total_contract_value": 928275.1,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 503732.35
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 335821.56,
+        "completion_percentage": 78
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-DATA-023",
+    "customer": "Ferguson, Stout and Olson",
+    "company": "dataanalytics_corp",
+    "start_date": "2025-07-22",
+    "end_date": "2028-07-21",
+    "total_contract_value": 912486.3,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 547491.78
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 364994.52,
+        "completion_percentage": 25
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-024",
+    "customer": "Ballard Group",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-05-15",
+    "end_date": "2025-05-15",
+    "total_contract_value": 678712.83,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 407227.7
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 271485.13,
+        "completion_percentage": 100
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-DATA-025",
+    "customer": "Diaz-Green",
+    "company": "dataanalytics_corp",
+    "start_date": "2024-06-23",
+    "end_date": "2027-06-23",
+    "total_contract_value": 1181859.24,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Service retainer",
+        "revenue_recognition": "ratable",
+        "value": 709115.54
+      },
+      {
+        "description": "Project delivery",
+        "revenue_recognition": "milestone",
+        "value": 472743.7,
+        "completion_percentage": 50
+      }
+    ]
+  }
+]

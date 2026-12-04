@@ -1,0 +1,11 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-11-01,Beginning Balance,,,8215287.01704794,ecopackaging_ltd,EcoPackaging Ltd,2025-11
+2025-11-02,Customer Payment - Figueroa PLC,,71895.94864777099,8287182.965695711,ecopackaging_ltd,EcoPackaging Ltd,2025-11
+2025-11-06,"Customer Payment - Patterson, Smith and Jones",,143259.03489599522,8430442.000591706,ecopackaging_ltd,EcoPackaging Ltd,2025-11
+2025-11-09,"Customer Payment - Mckee, Gardner and Davenport",,166203.958849772,8596645.95944148,ecopackaging_ltd,EcoPackaging Ltd,2025-11
+2025-11-15,"Customer Payment - Tran, Jordan and Williams",,319897.0917367241,8916543.051178204,ecopackaging_ltd,EcoPackaging Ltd,2025-11
+2025-11-16,Payroll,875000.0,,8041543.051178204,ecopackaging_ltd,EcoPackaging Ltd,2025-11
+2025-11-18,Vendor Payment - Nolan-Flynn,94333.24580004721,,7947209.805378157,ecopackaging_ltd,EcoPackaging Ltd,2025-11
+2025-11-22,Vendor Payment - Nolan and Sons,110457.63962870279,,7836752.165749454,ecopackaging_ltd,EcoPackaging Ltd,2025-11
+2025-11-25,"Vendor Payment - Wright, Garcia and Deleon",157590.19184737315,,7679161.973902081,ecopackaging_ltd,EcoPackaging Ltd,2025-11
+2025-11-29,Customer Payment - Dickson-Brady,,147753.89890385486,7826915.872805936,ecopackaging_ltd,EcoPackaging Ltd,2025-11

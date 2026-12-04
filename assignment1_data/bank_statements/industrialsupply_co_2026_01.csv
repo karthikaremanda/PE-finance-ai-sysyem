@@ -1,0 +1,20 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2026-01-01,Beginning Balance,,,36288340.52450845,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-03,"Customer Payment - Evans, Hayden and Vaughn",,161329.8861762556,36449670.410684705,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-04,Customer Payment - Bruce-Gonzalez,,236806.22279062448,36686476.633475326,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-04,Vendor Payment - Castaneda-Rodriguez,100883.74151740561,,36585592.891957924,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-05,Customer Payment - Armstrong-Andrews,,418824.2988796099,37004417.19083753,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-06,"Vendor Payment - Phillips, Spence and Barrett",169075.07146214542,,36835342.119375385,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-08,Vendor Payment - Smith-Grimes,37162.56674414291,,36798179.552631244,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-09,"Vendor Payment - Beltran, Lozano and Mcgee",123621.73229246243,,36674557.82033878,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-12,Vendor Payment - Parsons-Hall,100142.62978793964,,36574415.19055084,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-13,Customer Payment - Robinson-Lee,,61614.226788431784,36636029.41733927,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-15,Customer Payment - Byrd-Le,,166146.7681222108,36802176.185461484,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-15,"Vendor Payment - Becker, Taylor and Davis",184333.1718342115,,36617843.013627276,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-16,Payroll,2187500.0,,34430343.013627276,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-23,"Customer Payment - Lucas, Parker and Alexander",,76597.61939404454,34506940.63302132,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-24,"Vendor Payment - Diaz, Anderson and Browning",186329.83254348114,,34320610.80047783,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-25,Customer Payment - Burgess-Thompson,,178655.24019704107,34499266.04067487,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-26,Customer Payment - Buchanan LLC,,74937.14979900999,34574203.190473884,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-29,"Customer Payment - Shaw, Nelson and Martin",,494842.994170568,35069046.18464445,industrialsupply_co,IndustrialSupply Co,2026-01
+2026-01-29,Vendor Payment - Coffey-Phillips,193882.52015321216,,34875163.66449124,industrialsupply_co,IndustrialSupply Co,2026-01

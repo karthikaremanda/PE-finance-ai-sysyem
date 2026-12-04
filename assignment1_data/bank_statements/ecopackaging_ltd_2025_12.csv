@@ -1,0 +1,20 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-12-01,Beginning Balance,,,9371273.097620564,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-02,"Vendor Payment - Washington, Hardy and Bray",181300.77100454285,,9189972.32661602,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-03,"Customer Payment - Carlson, Hooper and Wall",,447959.8177050891,9637932.14432111,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-06,Customer Payment - Perez-White,,144898.80245635466,9782830.946777465,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-08,Customer Payment - Erickson and Sons,,222013.51338985626,10004844.46016732,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-10,Vendor Payment - Williams-Brown,97333.65573531877,,9907510.804432001,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-12,Customer Payment - Terry-Martinez,,79561.45242034664,9987072.256852347,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-15,Customer Payment - Garcia-Smith,,304438.98542348406,10291511.242275832,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-16,Payroll,875000.0,,9416511.242275832,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-18,Vendor Payment - Harrison-Alexander,40328.73127211178,,9376182.51100372,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-19,Vendor Payment - Sheppard LLC,54648.9127315914,,9321533.598272128,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-21,Vendor Payment - Wilson-Jones,63179.60392682111,,9258353.994345307,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-22,Vendor Payment - Jones-Soto,186114.10580291055,,9072239.888542397,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-23,Customer Payment - Hernandez PLC,,239001.83333663223,9311241.72187903,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-23,Vendor Payment - Miller-Wright,173011.46727386085,,9138230.254605168,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-26,"Customer Payment - Duran, Obrien and Gibbs",,363972.33839898184,9502202.59300415,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-27,Vendor Payment - Rowe Group,21758.283319290298,,9480444.30968486,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-29,Vendor Payment - Kerr-Evans,107504.78591378797,,9372939.523771072,ecopackaging_ltd,EcoPackaging Ltd,2025-12
+2025-12-30,"Customer Payment - Branch, Torres and Oliver",,91938.2538032126,9464877.777574284,ecopackaging_ltd,EcoPackaging Ltd,2025-12

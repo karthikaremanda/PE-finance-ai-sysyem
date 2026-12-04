@@ -1,0 +1,15 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-12-01,Beginning Balance,,,8114327.594157739,healthservices_plus,HealthServices Plus,2025-12
+2025-12-02,"Customer Payment - Holmes, Williams and Wright",,434417.35504880105,8548744.94920654,healthservices_plus,HealthServices Plus,2025-12
+2025-12-06,Vendor Payment - Bryant Group,188390.04240784227,,8360354.906798698,healthservices_plus,HealthServices Plus,2025-12
+2025-12-10,"Customer Payment - Schmidt, Hansen and Stewart",,163690.71377957897,8524045.620578278,healthservices_plus,HealthServices Plus,2025-12
+2025-12-13,Vendor Payment - Salazar-Ball,81540.75467996667,,8442504.865898311,healthservices_plus,HealthServices Plus,2025-12
+2025-12-14,"Customer Payment - Simmons, Meadows and Griffin",,169416.55022088895,8611921.4161192,healthservices_plus,HealthServices Plus,2025-12
+2025-12-15,Customer Payment - Manning Group,,182277.0954576039,8794198.511576803,healthservices_plus,HealthServices Plus,2025-12
+2025-12-15,Vendor Payment - Green-Wright,190215.559211457,,8603982.952365346,healthservices_plus,HealthServices Plus,2025-12
+2025-12-16,Payroll,510416.6666666667,,8093566.285698679,healthservices_plus,HealthServices Plus,2025-12
+2025-12-18,"Vendor Payment - Ramirez, Strickland and Washington",156778.09435508677,,7936788.1913435925,healthservices_plus,HealthServices Plus,2025-12
+2025-12-24,Vendor Payment - Hill Inc,132854.08435024577,,7803934.1069933465,healthservices_plus,HealthServices Plus,2025-12
+2025-12-25,"Customer Payment - Mitchell, Nelson and Flores",,351514.64201340504,8155448.749006752,healthservices_plus,HealthServices Plus,2025-12
+2025-12-26,"Vendor Payment - Miller, Hernandez and Reyes",129001.24681467707,,8026447.502192074,healthservices_plus,HealthServices Plus,2025-12
+2025-12-30,Customer Payment - Mccarthy Inc,,201203.17654554892,8227650.678737624,healthservices_plus,HealthServices Plus,2025-12

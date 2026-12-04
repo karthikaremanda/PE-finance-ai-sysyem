@@ -1,0 +1,18 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2026-01-01,Beginning Balance,,,18803761.75494554,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-03,Customer Payment - Johnston-Hines,,343441.8778467428,19147203.632792283,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-05,Vendor Payment - Ruiz Ltd,64687.94678180511,,19082515.686010476,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-06,Customer Payment - Moon-White,,483720.42239531316,19566236.10840579,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-06,"Vendor Payment - Graham, Olsen and Costa",38837.32787170939,,19527398.78053408,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-08,Vendor Payment - Bailey-Cook,10255.791481747103,,19517142.989052333,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-09,"Vendor Payment - Garcia, Martin and Jenkins",13493.367008803485,,19503649.622043528,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-12,Vendor Payment - Roberts-Landry,133580.79727653423,,19370068.824766994,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-13,"Customer Payment - Johnson, Miller and King",,104903.33610960007,19474972.160876594,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-14,Customer Payment - Cordova Group,,498609.14836520987,19973581.309241805,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-14,"Vendor Payment - Bryan, Smith and Booth",122886.95392372693,,19850694.355318077,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-15,Vendor Payment - Gutierrez-Lopez,15290.342439708545,,19835404.01287837,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-16,Payroll,1750000.0,,18085404.01287837,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-22,Vendor Payment - Dean-Jimenez,14689.989872671076,,18070714.023005698,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-24,Vendor Payment - Wolf-Harris,162039.20605988003,,17908674.816945817,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-25,"Vendor Payment - Anderson, Roberts and Gilmore",171802.9206678016,,17736871.896278016,precisionmfg_inc,PrecisionMfg Inc,2026-01
+2026-01-30,Vendor Payment - Martinez-Dudley,153703.51122074845,,17583168.385057267,precisionmfg_inc,PrecisionMfg Inc,2026-01

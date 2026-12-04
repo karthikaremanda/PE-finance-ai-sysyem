@@ -1,0 +1,24 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-12-01,Beginning Balance,,,34802484.35650769,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-03,Vendor Payment - Curry Inc,30340.86392529535,,34772143.492582396,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-07,Customer Payment - Walker-Jones,,268617.8430106841,35040761.33559308,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-07,"Vendor Payment - Williams, Johnson and Wright",139609.10069671064,,34901152.23489637,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-08,Vendor Payment - Howell and Sons,149437.79485248285,,34751714.44004389,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-11,Customer Payment - Wells Inc,,148058.91871340608,34899773.358757295,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-11,"Vendor Payment - Gould, Marshall and Scott",120469.2500605839,,34779304.108696714,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-12,Customer Payment - Jackson-Lawson,,442858.72731337225,35222162.83601008,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-15,"Customer Payment - Higgins, Strickland and Martin",,164271.99736566326,35386434.833375745,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-16,Customer Payment - Rodriguez-Johnson,,84047.49675684988,35470482.330132596,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-16,Payroll,2187500.0,,33282982.330132596,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-17,Customer Payment - Johnston-Odonnell,,313285.2989927914,33596267.62912539,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-17,Vendor Payment - Sanders-Espinoza,180182.61300788075,,33416085.016117506,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-20,Customer Payment - Vargas Ltd,,442898.97924390243,33858983.99536141,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-22,Customer Payment - Garcia LLC,,240596.56219635336,34099580.55755776,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-23,"Customer Payment - Burke, Martinez and Riggs",,401922.84616869123,34501503.40372645,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-23,Vendor Payment - Reed Group,37418.74813710457,,34464084.65558935,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-24,"Customer Payment - Wood, Hunter and Peterson",,62262.5053778668,34526347.160967216,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-25,Customer Payment - Short-Garcia,,495244.2946008342,35021591.45556805,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-26,Customer Payment - Reid-Poole,,359943.1433651144,35381534.59893317,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-27,"Vendor Payment - Hernandez, Thompson and Boyd",180217.99442660532,,35201316.60450656,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-28,"Vendor Payment - Nelson, Morton and Medina",19839.3188592352,,35181477.285647325,industrialsupply_co,IndustrialSupply Co,2025-12
+2025-12-29,Vendor Payment - Marshall-Petersen,168572.28099310168,,35012905.00465422,industrialsupply_co,IndustrialSupply Co,2025-12

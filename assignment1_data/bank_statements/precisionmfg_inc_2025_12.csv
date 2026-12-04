@@ -1,0 +1,18 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-12-01,Beginning Balance,,,16650949.263016727,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-03,Customer Payment - Rasmussen LLC,,339915.5256428652,16990864.78865959,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-04,Customer Payment - May-Ross,,299609.46940103883,17290474.25806063,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-06,"Customer Payment - Rivera, Johnson and Wiley",,69054.02544757273,17359528.283508204,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-08,Customer Payment - White-Estes,,358427.9045507026,17717956.188058905,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-08,Vendor Payment - Johnson-Carlson,42572.493575003115,,17675383.694483902,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-14,Customer Payment - Chandler-Edwards,,383254.12546677946,18058637.81995068,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-14,"Vendor Payment - Joyce, Wilson and Lam",122875.72830824537,,17935762.091642436,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-15,Vendor Payment - Scott Ltd,53850.98424604104,,17881911.107396394,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-16,Payroll,1750000.0,,16131911.107396394,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-17,Customer Payment - Smith-Frost,,360805.897016603,16492717.004412998,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-21,"Customer Payment - Mcdaniel, Bentley and Mclaughlin",,140248.84003036993,16632965.844443368,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-21,Vendor Payment - Diaz Inc,141330.24378344268,,16491635.600659925,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-24,"Customer Payment - Mccall, Hanson and Alvarado",,206378.18709133146,16698013.787751257,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-28,Vendor Payment - Cortez LLC,100240.68340011216,,16597773.104351146,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-29,"Customer Payment - Parker, Ortiz and Powell",,474072.5543010246,17071845.65865217,precisionmfg_inc,PrecisionMfg Inc,2025-12
+2025-12-29,Vendor Payment - Spencer-Lee,93306.77589760986,,16978538.88275456,precisionmfg_inc,PrecisionMfg Inc,2025-12

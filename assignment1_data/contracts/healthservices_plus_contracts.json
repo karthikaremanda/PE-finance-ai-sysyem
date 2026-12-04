@@ -1,0 +1,527 @@
+[
+  {
+    "contract_id": "CNTR-2024-HEAL-001",
+    "customer": "Mann, Martin and Oconnell",
+    "company": "healthservices_plus",
+    "start_date": "2024-01-17",
+    "end_date": "2026-01-16",
+    "total_contract_value": 1575007.72,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1260006.18
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 315001.54
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-002",
+    "customer": "Brock and Sons",
+    "company": "healthservices_plus",
+    "start_date": "2024-01-23",
+    "end_date": "2027-01-22",
+    "total_contract_value": 712997.73,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 570398.18
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 142599.55
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-HEAL-003",
+    "customer": "Frost-Graham",
+    "company": "healthservices_plus",
+    "start_date": "2025-07-19",
+    "end_date": "2027-07-19",
+    "total_contract_value": 903037.33,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 722429.86
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 180607.47
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-HEAL-004",
+    "customer": "Baker LLC",
+    "company": "healthservices_plus",
+    "start_date": "2025-11-25",
+    "end_date": "2026-11-25",
+    "total_contract_value": 463665.33,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 370932.26
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 92733.07
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-HEAL-005",
+    "customer": "Lynch Ltd",
+    "company": "healthservices_plus",
+    "start_date": "2025-09-03",
+    "end_date": "2026-09-03",
+    "total_contract_value": 702167.72,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 561734.18
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 140433.54
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-006",
+    "customer": "Arias-Morales",
+    "company": "healthservices_plus",
+    "start_date": "2024-05-02",
+    "end_date": "2026-05-02",
+    "total_contract_value": 1086693.33,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 869354.66
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 217338.67
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-HEAL-007",
+    "customer": "Meyer, Dawson and Harper",
+    "company": "healthservices_plus",
+    "start_date": "2025-04-09",
+    "end_date": "2026-04-09",
+    "total_contract_value": 1240853.55,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 992682.84
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 248170.71
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-008",
+    "customer": "Bowman Group",
+    "company": "healthservices_plus",
+    "start_date": "2024-09-10",
+    "end_date": "2027-09-10",
+    "total_contract_value": 1328331.81,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1062665.45
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 265666.36
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-009",
+    "customer": "Harris Ltd",
+    "company": "healthservices_plus",
+    "start_date": "2024-03-21",
+    "end_date": "2026-03-21",
+    "total_contract_value": 760570.53,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 608456.42
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 152114.11
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-010",
+    "customer": "Mitchell, Johnson and Greene",
+    "company": "healthservices_plus",
+    "start_date": "2024-09-22",
+    "end_date": "2025-09-22",
+    "total_contract_value": 737194.49,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 589755.59
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 147438.9
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-011",
+    "customer": "Hale, Gilbert and Craig",
+    "company": "healthservices_plus",
+    "start_date": "2024-02-16",
+    "end_date": "2026-02-15",
+    "total_contract_value": 1710429.64,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1368343.71
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 342085.93
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-HEAL-012",
+    "customer": "Allen-Smith",
+    "company": "healthservices_plus",
+    "start_date": "2025-06-05",
+    "end_date": "2028-06-04",
+    "total_contract_value": 1015005.24,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 812004.19
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 203001.05
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-HEAL-013",
+    "customer": "Miller LLC",
+    "company": "healthservices_plus",
+    "start_date": "2025-05-02",
+    "end_date": "2028-05-01",
+    "total_contract_value": 475567.44,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 380453.95
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 95113.49
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-014",
+    "customer": "Gomez-Foster",
+    "company": "healthservices_plus",
+    "start_date": "2024-08-19",
+    "end_date": "2027-08-19",
+    "total_contract_value": 354232.48,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 283385.98
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 70846.5
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-HEAL-015",
+    "customer": "Gonzalez, Smith and Padilla",
+    "company": "healthservices_plus",
+    "start_date": "2025-03-02",
+    "end_date": "2026-03-02",
+    "total_contract_value": 1166060.96,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 932848.77
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 233212.19
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-016",
+    "customer": "Dunn Ltd",
+    "company": "healthservices_plus",
+    "start_date": "2024-11-25",
+    "end_date": "2025-11-25",
+    "total_contract_value": 427942.65,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 342354.12
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 85588.53
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-017",
+    "customer": "Herman, Bailey and Richmond",
+    "company": "healthservices_plus",
+    "start_date": "2024-05-22",
+    "end_date": "2025-05-22",
+    "total_contract_value": 1254308.65,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1003446.92
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 250861.73
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-HEAL-018",
+    "customer": "Perez-Mccarty",
+    "company": "healthservices_plus",
+    "start_date": "2025-12-20",
+    "end_date": "2026-12-20",
+    "total_contract_value": 636977.96,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 509582.37
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 127395.59
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-HEAL-019",
+    "customer": "Spears-Andrews",
+    "company": "healthservices_plus",
+    "start_date": "2025-08-12",
+    "end_date": "2028-08-11",
+    "total_contract_value": 1073014.39,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 858411.51
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 214602.88
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-020",
+    "customer": "Thompson-Hunter",
+    "company": "healthservices_plus",
+    "start_date": "2024-12-04",
+    "end_date": "2027-12-04",
+    "total_contract_value": 220049.13,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 176039.3
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 44009.83
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-021",
+    "customer": "Jones, Phillips and Arroyo",
+    "company": "healthservices_plus",
+    "start_date": "2024-08-10",
+    "end_date": "2025-08-10",
+    "total_contract_value": 261476.86,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 209181.49
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 52295.37
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-HEAL-022",
+    "customer": "Frye, Walter and Li",
+    "company": "healthservices_plus",
+    "start_date": "2025-09-15",
+    "end_date": "2028-09-14",
+    "total_contract_value": 1679362.73,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1343490.18
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 335872.55
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-023",
+    "customer": "Wright, Ramos and Bennett",
+    "company": "healthservices_plus",
+    "start_date": "2024-12-30",
+    "end_date": "2025-12-30",
+    "total_contract_value": 1727707.17,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1382165.74
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 345541.43
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-024",
+    "customer": "Carrillo-Todd",
+    "company": "healthservices_plus",
+    "start_date": "2024-09-13",
+    "end_date": "2026-09-13",
+    "total_contract_value": 1083230.49,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 866584.39
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 216646.1
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-HEAL-025",
+    "customer": "Maldonado-Mosley",
+    "company": "healthservices_plus",
+    "start_date": "2024-02-17",
+    "end_date": "2027-02-16",
+    "total_contract_value": 863841.82,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 691073.46
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 172768.36
+      }
+    ]
+  }
+]

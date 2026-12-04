@@ -1,0 +1,21 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-11-01,Beginning Balance,,,7808770.475445101,healthservices_plus,HealthServices Plus,2025-11
+2025-11-02,Vendor Payment - Spence PLC,158389.21978684838,,7650381.255658253,healthservices_plus,HealthServices Plus,2025-11
+2025-11-06,Customer Payment - Anderson Group,,252552.43691366498,7902933.6925719185,healthservices_plus,HealthServices Plus,2025-11
+2025-11-07,"Customer Payment - Martin, Rose and Obrien",,296503.1124724938,8199436.805044413,healthservices_plus,HealthServices Plus,2025-11
+2025-11-08,Vendor Payment - Hickman Ltd,120614.81371759206,,8078821.99132682,healthservices_plus,HealthServices Plus,2025-11
+2025-11-09,"Customer Payment - Harris, Collins and Carney",,283866.9183025179,8362688.909629338,healthservices_plus,HealthServices Plus,2025-11
+2025-11-09,"Vendor Payment - Brooks, Lam and Hayes",125041.70715073688,,8237647.202478602,healthservices_plus,HealthServices Plus,2025-11
+2025-11-12,Vendor Payment - Walker LLC,123118.33563913478,,8114528.866839467,healthservices_plus,HealthServices Plus,2025-11
+2025-11-13,Customer Payment - Chapman and Sons,,466484.9935333464,8581013.860372813,healthservices_plus,HealthServices Plus,2025-11
+2025-11-13,"Vendor Payment - Robinson, Jones and Welch",91771.20244125072,,8489242.657931563,healthservices_plus,HealthServices Plus,2025-11
+2025-11-15,Customer Payment - Jones Inc,,299020.5572570183,8788263.215188581,healthservices_plus,HealthServices Plus,2025-11
+2025-11-16,Payroll,510416.6666666667,,8277846.5485219145,healthservices_plus,HealthServices Plus,2025-11
+2025-11-19,Vendor Payment - Jones-Young,10383.518372164444,,8267463.03014975,healthservices_plus,HealthServices Plus,2025-11
+2025-11-20,"Customer Payment - Washington, Ryan and Cummings",,102679.71864087589,8370142.748790626,healthservices_plus,HealthServices Plus,2025-11
+2025-11-21,"Vendor Payment - Johnston, Sanchez and Kennedy",188420.84823376554,,8181721.9005568605,healthservices_plus,HealthServices Plus,2025-11
+2025-11-22,Customer Payment - Lee-Davis,,397535.4568244043,8579257.357381266,healthservices_plus,HealthServices Plus,2025-11
+2025-11-23,Vendor Payment - Gomez-Jenkins,129222.44863901308,,8450034.908742253,healthservices_plus,HealthServices Plus,2025-11
+2025-11-26,"Customer Payment - Brown, Valdez and Lucas",,376576.6596638465,8826611.5684061,healthservices_plus,HealthServices Plus,2025-11
+2025-11-27,Vendor Payment - Powell LLC,136348.958085177,,8690262.610320922,healthservices_plus,HealthServices Plus,2025-11
+2025-11-30,Customer Payment - Wright and Sons,,413235.19345603464,9103497.803776957,healthservices_plus,HealthServices Plus,2025-11

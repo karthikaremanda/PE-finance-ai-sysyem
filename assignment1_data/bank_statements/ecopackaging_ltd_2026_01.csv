@@ -1,0 +1,22 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2026-01-01,Beginning Balance,,,9879791.080653649,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-02,"Vendor Payment - Avery, Horton and Fernandez",141863.308680091,,9737927.771973558,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-03,"Customer Payment - Newton, Moore and Perry",,193570.28344950793,9931498.055423066,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-04,Vendor Payment - Bass PLC,27348.672483487342,,9904149.382939579,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-05,Vendor Payment - Crosby-Ramirez,34433.33233250497,,9869716.050607074,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-06,"Vendor Payment - Wood, Ramos and Sampson",15876.867464777548,,9853839.183142297,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-08,Customer Payment - Garcia-Jennings,,164125.7468868687,10017964.930029165,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-10,"Customer Payment - Winters, Newman and Brown",,314642.13692245114,10332607.066951616,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-12,Vendor Payment - Lopez-Martinez,58591.30329417707,,10274015.76365744,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-13,Vendor Payment - Davis-Lewis,44422.65166150381,,10229593.111995935,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-16,Payroll,875000.0,,9354593.111995935,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-16,"Vendor Payment - Harper, Smith and Buchanan",167992.74940415646,,9186600.362591779,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-17,Customer Payment - Zhang PLC,,375382.23622235097,9561982.59881413,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-19,Customer Payment - Jones PLC,,212168.9715634268,9774151.570377557,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-21,Vendor Payment - Willis and Sons,60539.56168760501,,9713612.008689951,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-25,Vendor Payment - Schroeder-Kramer,149824.41117487787,,9563787.597515073,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-26,"Customer Payment - Smith, Garrison and Thomas",,109817.61921859218,9673605.216733664,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-27,Vendor Payment - Fernandez and Sons,36149.64953568866,,9637455.567197975,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-28,Customer Payment - Guerrero Inc,,456450.63230511826,10093906.199503094,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-28,Vendor Payment - Smith and Sons,49796.5962068071,,10044109.603296287,ecopackaging_ltd,EcoPackaging Ltd,2026-01
+2026-01-30,"Vendor Payment - Morris, Thompson and Williams",107320.7944586398,,9936788.808837648,ecopackaging_ltd,EcoPackaging Ltd,2026-01

@@ -1,0 +1,19 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-11-01,Beginning Balance,,,27455874.80472701,retailco,RetailCo,2025-11
+2025-11-02,"Vendor Payment - Snyder, Campos and Callahan",33773.79885693191,,27422101.005870078,retailco,RetailCo,2025-11
+2025-11-04,Customer Payment - Burton Ltd,,73352.8847832849,27495453.890653364,retailco,RetailCo,2025-11
+2025-11-04,Vendor Payment - Carlson-Cruz,50544.73611538101,,27444909.154537983,retailco,RetailCo,2025-11
+2025-11-05,"Vendor Payment - Ferrell, Rice and Maddox",32586.134323643677,,27412323.020214338,retailco,RetailCo,2025-11
+2025-11-10,Vendor Payment - Frazier Inc,158612.5399873368,,27253710.480227,retailco,RetailCo,2025-11
+2025-11-11,"Customer Payment - Dyer, Potter and Mack",,408896.31224173977,27662606.79246874,retailco,RetailCo,2025-11
+2025-11-12,Vendor Payment - Rodriguez-Graham,116206.32047895707,,27546400.471989784,retailco,RetailCo,2025-11
+2025-11-16,Payroll,2916666.6666666665,,24629733.805323116,retailco,RetailCo,2025-11
+2025-11-16,Vendor Payment - Smith-Bowen,192687.53440678612,,24437046.27091633,retailco,RetailCo,2025-11
+2025-11-18,"Customer Payment - Baker, Mason and White",,445703.4590794376,24882749.72999577,retailco,RetailCo,2025-11
+2025-11-21,Vendor Payment - Harrell LLC,69444.0005624747,,24813305.729433294,retailco,RetailCo,2025-11
+2025-11-24,"Customer Payment - Romero, Gonzalez and Brooks",,123266.7723545887,24936572.501787882,retailco,RetailCo,2025-11
+2025-11-24,Vendor Payment - Ryan PLC,13761.175085978333,,24922811.326701906,retailco,RetailCo,2025-11
+2025-11-25,Vendor Payment - George Group,88214.53748677346,,24834596.789215133,retailco,RetailCo,2025-11
+2025-11-28,Customer Payment - Rodriguez LLC,,210134.64166664513,25044731.430881776,retailco,RetailCo,2025-11
+2025-11-28,Vendor Payment - Allen-Allen,73357.89278324199,,24971373.538098533,retailco,RetailCo,2025-11
+2025-11-29,"Vendor Payment - Arroyo, Miller and Tucker",49026.26761082558,,24922347.270487707,retailco,RetailCo,2025-11

@@ -1,0 +1,527 @@
+[
+  {
+    "contract_id": "CNTR-2024-INDU-001",
+    "customer": "Hensley, Lopez and Baker",
+    "company": "industrialsupply_co",
+    "start_date": "2024-01-01",
+    "end_date": "2026-12-31",
+    "total_contract_value": 4897614.99,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3918091.99
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 979523.0
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-002",
+    "customer": "Ruiz-Austin",
+    "company": "industrialsupply_co",
+    "start_date": "2025-01-16",
+    "end_date": "2027-01-16",
+    "total_contract_value": 3613582.95,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2890866.36
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 722716.59
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-003",
+    "customer": "White-Coleman",
+    "company": "industrialsupply_co",
+    "start_date": "2025-11-05",
+    "end_date": "2028-11-04",
+    "total_contract_value": 3966950.49,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3173560.39
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 793390.1
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-004",
+    "customer": "Haynes-Watson",
+    "company": "industrialsupply_co",
+    "start_date": "2024-05-23",
+    "end_date": "2026-05-23",
+    "total_contract_value": 1681847.25,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1125339.26
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 281334.82
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-005",
+    "customer": "Ramirez-White",
+    "company": "industrialsupply_co",
+    "start_date": "2024-09-27",
+    "end_date": "2027-09-27",
+    "total_contract_value": 4171315.88,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3337052.7
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 834263.18
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-006",
+    "customer": "Krause Ltd",
+    "company": "industrialsupply_co",
+    "start_date": "2024-08-19",
+    "end_date": "2025-08-19",
+    "total_contract_value": 6720561.68,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 5376449.34
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1344112.34
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-007",
+    "customer": "Olsen Ltd",
+    "company": "industrialsupply_co",
+    "start_date": "2025-08-14",
+    "end_date": "2027-08-14",
+    "total_contract_value": 960725.92,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 768580.74
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 192145.18
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-008",
+    "customer": "Brock-Peters",
+    "company": "industrialsupply_co",
+    "start_date": "2024-12-29",
+    "end_date": "2026-12-29",
+    "total_contract_value": 3738365.28,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2990692.22
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 747673.06
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-009",
+    "customer": "Gonzalez-Marsh",
+    "company": "industrialsupply_co",
+    "start_date": "2024-05-14",
+    "end_date": "2026-05-14",
+    "total_contract_value": 6438772.49,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 4701960.38
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1175490.1
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-010",
+    "customer": "Hernandez, Shaffer and Thompson",
+    "company": "industrialsupply_co",
+    "start_date": "2025-12-06",
+    "end_date": "2028-12-05",
+    "total_contract_value": 4487730.79,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3590184.63
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 897546.16
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-011",
+    "customer": "Taylor-Barry",
+    "company": "industrialsupply_co",
+    "start_date": "2024-01-04",
+    "end_date": "2025-01-03",
+    "total_contract_value": 1195471.37,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 817575.84
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 204393.96
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-012",
+    "customer": "Holmes, Le and Floyd",
+    "company": "industrialsupply_co",
+    "start_date": "2025-12-28",
+    "end_date": "2028-12-27",
+    "total_contract_value": 1590760.18,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1272608.14
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 318152.04
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-013",
+    "customer": "King-Garrison",
+    "company": "industrialsupply_co",
+    "start_date": "2025-09-10",
+    "end_date": "2027-09-10",
+    "total_contract_value": 2989576.07,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2391660.86
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 597915.21
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-014",
+    "customer": "Ross Ltd",
+    "company": "industrialsupply_co",
+    "start_date": "2024-06-11",
+    "end_date": "2025-06-11",
+    "total_contract_value": 4138049.6,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3310439.68
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 827609.92
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-015",
+    "customer": "Brown LLC",
+    "company": "industrialsupply_co",
+    "start_date": "2025-06-16",
+    "end_date": "2028-06-15",
+    "total_contract_value": 4708334.65,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3766667.72
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 941666.93
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-016",
+    "customer": "Combs-Davis",
+    "company": "industrialsupply_co",
+    "start_date": "2024-11-28",
+    "end_date": "2027-11-28",
+    "total_contract_value": 1191360.71,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 953088.57
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 238272.14
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-017",
+    "customer": "Cook, Ward and Castro",
+    "company": "industrialsupply_co",
+    "start_date": "2025-05-17",
+    "end_date": "2028-05-16",
+    "total_contract_value": 1477998.78,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1182399.02
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 295599.76
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-018",
+    "customer": "Cooper-Jenkins",
+    "company": "industrialsupply_co",
+    "start_date": "2024-05-18",
+    "end_date": "2027-05-18",
+    "total_contract_value": 3752607.04,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3002085.63
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 750521.41
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-019",
+    "customer": "Dillon-Mccarty",
+    "company": "industrialsupply_co",
+    "start_date": "2024-04-05",
+    "end_date": "2025-04-05",
+    "total_contract_value": 5391848.41,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 3509668.16
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 877417.04
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-020",
+    "customer": "Ray Ltd",
+    "company": "industrialsupply_co",
+    "start_date": "2025-04-25",
+    "end_date": "2028-04-24",
+    "total_contract_value": 5599675.15,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 4479740.12
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1119935.03
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-021",
+    "customer": "Ryan, Krause and Mitchell",
+    "company": "industrialsupply_co",
+    "start_date": "2024-02-20",
+    "end_date": "2025-02-19",
+    "total_contract_value": 2620398.12,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 2096318.5
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 524079.62
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-022",
+    "customer": "Nunez-Freeman",
+    "company": "industrialsupply_co",
+    "start_date": "2025-09-14",
+    "end_date": "2026-09-14",
+    "total_contract_value": 1526694.07,
+    "billing_schedule": "annual",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1221355.26
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 305338.81
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-023",
+    "customer": "Griffin, Miller and Austin",
+    "company": "industrialsupply_co",
+    "start_date": "2025-09-12",
+    "end_date": "2028-09-11",
+    "total_contract_value": 2632556.79,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1813664.93
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 453416.23
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2025-INDU-024",
+    "customer": "Welch-Thomas",
+    "company": "industrialsupply_co",
+    "start_date": "2025-03-20",
+    "end_date": "2027-03-20",
+    "total_contract_value": 6766360.58,
+    "billing_schedule": "quarterly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 4696345.22
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 1174086.3
+      }
+    ]
+  },
+  {
+    "contract_id": "CNTR-2024-INDU-025",
+    "customer": "Davidson LLC",
+    "company": "industrialsupply_co",
+    "start_date": "2024-04-14",
+    "end_date": "2025-04-14",
+    "total_contract_value": 1981873.73,
+    "billing_schedule": "monthly",
+    "performance_obligations": [
+      {
+        "description": "Product supply agreement",
+        "revenue_recognition": "point_in_time",
+        "value": 1585498.98
+      },
+      {
+        "description": "Installation & support",
+        "revenue_recognition": "ratable",
+        "value": 396374.75
+      }
+    ]
+  }
+]

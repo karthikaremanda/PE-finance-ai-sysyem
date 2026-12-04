@@ -1,0 +1,14 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-11-01,Beginning Balance,,,32260604.03708262,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-03,Vendor Payment - Yu Inc,185666.60052159292,,32074937.436561026,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-06,Customer Payment - Jones Inc,,442686.1111460759,32517623.547707103,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-07,"Customer Payment - Hensley, Powell and David",,414195.9792283681,32931819.526935473,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-09,"Vendor Payment - Sanchez, Wheeler and Harvey",70535.70292508535,,32861283.824010387,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-10,Vendor Payment - Sandoval-Cunningham,167485.54248806214,,32693798.281522326,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-14,Vendor Payment - Donovan-Harris,66229.14888314475,,32627569.13263918,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-16,Payroll,2187500.0,,30440069.13263918,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-23,"Customer Payment - Edwards, Baker and Anderson",,335587.6654193212,30775656.798058502,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-24,"Customer Payment - Evans, Stewart and Walton",,145352.4486980491,30921009.24675655,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-25,Customer Payment - Smith PLC,,159678.26713595382,31080687.513892505,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-25,"Vendor Payment - Ferrell, Jones and Lewis",73778.02827742133,,31006909.485615086,industrialsupply_co,IndustrialSupply Co,2025-11
+2025-11-30,Vendor Payment - Anderson-Bailey,72234.91138422515,,30934674.57423086,industrialsupply_co,IndustrialSupply Co,2025-11

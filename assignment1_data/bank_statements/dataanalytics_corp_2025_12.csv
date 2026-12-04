@@ -1,0 +1,20 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-12-01,Beginning Balance,,,4892775.537940643,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-02,"Customer Payment - Adams, Christian and Rivas",,112819.49031191005,5005595.028252553,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-04,Vendor Payment - Ramirez Group,13183.697853552658,,4992411.330399,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-05,Vendor Payment - Christensen PLC,89944.62833552591,,4902466.702063474,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-07,"Vendor Payment - Barnett, Rogers and Snyder",134290.42931435868,,4768176.272749115,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-10,Customer Payment - White-Lewis,,157614.14544553543,4925790.41819465,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-11,Vendor Payment - Peterson-Beard,141733.67920959427,,4784056.738985055,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-12,"Vendor Payment - Beard, Peters and Black",139457.07251585627,,4644599.666469199,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-13,Vendor Payment - Miller Ltd,70733.89050549187,,4573865.775963707,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-16,Payroll,364583.3333333333,,4209282.442630374,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-17,Vendor Payment - Freeman-Chang,51221.68671413711,,4158060.755916237,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-19,"Customer Payment - Alvarez, Joseph and West",,458262.0249603826,4616322.78087662,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-19,Vendor Payment - Davis and Sons,51816.84860556345,,4564505.932271056,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-21,Customer Payment - Holt-Torres,,192962.613896223,4757468.546167279,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-23,"Vendor Payment - Wood, Tran and Cooper",98276.50207370447,,4659192.044093574,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-25,"Vendor Payment - Pierce, Bell and Chavez",69816.90757681328,,4589375.136516761,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-26,Customer Payment - King-Martinez,,401433.73863999586,4990808.8751567565,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-28,Vendor Payment - Stewart Ltd,189203.21636264413,,4801605.6587941125,dataanalytics_corp,DataAnalytics Corp,2025-12
+2025-12-29,"Customer Payment - Tapia, Vaughn and Lee",,98426.38314193647,4900032.041936049,dataanalytics_corp,DataAnalytics Corp,2025-12

@@ -1,0 +1,16 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-11-01,Beginning Balance,,,11064671.333021445,techforge_saas,TechForge SaaS,2025-11
+2025-11-04,"Customer Payment - Rodriguez, Figueroa and Sanchez",,256205.59267677524,11320876.92569822,techforge_saas,TechForge SaaS,2025-11
+2025-11-09,Vendor Payment - Doyle Ltd,163535.0636476077,,11157341.862050613,techforge_saas,TechForge SaaS,2025-11
+2025-11-10,"Customer Payment - Mcclain, Miller and Henderson",,281607.6277046475,11438949.489755262,techforge_saas,TechForge SaaS,2025-11
+2025-11-11,Vendor Payment - Davis and Sons,86525.23570782786,,11352424.254047433,techforge_saas,TechForge SaaS,2025-11
+2025-11-12,"Vendor Payment - Guzman, Hoffman and Baldwin",181262.78836196763,,11171161.465685464,techforge_saas,TechForge SaaS,2025-11
+2025-11-13,"Customer Payment - Gardner, Robinson and Lawrence",,495538.86923036695,11666700.334915832,techforge_saas,TechForge SaaS,2025-11
+2025-11-16,Customer Payment - Blake and Sons,,64678.076753704925,11731378.411669537,techforge_saas,TechForge SaaS,2025-11
+2025-11-16,Payroll,656249.9999999999,,11075128.411669537,techforge_saas,TechForge SaaS,2025-11
+2025-11-16,"Vendor Payment - Henderson, Ramirez and Lewis",94429.41635588773,,10980698.99531365,techforge_saas,TechForge SaaS,2025-11
+2025-11-22,Customer Payment - Garcia-James,,427917.27296548896,11408616.268279139,techforge_saas,TechForge SaaS,2025-11
+2025-11-23,Customer Payment - Abbott-Munoz,,480344.0420243874,11888960.310303526,techforge_saas,TechForge SaaS,2025-11
+2025-11-23,Vendor Payment - Blair PLC,139114.4861554426,,11749845.824148083,techforge_saas,TechForge SaaS,2025-11
+2025-11-24,Customer Payment - Dudley Group,,244121.29194833362,11993967.116096416,techforge_saas,TechForge SaaS,2025-11
+2025-11-27,Customer Payment - Arnold Ltd,,243546.29443841003,12237513.410534827,techforge_saas,TechForge SaaS,2025-11

@@ -1,0 +1,17 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2025-11-01,Beginning Balance,,,18172523.113668215,logisticspro,LogisticsPro,2025-11
+2025-11-03,"Vendor Payment - West, Henderson and Ramirez",113906.43351644847,,18058616.680151764,logisticspro,LogisticsPro,2025-11
+2025-11-05,Customer Payment - Baxter Inc,,344297.34155291057,18402914.021704674,logisticspro,LogisticsPro,2025-11
+2025-11-06,Customer Payment - Morton-Chase,,460184.5819963924,18863098.603701066,logisticspro,LogisticsPro,2025-11
+2025-11-06,Vendor Payment - Williams PLC,77634.49617279493,,18785464.107528273,logisticspro,LogisticsPro,2025-11
+2025-11-07,Customer Payment - Novak and Sons,,84715.32584281184,18870179.433371086,logisticspro,LogisticsPro,2025-11
+2025-11-09,Customer Payment - Russell Group,,318693.0965840239,19188872.52995511,logisticspro,LogisticsPro,2025-11
+2025-11-12,Vendor Payment - Hancock Inc,159486.2056378542,,19029386.324317258,logisticspro,LogisticsPro,2025-11
+2025-11-16,Payroll,1166666.6666666667,,17862719.65765059,logisticspro,LogisticsPro,2025-11
+2025-11-16,Vendor Payment - Gray Group,161946.56515332364,,17700773.092497267,logisticspro,LogisticsPro,2025-11
+2025-11-19,Customer Payment - House-Glover,,404318.0052522975,18105091.097749565,logisticspro,LogisticsPro,2025-11
+2025-11-22,Vendor Payment - Henderson-Bernard,158957.59815097754,,17946133.49959859,logisticspro,LogisticsPro,2025-11
+2025-11-25,"Customer Payment - Stanley, Tucker and Lee",,315604.69661790173,18261738.19621649,logisticspro,LogisticsPro,2025-11
+2025-11-26,Vendor Payment - Novak PLC,49905.576408093504,,18211832.6198084,logisticspro,LogisticsPro,2025-11
+2025-11-28,"Customer Payment - Daniels, Adkins and Brown",,233949.7675531094,18445782.387361508,logisticspro,LogisticsPro,2025-11
+2025-11-29,"Customer Payment - Woods, Calhoun and Schmidt",,282390.974698375,18728173.362059884,logisticspro,LogisticsPro,2025-11

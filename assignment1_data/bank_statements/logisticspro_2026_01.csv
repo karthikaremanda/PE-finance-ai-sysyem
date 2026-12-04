@@ -1,0 +1,22 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2026-01-01,Beginning Balance,,,11353554.34973284,logisticspro,LogisticsPro,2026-01
+2026-01-02,Customer Payment - Bowen Group,,131233.20277659062,11484787.55250943,logisticspro,LogisticsPro,2026-01
+2026-01-02,"Vendor Payment - Booker, Jones and Harrington",109799.09956850082,,11374988.45294093,logisticspro,LogisticsPro,2026-01
+2026-01-03,Customer Payment - Morgan-Schwartz,,440676.1828969268,11815664.635837857,logisticspro,LogisticsPro,2026-01
+2026-01-03,"Vendor Payment - Miller, Murphy and Craig",40882.21761905449,,11774782.418218803,logisticspro,LogisticsPro,2026-01
+2026-01-04,"Vendor Payment - James, Stewart and Higgins",127794.02732609119,,11646988.39089271,logisticspro,LogisticsPro,2026-01
+2026-01-05,Vendor Payment - Brennan-Johnson,17973.173954290512,,11629015.21693842,logisticspro,LogisticsPro,2026-01
+2026-01-06,Vendor Payment - Young Ltd,32130.791437934044,,11596884.425500486,logisticspro,LogisticsPro,2026-01
+2026-01-07,Vendor Payment - Bright-Francis,110694.36479406992,,11486190.060706416,logisticspro,LogisticsPro,2026-01
+2026-01-09,Customer Payment - Good-Hodges,,127438.7146036819,11613628.775310097,logisticspro,LogisticsPro,2026-01
+2026-01-14,"Customer Payment - Brennan, Wallace and Benson",,191754.6675695292,11805383.442879627,logisticspro,LogisticsPro,2026-01
+2026-01-16,Payroll,1166666.6666666667,,10638716.77621296,logisticspro,LogisticsPro,2026-01
+2026-01-16,Vendor Payment - Williams Inc,138913.32204361045,,10499803.45416935,logisticspro,LogisticsPro,2026-01
+2026-01-21,Vendor Payment - Howard-Jordan,180062.4048817367,,10319741.049287613,logisticspro,LogisticsPro,2026-01
+2026-01-22,Customer Payment - Schmidt PLC,,403666.37429401104,10723407.423581624,logisticspro,LogisticsPro,2026-01
+2026-01-24,"Customer Payment - Sparks, Jackson and Miller",,152010.79343371565,10875418.21701534,logisticspro,LogisticsPro,2026-01
+2026-01-26,Customer Payment - Harvey-Allen,,102406.51871677063,10977824.735732112,logisticspro,LogisticsPro,2026-01
+2026-01-26,"Vendor Payment - Thomas, Murray and King",45963.89272404179,,10931860.843008071,logisticspro,LogisticsPro,2026-01
+2026-01-29,Customer Payment - Estrada-Nolan,,248517.74850378456,11180378.591511855,logisticspro,LogisticsPro,2026-01
+2026-01-29,Vendor Payment - Santana-Byrd,60249.64516676625,,11120128.946345089,logisticspro,LogisticsPro,2026-01
+2026-01-30,Vendor Payment - Jones LLC,51453.12262272191,,11068675.823722366,logisticspro,LogisticsPro,2026-01

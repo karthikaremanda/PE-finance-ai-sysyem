@@ -1,0 +1,14 @@
+date,description,debit,credit,balance,company_id,company_name,period
+2026-01-01,Beginning Balance,,,27041681.896502405,retailco,RetailCo,2026-01
+2026-01-03,"Customer Payment - Lloyd, Mckinney and Collins",,249064.93989608847,27290746.836398493,retailco,RetailCo,2026-01
+2026-01-03,Vendor Payment - Tran Inc,140078.9769103436,,27150667.85948815,retailco,RetailCo,2026-01
+2026-01-05,Customer Payment - Gay Inc,,106822.01169847933,27257489.87118663,retailco,RetailCo,2026-01
+2026-01-09,Vendor Payment - Valentine-Holland,179328.01388208446,,27078161.857304543,retailco,RetailCo,2026-01
+2026-01-10,Customer Payment - Jimenez Ltd,,195226.95772698728,27273388.815031532,retailco,RetailCo,2026-01
+2026-01-11,Customer Payment - Hicks-Hill,,91444.43938981541,27364833.254421346,retailco,RetailCo,2026-01
+2026-01-16,Customer Payment - Baird-Sanchez,,225454.88583098626,27590288.140252333,retailco,RetailCo,2026-01
+2026-01-16,Payroll,2916666.6666666665,,24673621.473585665,retailco,RetailCo,2026-01
+2026-01-17,"Customer Payment - Thomas, Lee and Greene",,86467.37470927555,24760088.84829494,retailco,RetailCo,2026-01
+2026-01-19,"Customer Payment - Suarez, Shields and Hill",,79615.29231075943,24839704.1406057,retailco,RetailCo,2026-01
+2026-01-25,Vendor Payment - Morgan-French,118802.14209196107,,24720901.99851374,retailco,RetailCo,2026-01
+2026-01-28,Customer Payment - Hoover-Campbell,,401156.53823307133,25122058.53674681,retailco,RetailCo,2026-01

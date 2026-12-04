@@ -1,0 +1,41 @@
+transaction_id,date,selling_entity_id,selling_entity_name,buying_entity_id,buying_entity_name,description,amount,gl_account
+IC-202601-001,2026-01-06,ecopackaging_ltd,EcoPackaging Ltd,logisticspro,LogisticsPro,Management Fees,45212.59048595708,7000
+IC-202601-002,2026-01-23,retailco,RetailCo,precisionmfg_inc,PrecisionMfg Inc,Shared Services,30589.790322797795,6500
+IC-202601-003,2026-01-13,industrialsupply_co,IndustrialSupply Co,techforge_saas,TechForge SaaS,Inventory/Supplies,105153.5136502714,5000
+IC-202601-004,2026-01-24,logisticspro,LogisticsPro,dataanalytics_corp,DataAnalytics Corp,Software Licenses,16254.233980446785,7000
+IC-202601-005,2026-01-16,healthservices_plus,HealthServices Plus,logisticspro,LogisticsPro,Management Fees,44623.08582498209,7000
+IC-202601-006,2026-01-09,precisionmfg_inc,PrecisionMfg Inc,techforge_saas,TechForge SaaS,Shared Services,20253.42788645614,6500
+IC-202601-007,2026-01-23,precisionmfg_inc,PrecisionMfg Inc,healthservices_plus,HealthServices Plus,Inventory/Supplies,196805.95251786127,5000
+IC-202601-008,2026-01-04,techforge_saas,TechForge SaaS,ecopackaging_ltd,EcoPackaging Ltd,Software Licenses,11668.14644318221,7000
+IC-202601-009,2026-01-05,dataanalytics_corp,DataAnalytics Corp,healthservices_plus,HealthServices Plus,Management Fees,49785.945662399914,7000
+IC-202601-010,2026-01-09,retailco,RetailCo,precisionmfg_inc,PrecisionMfg Inc,Shared Services,81289.2746236469,6500
+IC-202601-011,2026-01-03,ecopackaging_ltd,EcoPackaging Ltd,logisticspro,LogisticsPro,Inventory/Supplies,176417.96590124845,5000
+IC-202601-012,2026-01-03,techforge_saas,TechForge SaaS,dataanalytics_corp,DataAnalytics Corp,Software Licenses,14565.19768390447,7000
+IC-202601-013,2026-01-08,industrialsupply_co,IndustrialSupply Co,techforge_saas,TechForge SaaS,Management Fees,42139.309731875386,7000
+IC-202601-014,2026-01-18,retailco,RetailCo,healthservices_plus,HealthServices Plus,Shared Services,37170.24586070423,6500
+IC-202601-015,2026-01-22,techforge_saas,TechForge SaaS,retailco,RetailCo,Inventory/Supplies,142634.54335026833,5000
+IC-202601-016,2026-01-25,precisionmfg_inc,PrecisionMfg Inc,logisticspro,LogisticsPro,Software Licenses,22639.843394432715,7000
+IC-202601-017,2026-01-23,ecopackaging_ltd,EcoPackaging Ltd,industrialsupply_co,IndustrialSupply Co,Management Fees,14109.930098096935,7000
+IC-202601-018,2026-01-20,retailco,RetailCo,healthservices_plus,HealthServices Plus,Shared Services,45301.61197834455,6500
+IC-202601-019,2026-01-20,dataanalytics_corp,DataAnalytics Corp,ecopackaging_ltd,EcoPackaging Ltd,Inventory/Supplies,125462.73228126472,5000
+IC-202601-020,2026-01-22,retailco,RetailCo,ecopackaging_ltd,EcoPackaging Ltd,Software Licenses,8339.061774943973,7000
+IC-202601-021,2026-01-20,precisionmfg_inc,PrecisionMfg Inc,industrialsupply_co,IndustrialSupply Co,Management Fees,37044.32925657644,7000
+IC-202601-022,2026-01-15,ecopackaging_ltd,EcoPackaging Ltd,retailco,RetailCo,Shared Services,89265.61321778841,6500
+IC-202601-023,2026-01-10,precisionmfg_inc,PrecisionMfg Inc,logisticspro,LogisticsPro,Inventory/Supplies,220069.60022397907,5000
+IC-202601-024,2026-01-19,precisionmfg_inc,PrecisionMfg Inc,dataanalytics_corp,DataAnalytics Corp,Software Licenses,18032.795209545533,7000
+IC-202601-025,2026-01-04,ecopackaging_ltd,EcoPackaging Ltd,precisionmfg_inc,PrecisionMfg Inc,Management Fees,38528.275331304714,7000
+IC-202601-026,2026-01-18,ecopackaging_ltd,EcoPackaging Ltd,healthservices_plus,HealthServices Plus,Shared Services,39351.11068433168,6500
+IC-202601-027,2026-01-26,dataanalytics_corp,DataAnalytics Corp,ecopackaging_ltd,EcoPackaging Ltd,Inventory/Supplies,103335.0393323955,5000
+IC-202601-028,2026-01-13,retailco,RetailCo,industrialsupply_co,IndustrialSupply Co,Software Licenses,7630.365338327558,7000
+IC-202601-029,2026-01-26,techforge_saas,TechForge SaaS,dataanalytics_corp,DataAnalytics Corp,Management Fees,24709.346032204397,7000
+IC-202601-030,2026-01-16,logisticspro,LogisticsPro,retailco,RetailCo,Shared Services,43984.04220521887,6500
+IC-202601-031,2026-01-10,healthservices_plus,HealthServices Plus,precisionmfg_inc,PrecisionMfg Inc,Inventory/Supplies,110583.14576663852,5000
+IC-202601-032,2026-01-06,ecopackaging_ltd,EcoPackaging Ltd,industrialsupply_co,IndustrialSupply Co,Software Licenses,23854.486381882245,7000
+IC-202601-033,2026-01-26,dataanalytics_corp,DataAnalytics Corp,techforge_saas,TechForge SaaS,Management Fees,18199.248381072655,7000
+IC-202601-034,2026-01-02,ecopackaging_ltd,EcoPackaging Ltd,healthservices_plus,HealthServices Plus,Shared Services,92513.67711315495,6500
+IC-202601-035,2026-01-21,precisionmfg_inc,PrecisionMfg Inc,logisticspro,LogisticsPro,Inventory/Supplies,79460.60885579407,5000
+IC-202601-036,2026-01-07,dataanalytics_corp,DataAnalytics Corp,logisticspro,LogisticsPro,Software Licenses,24246.204059755684,7000
+IC-202601-037,2026-01-13,techforge_saas,TechForge SaaS,retailco,RetailCo,Management Fees,27312.640088378772,7000
+IC-202601-038,2026-01-05,precisionmfg_inc,PrecisionMfg Inc,industrialsupply_co,IndustrialSupply Co,Shared Services,51348.66371272631,6500
+IC-202601-039,2026-01-23,industrialsupply_co,IndustrialSupply Co,dataanalytics_corp,DataAnalytics Corp,Inventory/Supplies,168712.1870757572,5000
+IC-202601-040,2026-01-03,dataanalytics_corp,DataAnalytics Corp,techforge_saas,TechForge SaaS,Software Licenses,15429.192774429439,7000
