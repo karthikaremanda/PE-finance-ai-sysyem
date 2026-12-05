@@ -1,61 +1,97 @@
 # Architecture
 
-## Runtime flow
+## Runtime and persistence
 
 ```mermaid
 flowchart TD
-    Files[CSV and JSON sample data] --> Stage[Idempotent SHA-256 ingestion]
-    Stage --> SQL[(PostgreSQL in Docker / SQLite locally)]
-    Schedule[Startup loop / Celery Beat] --> API[FastAPI]
-    API --> Orchestrator[Close orchestrator]
-    SQL --> Agents[Agents read staged source records]
-    Orchestrator --> Parallel[Parallel checks]
-    Parallel --> TB[Trial balance]
-    Parallel --> Variance[Revenue variance]
-    Parallel --> Cash[Bank-to-GL cash]
-    TB --> Sequential[Sequential checks]
-    Variance --> Sequential
-    Cash --> Sequential
-    Sequential --> Expense[Expense classification]
-    Expense --> Accrual[Accrual review]
-    Accrual --> Revenue[Revenue contract review]
-    Revenue --> IC[Intercompany exposure review]
-    IC --> Consolidation[Consolidation]
-    Consolidation --> Reporting[Reporting and email summary]
-    Agents --> SQL
-    Reporting --> UI[Polling dashboard and exports]
-    Redis[(Optional Redis state snapshot)] -. shared workflow snapshot .-> API
+    Dataset[CSV and JSON financial source files] --> Ingest[SHA-256 idempotent staging]
+    Ingest --> SQL[(PostgreSQL / SQLite)]
+    Schedule[FastAPI startup loop / Celery Beat] --> API[FastAPI API]
+    API --> Registry[Company + period records]
+    API --> Templates[Persisted close task templates]
+    Templates --> DAG[Dependency-aware task executor]
+    Registry --> DAG
+    SQL --> Agents[Ten Agno finance agents + deterministic controls]
+    DAG --> Agents
+    Agents --> Findings[Findings and exceptions]
+    DAG --> Attempts[Task attempts and audit records]
+    Controls[Deterministic close controls] --> DAG
+    Journals[Validated append-only journal API] --> SQL
+    Findings --> Exceptions[Close exceptions]
+    Exceptions --> Gates[Company close controls]
+    Attempts --> Gates
+    Exceptions --> Escalation[Human exception review]
+    Gates --> Portfolio[Automated portfolio close gate]
+    Portfolio --> Consolidation[Portfolio consolidation]
+    Consolidation --> Reports[Existing reports / exports / email]
+    SQL --> UI[Polling dashboard with company drill-down]
+    Redis[(Optional workflow-state snapshot)] -.-> API
     Celery[Celery worker and Beat] --> API
 ```
 
-The API stages CSV/JSON inputs from `assignment1_data/` into the `source_files` table using relative paths and SHA-256 hashes. Agents read these staged records, and SQLAlchemy persists findings and close status. This is raw-file staging rather than normalized accounting tables.
+The existing application stack remains: FastAPI, SQLAlchemy, SQLite/PostgreSQL, optional Redis, Celery scheduling, ten Agno agents, and a static polling UI. Company/period tasks, approvals, exceptions, journal controls, and audit history are stored in SQL. Redis remains an optional snapshot store; it is not the task source of truth.
 
-## Agent workflow
+## Configurable task DAG
 
-1. The orchestrator starts the close.
-2. Trial-balance, revenue-variance, and bank-to-GL cash checks run concurrently.
-3. Expense classification, accrual review, and revenue-contract review run sequentially.
-4. Intercompany transactions are analyzed for unmatched exposure. Elimination journals are withheld until counterparty ledger records can substantiate a match.
-5. Consolidation aggregates the available trial balances and reports balance checks. It shows intercompany elimination as pending and marks cash flow as unavailable without opening balances.
-6. Reporting updates the UI/API state and prepares an executive email. Email delivery uses test mode unless a provider key is configured.
+`close_task_templates` holds the default company task graph. It is validated at load/update time for missing nodes and cycles. Each company-period receives its own `close_tasks` rows and dependency references. Pending task rows adopt Administrator-approved template changes; completed history is not rewritten.
 
-## Components and boundaries
+```mermaid
+flowchart TD
+    TB[Trial balance import]
+    TB --> VAR[Variance analysis]
+    TB --> BANK[Bank reconciliation]
+    TB --> AR[AR reconciliation]
+    TB --> AP[AP reconciliation]
+    TB --> IC[Intercompany reconciliation]
+    TB --> ACC[Accruals and adjustments]
+    TB --> REV[Revenue recognition]
+    TB --> EXP[Expense categorization]
+    ACC --> JV[Journal validation]
+    BANK --> FS[Financial statement preparation]
+    AR --> FS
+    AP --> FS
+    JV --> FS
+    VAR --> FS
+    REV --> FS
+    EXP --> FS
+    FS --> REVIEW[Automated close controls]
+    IC --> REVIEW
+    ACC --> REVIEW
+    REVIEW --> CLOSE[Auto-close if material exceptions are clear]
+    CLOSE --> GROUP[Automated portfolio close gate]
+    GROUP --> CONS[Portfolio consolidation]
+```
 
-- **FastAPI**: health, ingestion, close, findings, consolidated view, exports, email, and dashboard endpoints.
-- **Agno / Claude**: optional language-model commentary around deterministic checks; financial calculations remain in Python.
-- **SQLAlchemy**: finding, close-status, and raw source-file persistence.
-- **PostgreSQL / SQLite**: configured database backends for Docker and local execution respectively.
-- **Redis**: optional shared workflow-state snapshot. Agent execution and handoffs are not distributed across workers.
-- **Celery**: periodic refresh, close, and email-summary API triggers. The API also runs its own startup/periodic loop.
-- **Static UI**: polls the API and shows current agent/close status and findings.
+An eligible task requires every dependency to be `complete` or `complete_with_exceptions`. Evaluation tasks may finish with exceptions so downstream review/report preparation can proceed; these exceptions do not imply that the balance was reconciled. Company close automatically completes only when all material exceptions are resolved or formally waived. Unresolved material exceptions are escalated and block close; they are never auto-waived. Portfolio consolidation runs after all eight company periods close and group reporting controls pass. Missing period data, incomplete close gates, missing group reporting rates, and task errors are surfaced as blocked/failed states rather than successful fallbacks.
 
-## Autonomous behavior
+The current executor is sequential within the FastAPI process. It retries runtime failures up to three times, stores attempt details, and uses a process-local close lock plus conditional task state updates to avoid duplicate execution within the service. Celery schedules API work; it does not distribute each finance task across workers.
 
-The application starts a close after startup and repeats at `CLOSE_LOOP_SECONDS` (300 seconds by default). Celery Beat additionally schedules a five-minute dataset refresh, hourly close triggers during days 1-7, and a daily 9 AM UTC summary. When refreshed source files change, the API schedules a close. An in-process lock prevents overlapping close cycles within one API process.
+## Existing agents and deterministic controls
 
-## Accounting limitations
+- The fixed registry contains the ten required agents: Orchestrator, Trial Balance Validator, Variance Analysis, Accrual Verification, Intercompany Elimination, Revenue Recognition, Expense Categorization, Cash Flow Reconciliation, Consolidation, and Reporting & Communication.
+- DAG task events are not inserted into the agent registry. This keeps workflow task names from appearing as extra agents in the dashboard, including after loading an older Redis snapshot.
+- Company-scoped invocations use the task DAG to activate relevant agents. Consolidation and final reporting remain gated until all eight company closes are eligible; an idle status while a prerequisite is blocked is intentional.
+- Company-scoped invocations accept a company and accounting period; results/finding writes are scoped to that entity.
+- AR/AP tasks explicitly report missing subledger evidence because the supplied dataset contains no receivables/payables transaction ledgers.
+- Intercompany task checks provided postings when a recognized two-sided schema exists. Current directional transaction-only input is reported as unmatched evidence; no elimination journal is manufactured.
+- Journal validation and explicit-rate currency conversion are deterministic Decimal operations. With an initialized Agno/Claude client and `ANTHROPIC_API_KEY`, all ten agents request advisory commentary; without it they visibly run in deterministic fallback mode. Claude output never changes accounting values, exceptions, journals, or close status.
 
-- Source files are staged, not normalized into ledger, journal, or transaction tables.
-- Intercompany exposure is reported, but eliminations are not posted without counterparty-ledger matching.
-- Consolidated cash flow is not computed because opening working-capital balances are missing.
-- This is a demonstration close workflow, not an accounting system of record or a substitute for review and approval controls.
+## API and dashboard
+
+Existing status, findings, trial balance, consolidated statement, export, ingestion and email APIs remain available. Additive routes expose portfolio/company-period status, task templates, attempts, exceptions, audit history, accounting config, journal create/reversal, approvals and retry. `/docs` exposes request/response shapes.
+
+The dashboard polls current status and shows portfolio completion, company progress, pending/failed tasks, open exceptions, approvals and consolidation readiness. Company drill-down loads task dependencies/attempts, findings evidence, approvals, exception resolution, audit history and financial data. Dynamic text is HTML-escaped before rendering.
+
+## Exception escalation and security boundary
+
+Routine company and Group CFO approvals are not required. Automated task gates close clean periods and advance consolidation. Material exception resolution/waiver remains an explicit human escalation and requires a recorded explanation. Legacy approval endpoints are deprecated and return `409`; historical approval records are retained but do not gate the automatic workflow.
+
+This repository still has no authentication provider. Exception-resolution role fields are client-supplied and do not prove actor identity. Real production authorization and authenticated audit attribution remain future security work.
+
+## Data limits
+
+- Source CSV/JSON remains raw staged content, not a normalized accounting subledger.
+- AR/AP transaction reconciliation cannot complete without source subledgers.
+- Counterparty intercompany postings are absent; no elimination is posted.
+- The sample is USD. Cross-currency group consolidation requires configured rates.
+- Indirect cash flow is not computed without opening working-capital data.

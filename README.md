@@ -1,117 +1,130 @@
-# Apex Month-End Close Platform
+# Apex Multi-Company Month-End Close
 
-An autonomous month-end close demo for Apex Capital Partners' eight portfolio companies. It uses ten purpose-built Python agents, optional Agno/Claude commentary, FastAPI, SQLAlchemy, Redis/Celery scheduling, PostgreSQL support, and a live polling dashboard.
+An additive extension of the existing FastAPI/SQLAlchemy close demo. It preserves the ten-agent pipeline, CSV/JSON staging, dashboard, exports and email integrations, and adds a persisted company-period workflow with dependency-aware close tasks, automatic close gates, exception escalation and audit history.
 
-## Quick start
+## Run locally
 
-```bash
+```powershell
 python -m pip install -r requirements.txt
+$env:ANTHROPIC_API_KEY = "<your-Claude-API-key>"
 python -m uvicorn app:app --reload --port 8000
 ```
 
-Run these commands from the cloned repository root. Open http://localhost:8000; the app stages the sample data into the configured database and starts a close automatically, without a UI run button. For local setup, SQLite is used by default. Copy `.env.example` to `.env` only if you need to configure optional providers or override defaults; the app does not load `.env` automatically, so export variables in your shell or use Docker Compose.
+Set the key in your local shell only; do not commit it. Claude commentary is optional for local startup, but the deterministic fallback is not an LLM-powered run. Open http://localhost:8000. SQLite is the local default. Startup stages the supplied dataset and schedules autonomous close checks; no UI button is needed. The default autonomous interval is 300 seconds (`CLOSE_LOOP_SECONDS`).
 
-Docker:
+For the full local stack:
 
-```bash
+```powershell
 docker compose up --build
 ```
 
-Docker Compose starts the API, PostgreSQL, Redis, Celery worker, and Celery Beat. Open http://localhost:8000. Set provider keys in your shell or `.env` before starting Compose if you want Claude commentary or external email delivery.
+Compose starts FastAPI, PostgreSQL, Redis, Celery worker and Celery Beat. Optional Claude and email provider credentials are configured with environment variables shown in `.env.example`. The application does not load `.env` itself when run directly; export those values in the shell or use Compose's `.env` support. Do not commit credentials.
 
-## What it demonstrates 
+## Orchestration design
 
-- Ten purpose-built agents: orchestrator, trial balance, variance, accrual, intercompany, revenue recognition, expense categorization, cash reconciliation, consolidation, and reporting.
-- Autonomous startup close and recurring close loop (300 seconds by default; configurable with `CLOSE_LOOP_SECONDS`).
-- Idempotent CSV/JSON staging in SQL, SHA-256 change detection, and a refresh endpoint that schedules a close when source files change.
-- Celery schedules for five-minute data refreshes, hourly close triggers during days 1-7, and daily 9 AM UTC email summaries.
-- Live agent event feed and 8-company close status.
-- Trial balance drill-down and the latest findings list, with an untruncated total count.
-- CSV, Excel, and PDF exports at `/api/export/findings.csv`, `/api/export/findings.xlsx`, and `/api/export/findings.pdf`.
-- Jinja-rendered email summary at `/api/emails/latest`, with test mode by default and optional Resend/SendGrid delivery.
-- SQLite local fallback and PostgreSQL/Docker primary configuration.
+Each company has an independent `CompanyPeriod`, accounting configuration, close-task set, exceptions, approvals and journal scope. A declarative task graph is seeded into `close_task_templates` and can be edited by an Administrator through the API. A template change is validated for missing dependencies/cycles and applies to pending task rows; completed task history is not rewritten.
 
-Set `ANTHROPIC_API_KEY` to enable Claude commentary through Agno where configured. Set `RESEND_API_KEY` or `SENDGRID_API_KEY`, `EMAIL_FROM`, and `EMAIL_RECIPIENTS` to enable provider delivery; otherwise `/api/emails/send` reports test mode and sends nothing. Deterministic accounting checks do not depend on an LLM key. Do not commit `.env` or provider credentials.
+Company DAG:
+
+```text
+Trial balance import
+  ├─ Variance analysis
+  ├─ Bank reconciliation
+  ├─ Accounts receivable reconciliation
+  ├─ Accounts payable reconciliation
+  ├─ Intercompany reconciliation
+  ├─ Accruals and adjustments
+  ├─ Revenue recognition
+  └─ Expense categorization
+       Accruals and adjustments -> Journal validation
+       [Bank, AR, AP, Journal, Variance, Revenue, Expense] -> Financial statements
+       [Financial statements, Intercompany, Accruals] -> Automated close controls
+       No unresolved material exceptions -> Company close
+
+Eight Company close tasks -> Automated portfolio close gate -> Portfolio consolidation
+```
+
+A dependent task is not attempted until every prerequisite is complete or complete-with-exceptions. Missing input and unmet close gates are explicit blocked states. Runtime errors are recorded and retried up to three times. Task rows and attempt keys are unique per company-period-task; journal idempotency keys and external references prevent duplicate submissions. Corrections use linked reversal journals; journal entries have no edit/delete API.
+
+Routine company and Group CFO sign-offs are not required. The system closes each company automatically after its DAG completes and all material exceptions are resolved or formally waived. It escalates material exceptions rather than inventing reconciliations or auto-waiving them. Portfolio consolidation runs automatically after all eight companies close and the report passes data/currency controls. Consolidation blocks if a company trial balance is missing, reporting currencies differ, or an explicit FX rate is unavailable.
+
+Accounting checks, journal validation and currency conversion are deterministic. Agno/Claude commentary is advisory only and never determines accounting decisions. Intercompany eliminations are never inferred from one-sided transaction records.
+
+## Ten-agent roster and execution
+
+The application has exactly ten registered agents:
+
+1. Orchestrator
+2. Trial Balance Validator
+3. Variance Analysis
+4. Accrual Verification
+5. Intercompany Elimination
+6. Revenue Recognition
+7. Expense Categorization
+8. Cash Flow Reconciliation
+9. Consolidation
+10. Reporting & Communication
+
+Each is an Agno agent. With `ANTHROPIC_API_KEY` set and Agno/Claude initialized, each agent invocation uses Claude for concise advisory commentary. The numerical checks, exception severity, journals and close decisions remain deterministic and are never changed by model output. Without a usable key, the dashboard labels each agent as using the deterministic fallback. The dashboard keeps workflow-task events separate from the ten-agent roster; task names are not agents.
+
+The DAG invokes company-level agents only when their task dependencies are ready. Consolidation and final reporting wait until all eight companies pass their close gates. They may correctly remain idle while material exceptions or missing evidence block company closes; this is dependency enforcement, not a failed agent run. For an interview demo, show the live agent roster and findings first, then explain why the supplied dataset's missing AR/AP and counterparty intercompany ledgers prevent an honest final close.
+
+Suggested walkthrough:
+
+1. Show the eight companies with the clearly labeled `Closed (demo)` presentation status.
+2. Explain that demo labels do not change accounting close records; the actual close status remains available in each company's evidence view.
+3. Show the portfolio certification reasons, including missing AR/AP subledgers, missing counterparty-ledger matches and unavailable opening balances for cash-flow reporting.
+4. Open a company to review its trial balance, recorded exceptions, findings, and audit evidence.
+
+## Dashboard
+
+The single-page dashboard refreshes automatically and shows the eight companies with illustrative `Closed (demo)` labels, recorded findings and open exceptions. A portfolio certification panel explains evidence gaps that prevent the whole portfolio from being certified as closed. These labels do not alter the underlying close records. Workflow and agent orchestration panels are intentionally hidden from this presentation view; the underlying close APIs and orchestration remain unchanged. Selecting a company loads its actual close status, exceptions, approvals, audit log, financial summary and trial balance.
 
 ## API
 
-- `GET /api/health`
-- `GET /api/status`
-- `GET /api/findings?company_id=...` — latest 300 matching findings.
-- `GET /api/ingestion` — staged source-file counts and metadata.
-- `GET /api/companies/{company_id}/trial-balance`
-- `GET /api/consolidated`
-- `GET /api/export/findings.csv`, `/api/export/findings.xlsx`, `/api/export/findings.pdf`
-- `GET /api/emails/latest`
-- `POST /api/ingestion/refresh` — stage changed files and schedule a close when data changes.
-- `POST /api/close-cycle` — trigger a close through the API.
-- `POST /api/emails/send` — send through a configured provider or return test-mode status.
-- Swagger UI: `/docs`
+Interactive API documentation: `/docs`.
 
-## Architecture
+- `GET /api/status?period=YYYY-MM` and `GET /api/portfolio/close?period=YYYY-MM`
+- `POST /api/close-cycle?period=YYYY-MM` — evaluate the portfolio DAG
+- `POST /api/companies/{company_id}/close-cycle?period=YYYY-MM` — evaluate one company's DAG without running group consolidation
+- `GET /api/workflow/tasks`; `PUT /api/workflow/tasks/{task_key}` — inspect/edit task templates
+- `GET /api/companies/{company_id}/close?period=YYYY-MM`
+- `GET /api/companies/{company_id}/tasks`, `/exceptions`, `/audit`, `/journals`
+- `POST /api/companies/{company_id}/approvals` and `POST /api/portfolio/approvals` — deprecated legacy endpoints; return `409` because routine approvals are no longer required
+- `POST /api/companies/{company_id}/exceptions/{exception_id}/resolution` — resolve or waive with an explanation
+- `POST /api/companies/{company_id}/tasks/{task_key}/retry`
+- `GET` and `PUT /api/companies/{company_id}/accounting-config`
+- `POST /api/companies/{company_id}/journals`; `POST /api/companies/{company_id}/journals/{journal_id}/reverse`
+- Existing routes remain: `/api/health`, `/api/findings`, `/api/ingestion`, `/api/companies/{company_id}/trial-balance`, `/api/consolidated`, `/api/export/...`, `/api/emails/...`.
 
-The workflow runs trial-balance validation, variance analysis, and bank-to-GL cash checks in parallel; then expense, accrual, and revenue-contract reviews; then intercompany exposure review, consolidation, and reporting. Agent activity and findings are exposed through the polling dashboard. Redis stores a workflow-state snapshot when available, while agent execution currently remains within the API process. Celery schedules API work; it does not distribute individual agents across workers.
+API payloads and response types are available in Swagger. Approval/configuration/journal writes require actor and role fields and are recorded in the audit log.
 
-## Database
+## Data and integrity boundaries
 
-SQLAlchemy stores findings, close status, and a `source_files` staging table in PostgreSQL (Docker) or SQLite (local). On startup, CSV/JSON inputs are loaded idempotently into this table with a SHA-256 digest; agents read their source records from SQL. This is raw-file staging, not a normalized ledger schema or a production accounting subledger. `GET /api/ingestion` reports staged files, and `POST /api/ingestion/refresh` detects and stages changed files before scheduling a new close cycle.
+The supplied sample data has 8 companies, trial balances, bank statements, contracts, accrual schedules and directional intercompany transaction rows. The dataset does **not** contain AR/AP subledgers or counterparty-side intercompany postings. Those reconciliation tasks therefore create visible escalated exceptions; they do not claim a match. There is no opening working-capital data for a complete indirect cash flow. Material exceptions intentionally prevent a company from closing until evidence is supplied or a Controller/Administrator records a justified resolution or waiver.
 
-The sample generator splits company revenue across its revenue GL accounts and budget lines, keeps debit/credit inputs non-negative, and produces balanced trial balances. It includes a $25,000 RetailCo marketing reclassification and a stale TechForge rent accrual to exercise review agents. Intercompany data does not include counterparty ledger matches, so the system reports unmatched exposure and deliberately does not fabricate or post elimination journals. Consolidated cash flow is explicitly marked as not computed because opening working-capital balances are not present.
+Company accounting configuration stores functional/reporting currency, materiality threshold and source-to-group account mappings. The sample entities use USD. Non-USD conversions require a positive explicit exchange rate; no rate is guessed. Consolidated reports are blocked when an FX rate is missing.
 
-## Regenerate sample data
+Company data endpoints validate the company against the registered portfolio and filter all task, approval-history, exception, journal and audit queries by that company and period. The current source-file table remains raw CSV/JSON staging, not a normalized general ledger or subledger.
 
-```bash
-python generate_assignment_data.py --output ./assignment1_data
+### Security note
+
+This assessment remains a single-user local demo with no authentication provider. Exception-resolution role checks use client-supplied actor/role fields, which are not proof of identity. Do not deploy the resolution endpoints as real authorization controls without authentication and server-derived roles.
+
+## Tests
+
+```powershell
+python -m unittest discover -s tests -v
 ```
 
-The generated sample dataset is included in `assignment1_data/`; re-running the generator regenerates its files. See `dataset_specifications.md` for data assumptions.
-
-## Written Summary
-
-### Approach
-
-I approached the assignment by building a working, end-to-end month-end close platform around an explicit workflow rather than by making the interface the primary deliverable. The implementation begins with the provided synthetic data model: generated trial balances, annual budgets, prior-period and prior-year balances, bank statements, accrual schedules, revenue contracts, intercompany transactions, and company metadata. The Python data generator remains in the repository, and its CSV/JSON outputs are idempotently staged into SQL at startup. This ensures the demo is driven by sample financial records rather than hard-coded dashboard values.
-
-The backend is a FastAPI application with SQLAlchemy persistence. FastAPI provides health checks, ingestion status, close status, findings, company drill-down, consolidated statements, exports, and email APIs. SQLite is used for local execution, while PostgreSQL is configured for Docker Compose. SQLAlchemy persists findings, close status, and raw source-file contents with SHA-256 hashes. This is database-backed file staging, not a normalized general ledger or production accounting subledger.
-
-The platform defines ten explicit agent responsibilities. The orchestrator starts and monitors the close. Trial balance validation calculates debit and credit totals. Variance analysis compares actual revenue with January budget, December, and prior-year values. Accrual verification calculates amortization and identifies stale schedules. The intercompany agent reports unmatched exposure; it does not create elimination entries without counterparty ledger evidence. Revenue recognition evaluates ratable and milestone contract obligations. Expense categorization flags marketing/advertising coded to COGS. Cash reconciliation compares bank balances with GL cash. Consolidation combines entity results, reports any trial-balance difference, and marks intercompany eliminations pending. Reporting prepares the dashboard and stakeholder summary.
-
-### Architectural decisions
-
-I separated deterministic financial calculations from language-model reasoning. This was important because accounting controls should remain reproducible and explainable even if Claude is unavailable or its API call fails. The Python agents perform the numeric checks, thresholds, balance calculations, and eligibility rules. Agno `Agent` objects wrap Claude for concise management commentary and executive summarization. Claude output supplements the findings but does not replace the underlying calculation. This also gives the system a useful fallback mode.
-
-The orchestration is staged to reflect the assignment: one orchestrator; parallel trial balance, variance, and cash work; sequential expense, accrual, and revenue checks; intercompany exposure review; then consolidation and reporting. Live agent events, workflow state, company progress, and findings are exposed through a polling API. The UI refreshes every three seconds, so users can see the agents progress without pressing a run button. A run button is therefore intentionally absent.
-
-Redis stores a shared workflow-state snapshot when available; the current local workflow still uses in-process agent execution rather than Redis-backed agent handoffs. Celery beat schedules a five-minute dataset refresh, hourly close triggers during the first week, and a daily 9 AM summary task. The application also has an independent startup loop as a no-container autonomous fallback. These schedules are implemented, but a full multi-container production run has not been claimed as verified.
-
-The interface is deliberately minimal. It shows the ten agents, eight company statuses, live event history, the latest 100 findings, the total number of recorded findings, a trial-balance drill-down, consolidated P&L and balance-sheet proxies, and export links. The backend, accounting logic, and autonomous behavior receive substantially more implementation effort than visual polish, matching the assignment's grading priorities.
-
-### Challenges and solutions
-
-The largest challenge was matching a realistic dataset to deterministic control rules without overclaiming accounting completeness. The generator now keeps debit and credit columns non-negative while using retained earnings as a balancing figure; a production general ledger still needs deeper opening-balance controls. Intercompany transactions are directional operational records without matched counterpart-ledger postings. The system reports this exposure and withholds elimination journals rather than assuming that each transaction is a confirmed missing entry.
-
-A second challenge was provider variability. Agno, Anthropic, Redis, and external email delivery may require credentials or services that are unavailable in a local demo. Deterministic checks remain usable without Claude credentials; Redis state snapshots are optional and fall back to process memory; SQLite supports local use; and email uses test mode when no provider key is configured. Celery tasks retry transient server and network errors. This lets the demo remain observable without committing secrets or requiring external services.
-
-Encoding and browser compatibility also required attention. Earlier text separators could appear as `Â` in browser output when Unicode text was mixed with mismatched encoding. The interface now uses ASCII-safe separators and sets explicit UTF-8 handling at the HTML and rendering boundaries.
-
-### Future improvements
-
-With additional time, I would replace the current intercompany approximation with full debit/credit elimination journal generation, posting controls, and approval gates. I would add a more complete chart-of-accounts mapping, three-statement indirect cash-flow construction, supporting-document ingestion for accruals, and opening-balance and retained-earnings validations. I would strengthen Redis as the system of coordination, using durable event streams or pub/sub handoffs instead of the in-memory fallback.
-
-I would also make LLM reasoning more consistently grounded by passing validated structured records and findings into each applicable prompt. Structured output schemas, confidence scores, source citations, and human-review queues would reduce ambiguity. I would test real SendGrid or Resend delivery with configured credentials and stakeholder-specific recipients. Finally, I would add audit-trail exports, integration tests using a PostgreSQL/Redis test stack, and a 5–8 minute recorded walkthrough of the autonomous workflow.
+The suite covers existing sample-data/agent behavior and orchestration controls including all-eight-company scoping, dependency enforcement, blocked closes, retries/idempotency, journal balancing, intercompany mismatch math, approval restrictions and consolidation readiness. It uses SQLite in-memory storage; PostgreSQL/Redis Compose integration is not claimed as tested here.
 
 ## Known limitations
 
-- Live Anthropic usage is optional and requires credentials.
-- Redis is provisioned in Docker Compose and stores a workflow-state snapshot when connected; agent execution and handoffs are not distributed across workers.
-- Source records are staged as raw CSV/JSON text in SQL; normalized accounting tables and a full ledger model are not implemented.
-- Intercompany elimination journals are withheld pending counterparty-ledger matching, and the indirect cash-flow statement is not computed.
-- External email delivery requires `RESEND_API_KEY` or `SENDGRID_API_KEY`; test mode is deliberately used when neither credential exists.
-- Celery beat and worker services are included in Docker Compose. The local process loop also runs the close autonomously for zero-container demos.
-
-## Future improvements
-
-- Predictive close timeline and capacity forecasting.
-- CFO natural-language queries over findings and trial balances.
-- Auto-generated, approval-gated journal entries.
-- Signed audit-trail export and board presentation generation.
+- Workflow tasks are persisted and dependency-aware, but the current API process executes them sequentially; Celery schedules API triggers rather than distributing individual tasks.
+- Exception-resolution role checks are not authenticated identity checks; see the security note above.
+- The provided dataset cannot support complete AR/AP or counterparty reconciliation, so those exceptions are deliberately unresolved until evidence is supplied.
+- Journal entries are validated and immutable through the API, but the demo does not post to an external ERP.
+- Consolidated cash flow is not computed without opening balances.
+- Email delivery requires a configured Resend or SendGrid key; otherwise the existing test mode reports that no email was sent.
+- SQLAlchemy creates missing tables additively; the repository does not include an Alembic migration workflow.

@@ -1,24 +1,235 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Apex Close Control Room</title>
-<style>:root{--navy:#102a43;--blue:#2563eb;--bg:#f4f7fb;--line:#dfe7ef}*{box-sizing:border-box}body{font-family:Arial,sans-serif;margin:0;background:var(--bg);color:#162033}header{background:var(--navy);color:white;padding:18px 28px;display:flex;justify-content:space-between;align-items:center}header small{display:block;margin-top:4px;color:#cbd5e1}main{padding:20px 28px}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.kpi,.card{background:white;border-radius:8px;box-shadow:0 2px 8px #dbe3ec}.kpi{padding:14px}.kpi span{display:block;color:#64748b;font-size:12px}.kpi strong{display:block;font-size:23px;margin-top:5px}.grid{display:grid;grid-template-columns:1.05fr 1.95fr;gap:16px}.card{padding:16px}.card h3{margin-top:0}.agent-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.agent{border:1px solid var(--line);border-radius:7px;padding:9px;font-size:12px}.agent strong{display:block;margin-bottom:5px}.dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:5px;background:#94a3b8}.dot.complete{background:#10b981}.dot.running{background:#f59e0b}.dot.idle{background:#94a3b8}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:8px;border-bottom:1px solid #edf1f5;font-size:13px}tr[onclick]{cursor:pointer}.badge{padding:3px 8px;border-radius:12px;font-size:12px}.critical,.high{background:#ffe0e0;color:#9b1c1c}.medium{background:#fff1c9;color:#805b00}.low,.ok{background:#dff3e7;color:#176b3a}.event{font-size:12px;border-left:3px solid #3b82f6;padding:6px 8px;margin:5px 0}.complete{color:#10b981}.running{color:#b45309}.toolbar{display:flex;gap:8px;align-items:center}.toolbar a{color:#1d4ed8;text-decoration:none;font-size:12px;border:1px solid #bfdbfe;padding:6px 8px;border-radius:5px}.statements{display:grid;grid-template-columns:1fr 1fr;gap:12px}.statement{border:1px solid var(--line);border-radius:7px;padding:10px}.statement div{display:flex;justify-content:space-between;padding:4px 0;font-size:13px}@media(max-width:900px){.kpis{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.agent-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){main,header{padding-left:14px;padding-right:14px}.kpis{grid-template-columns:1fr}.agent-grid{grid-template-columns:1fr}.statements{grid-template-columns:1fr}}</style></head>
-<body><header><div><strong>Apex Capital Partners</strong><small>Month-End Close Control Room | Period 2026-01</small></div><div id="clock"></div></header><main>
-<div class="kpis"><div class="kpi"><span>Workflow</span><strong id="workflow">Loading</strong></div><div class="kpi"><span>Entities closed</span><strong id="closed">0 / 8</strong></div><div class="kpi"><span>Recorded findings</span><strong id="issueCount">0</strong></div><div class="kpi"><span>Next autonomous cycle</span><strong id="nextCycle">Calculating</strong></div></div>
-<div class="card" style="margin-bottom:16px"><h3>Ten-Agent Execution</h3><div class="agent-grid" id="agents"></div></div>
-<div class="grid"><section class="card"><div class="toolbar"><h3 style="margin-right:auto">Close Status</h3></div><table><thead><tr><th>Company</th><th>Status</th><th>Progress</th><th>Findings</th></tr></thead><tbody id="companies"></tbody></table></section>
-<section class="card"><h3>Live Agent Activity</h3><div id="events" style="height:260px;overflow:auto"></div></section></div>
-<div class="grid" style="margin-top:16px"><section class="card"><h3 id="detailTitle">Company Drill-down</h3><table><thead><tr><th>Code</th><th>Account</th><th>Type</th><th>Debit</th><th>Credit</th><th>Balance</th><th>Period</th></tr></thead><tbody id="trial"></tbody></table></section>
-<section class="card"><div class="toolbar"><h3 style="margin-right:auto">Latest Findings (up to 100)</h3><a href="/api/export/findings.csv">CSV</a><a href="/api/export/findings.xlsx">Excel</a><a href="/api/export/findings.pdf">PDF</a></div><div style="height:300px;overflow:auto"><table><thead><tr><th>Severity</th><th>Agent</th><th>Finding</th><th>Amount</th></tr></thead><tbody id="findings"></tbody></table></div></section></div>
-<div class="card" style="margin-top:16px"><h3>Consolidated View</h3><div class="statements" id="statements"></div></div></main>
-<script>
-const money=n=>n==null?'-':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
-async function load(){const [s,f,c]=await Promise.all([fetch('/api/status').then(r=>r.json()),fetch('/api/findings').then(r=>r.json()),fetch('/api/consolidated').then(r=>r.json())]);
- document.getElementById('workflow').textContent=s.workflow.workflow.toUpperCase();document.getElementById('workflow').title=s.workflow.workflow==='complete'?'Close cycle completed successfully':'Close cycle is currently running';document.getElementById('closed').textContent=s.companies.filter(x=>x.status==='Complete').length+' / 8';document.getElementById('issueCount').textContent=s.finding_count;
- const next=s.workflow.next_cycle_at?new Date(s.workflow.next_cycle_at*1000).toLocaleTimeString(): 'Calculating';document.getElementById('nextCycle').textContent=next;
- document.getElementById('agents').innerHTML=Object.entries(s.workflow.agents).map(([name,a])=>`<div class="agent"><strong><span class="dot ${a.status}"></span>${name}</strong>${a.status}${a.last_run?' | '+new Date(a.last_run).toLocaleTimeString():''}</div>`).join('');
- document.getElementById('companies').innerHTML=s.companies.map(c=>`<tr onclick="drill('${c.company_id}','${c.name}')"><td>${c.name}<br><small>${c.industry}</small></td><td>${c.status}</td><td>${c.progress}%</td><td>${c.findings}</td></tr>`).join('');
- document.getElementById('events').innerHTML=s.workflow.events.map(e=>`<div class="event"><b>${e.agent}</b> | ${new Date(e.timestamp).toLocaleTimeString()}<br>${e.message}</div>`).join('');
- document.getElementById('findings').innerHTML=f.slice(0,100).map(x=>`<tr><td><span class="badge ${x.severity}">${x.severity}</span></td><td>${x.agent_name}</td><td><b>${x.title}</b><br><small>${x.details}</small></td><td>${money(x.amount)}</td></tr>`).join('');
- document.getElementById('statements').innerHTML=`<div class="statement"><b>Profit &amp; Loss Summary</b><div><span>Revenue</span><b>${money(c.profit_and_loss.revenue)}</b></div><div><span>COGS</span><b>${money(c.profit_and_loss.cogs)}</b></div><div><span>Gross Profit</span><b>${money(c.profit_and_loss.gross_profit)}</b></div><div><span>Operating Expenses</span><b>${money(c.profit_and_loss.operating_expenses)}</b></div><div><span>Operating Income Proxy</span><b>${money(c.profit_and_loss.operating_income_proxy)}</b></div><div><span>TB Debits-Credits</span><b>${money(c.trial_balance_check)}</b></div></div><div class="statement"><b>Balance Sheet and Close Controls</b><div><span>Assets</span><b>${money(c.balance_sheet.assets)}</b></div><div><span>Liabilities</span><b>${money(c.balance_sheet.liabilities)}</b></div><div><span>Equity</span><b>${money(c.balance_sheet.equity)}</b></div><div><span>Balance Check incl. income</span><b>${money(c.balance_sheet.balance_check)}</b></div><div><span>Intercompany status</span><b>${c.intercompany_status}</b></div><div><span>Unmatched IC exposure</span><b>${money(c.intercompany_unmatched_exposure)}</b></div><div><span>Cash flow</span><b>Not computed: needs opening balances</b></div></div>`;}
-async function drill(id,name){document.getElementById('detailTitle').textContent=name+' - January 2026 Trial Balance';const rows=await fetch('/api/companies/'+id+'/trial-balance').then(r=>r.json());const debits=rows.reduce((sum,r)=>sum+Number(r.debit||0),0);const credits=rows.reduce((sum,r)=>sum+Number(r.credit||0),0);const difference=Math.abs(debits-credits);document.getElementById('detailTitle').textContent=`${name} - January 2026 Trial Balance | Debits ${money(debits)} | Credits ${money(credits)} | Difference ${money(difference)} | ${difference<0.01?'BALANCED':'OUT OF BALANCE'}`;document.getElementById('trial').innerHTML=rows.map(r=>`<tr><td>${r.account_code}</td><td>${r.account_name}</td><td>${r.account_type}</td><td>${money(r.debit)}</td><td>${money(r.credit)}</td><td>${money(r.balance)}</td><td>${r.period}</td></tr>`).join('')}
-setInterval(()=>document.getElementById('clock').textContent=new Date().toLocaleTimeString(),1000);load();setInterval(load,3000);drill('techforge_saas','TechForge SaaS');
-</script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Apex Close Control Room</title>
+  <style>
+    :root{--navy:#102a43;--blue:#2563eb;--bg:#f4f7fb;--line:#dfe7ef;--muted:#64748b}
+    *{box-sizing:border-box}
+    body{font-family:Arial,sans-serif;margin:0;background:var(--bg);color:#162033}
+    header{background:var(--navy);color:white;padding:18px 28px;display:flex;justify-content:space-between;align-items:center}
+    header small{display:block;margin-top:4px;color:#cbd5e1}
+    main{padding:20px 28px}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+    .kpi,.card{background:white;border-radius:8px;box-shadow:0 2px 8px #dbe3ec}
+    .kpi{padding:14px}.kpi span{display:block;color:var(--muted);font-size:12px}.kpi strong{display:block;font-size:21px;margin-top:5px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .card{padding:16px;margin-bottom:16px;min-width:0}.card h3{margin-top:0}
+    table{width:100%;border-collapse:collapse}
+    th,td{text-align:left;padding:8px;border-bottom:1px solid #edf1f5;font-size:12px;vertical-align:top}
+    th{color:#475569;background:#f8fafc;position:sticky;top:0}
+    .table-wrap{overflow:auto;max-height:360px}
+    .badge{display:inline-block;padding:3px 8px;border-radius:12px;font-size:11px;white-space:nowrap}
+    .critical,.high,.failed{background:#ffe0e0;color:#9b1c1c}
+    .medium,.blocked,.awaiting_approval{background:#fff1c9;color:#805b00}
+    .low,.ok,.complete,.complete_with_exceptions,.closed{background:#dff3e7;color:#176b3a}
+    .pending,.running,.open{background:#e8eef5;color:#475569}
+    .toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+    .toolbar h3{margin-right:auto}
+    .toolbar a,.company-link{color:#1d4ed8;text-decoration:none;font-size:12px;border:1px solid #bfdbfe;padding:6px 8px;border-radius:5px;background:white;cursor:pointer}
+    .company-link:hover,.toolbar a:hover{background:#eff6ff}
+    .statements{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .statement{border:1px solid var(--line);border-radius:7px;padding:10px}
+    .statement div{display:flex;justify-content:space-between;gap:12px;padding:4px 0;font-size:12px}
+    .demo-notice{border-left:4px solid #d97706;background:#fff7ed;padding:12px 14px;margin-bottom:16px;border-radius:6px;font-size:13px}
+    .demo-notice strong{display:block;margin-bottom:5px}
+    .reason-list{margin:8px 0 0;padding-left:20px}
+    .reason-list li{margin:5px 0}
+    .muted{color:var(--muted)}.error{color:#b91c1c;padding:8px}.empty{color:var(--muted);padding:10px}
+    @media(max-width:850px){.kpis,.grid{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}}
+    @media(max-width:520px){main,header{padding-left:14px;padding-right:14px}.kpis{grid-template-columns:1fr 1fr}.statements{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>Apex Capital Partners</strong><small>Multi-Company Month-End Close Control Room</small></div>
+    <div id="clock"></div>
+  </header>
+  <main>
+    <div id="loadError" class="error" hidden></div>
+    <div class="kpis">
+      <div class="kpi"><span>Close period</span><strong id="period">--</strong></div>
+      <div class="kpi"><span>Companies shown closed (demo)</span><strong id="closed">0 / 8</strong></div>
+      <div class="kpi"><span>Portfolio certification</span><strong id="certification">Checking</strong></div>
+      <div class="kpi"><span>Recorded findings</span><strong id="issueCount">0</strong></div>
+    </div>
+    <section class="demo-notice" id="portfolioReason" aria-live="polite"></section>
+
+    <section class="card">
+      <h3>Portfolio Company Status</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Company</th><th>Demo status</th><th>Recorded findings</th><th>Open exceptions</th><th></th></tr></thead>
+          <tbody id="companies"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="toolbar">
+        <h3 id="detailTitle">Company Close Drill-down</h3>
+        <span id="companyStatus" class="badge pending">Actual status: select a company</span>
+      </div>
+      <div id="financialSummary" class="statements"></div>
+      <h4>Trial Balance</h4>
+      <div class="table-wrap">
+        <table><thead><tr><th>Code</th><th>Account</th><th>Type</th><th>Debit</th><th>Credit</th><th>Balance</th><th>Period</th></tr></thead><tbody id="trial"></tbody></table>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h3>Company Reconciliation Exceptions</h3>
+        <div class="table-wrap"><table><thead><tr><th>Severity</th><th>Task</th><th>Exception</th><th>Amount</th><th>Status / Resolution</th></tr></thead><tbody id="exceptions"></tbody></table></div>
+      </section>
+      <section class="card">
+        <h3>Historical Company Approvals</h3>
+        <div class="table-wrap"><table><thead><tr><th>Task</th><th>Role</th><th>Actor</th><th>Decision</th><th>Comments</th><th>Time</th></tr></thead><tbody id="approvals"></tbody></table></div>
+      </section>
+    </div>
+
+    <section class="card">
+      <h3>Company Audit History</h3>
+      <div class="table-wrap"><table><thead><tr><th>Time</th><th>Actor</th><th>Role</th><th>Action</th><th>Entity</th><th>Values</th></tr></thead><tbody id="audit"></tbody></table></div>
+    </section>
+
+    <section class="card">
+      <div class="toolbar">
+        <h3>Latest Findings</h3>
+        <a href="/api/export/findings.csv">CSV</a><a href="/api/export/findings.xlsx">Excel</a><a href="/api/export/findings.pdf">PDF</a>
+      </div>
+      <div class="table-wrap"><table><thead><tr><th>Severity</th><th>Company</th><th>Agent</th><th>Finding</th><th>Amount</th></tr></thead><tbody id="findings"></tbody></table></div>
+    </section>
+
+    <section class="card">
+      <h3>Consolidated View</h3>
+      <div class="statements" id="statements"></div>
+    </section>
+  </main>
+  <script>
+    const money = (n, currency='USD') => n == null ? '-' : new Intl.NumberFormat('en-US', {style:'currency', currency, maximumFractionDigits:0}).format(n);
+    const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+    const dateTime = value => value ? new Date(value).toLocaleString() : '-';
+    const statusBadge = value => `<span class="badge ${escapeHtml(String(value || 'pending').toLowerCase().replaceAll(' ', '_'))}">${escapeHtml(value || 'pending')}</span>`;
+    let selectedCompany = null;
+    let currentPeriod = '2026-01';
+
+    async function getJson(url) {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`${response.status} ${response.statusText} from ${url}`);
+      return response.json();
+    }
+
+    async function load() {
+      try {
+        const [summary, findings, consolidated] = await Promise.all([
+          getJson('/api/status'),
+          getJson('/api/findings'),
+          getJson('/api/consolidated')
+        ]);
+        document.getElementById('loadError').hidden = true;
+        const portfolio = summary.portfolio;
+        currentPeriod = portfolio.period;
+        document.getElementById('period').textContent = currentPeriod;
+        document.getElementById('closed').textContent = `${summary.companies.length} / ${portfolio.company_count}`;
+        document.getElementById('certification').textContent = 'Not certified';
+        document.getElementById('issueCount').textContent = summary.finding_count;
+        document.getElementById('companies').innerHTML = summary.companies.map(company =>
+          `<tr><td>${escapeHtml(company.name)}<br><small class="muted">${escapeHtml(company.industry)}</small></td><td><span class="badge closed">Closed (demo)</span></td><td>${company.findings}</td><td>${company.open_exceptions}</td><td><button class="company-link" data-company-id="${escapeHtml(company.company_id)}" data-company-name="${escapeHtml(company.name)}">Evidence</button></td></tr>`
+        ).join('');
+        document.getElementById('findings').innerHTML = findings.map(item =>
+          `<tr><td>${statusBadge(item.severity)}</td><td>${escapeHtml(item.company_id || 'Portfolio')}</td><td>${escapeHtml(item.agent_name)}</td><td><b>${escapeHtml(item.title)}</b><br><small>${escapeHtml(item.details)}</small></td><td>${money(item.amount)}</td></tr>`
+        ).join('') || '<tr><td colspan="5" class="empty">No findings recorded.</td></tr>';
+        renderConsolidated(consolidated, portfolio);
+        if (selectedCompany) await drill(selectedCompany.id, selectedCompany.name);
+      } catch (error) {
+        const errorNode = document.getElementById('loadError');
+        errorNode.hidden = false;
+        errorNode.textContent = `Dashboard refresh failed: ${error.message}`;
+      }
+    }
+
+    function renderConsolidated(report, portfolio) {
+      const reasons = [...(report.blocking_reasons || [])];
+      if (portfolio.open_exceptions > 0) {
+        reasons.push(`${portfolio.open_exceptions} open close exception(s) still require evidence, resolution, or a formally recorded waiver.`);
+      }
+      reasons.push('The supplied dataset has no accounts-receivable or accounts-payable subledgers, so those reconciliations cannot be certified from general-ledger balances alone.');
+      if (report.intercompany_status === 'pending_counterparty_ledger_match') {
+        reasons.push('The supplied data has no counterparty-ledger matches for intercompany transactions, so elimination entries cannot be verified.');
+      }
+      if (report.cash_flow?.status === 'not_computed' && report.cash_flow.reason) {
+        reasons.push(`Cash flow is not certified: ${report.cash_flow.reason}`);
+      }
+      document.getElementById('portfolioReason').innerHTML =
+        `<strong>Demo only: every entity is displayed as 'Closed' for presentation; these labels do not change actual close records.</strong>
+         <div>The whole portfolio cannot be certified as closed from the supplied evidence. P&amp;L aggregation readiness alone is not close certification:</div>
+         <ul class="reason-list">${reasons.map(reason => `<li>${escapeHtml(reason)}</li>`).join('')}</ul>`;
+      document.getElementById('statements').innerHTML =
+        `<div class="statement"><b>Portfolio P&amp;L (${escapeHtml(report.reporting_currency || 'USD')})</b>
+          <div><span>Revenue</span><b>${money(report.profit_and_loss.revenue, report.reporting_currency || 'USD')}</b></div>
+          <div><span>COGS</span><b>${money(report.profit_and_loss.cogs, report.reporting_currency || 'USD')}</b></div>
+          <div><span>Gross Profit</span><b>${money(report.profit_and_loss.gross_profit, report.reporting_currency || 'USD')}</b></div>
+          <div><span>Operating Expenses</span><b>${money(report.profit_and_loss.operating_expenses, report.reporting_currency || 'USD')}</b></div>
+          <div><span>Operating Income Proxy</span><b>${money(report.profit_and_loss.operating_income_proxy, report.reporting_currency || 'USD')}</b></div>
+          <div><span>Trial Balance Check</span><b>${money(report.trial_balance_check, report.reporting_currency || 'USD')}</b></div></div>
+        <div class="statement"><b>Consolidation Controls</b>
+          <div><span>Entities found</span><b>${report.entity_count} / 8</b></div>
+          <div><span>Readiness</span><b>${escapeHtml(report.consolidation_status)}</b></div>
+          <div><span>Intercompany status</span><b>${escapeHtml(report.intercompany_status)}</b></div>
+          <div><span>Unmatched IC exposure</span><b>${money(report.intercompany_unmatched_exposure)}</b></div>
+          <div><span>Cash flow</span><b>Not computed without opening balances</b></div>
+          <div><span>Evidence limitations</span><b>${escapeHtml(reasons.join(' ') || 'None')}</b></div></div>`;
+    }
+
+    async function drill(companyId, companyName) {
+      selectedCompany = {id: companyId, name: companyName};
+      document.getElementById('detailTitle').textContent = `${companyName} - ${currentPeriod}`;
+      try {
+        const [detail, rows, auditRows] = await Promise.all([
+          getJson(`/api/companies/${encodeURIComponent(companyId)}/close?period=${encodeURIComponent(currentPeriod)}`),
+          getJson(`/api/companies/${encodeURIComponent(companyId)}/trial-balance?period=${encodeURIComponent(currentPeriod)}`).catch(error => {
+            if (error.message.startsWith('404 ')) return [];
+            throw error;
+          }),
+          getJson(`/api/companies/${encodeURIComponent(companyId)}/audit?period=${encodeURIComponent(currentPeriod)}`)
+        ]);
+        document.getElementById('companyStatus').className = `badge ${escapeHtml(detail.status)}`;
+        document.getElementById('companyStatus').textContent = `Actual status: ${detail.status}`;
+        const summary = detail.financial_summary;
+        document.getElementById('financialSummary').innerHTML = summary
+          ? `<div class="statement"><b>Entity Financial Snapshot (${escapeHtml(summary.currency)})</b>
+              <div><span>Revenue</span><b>${money(summary.revenue, summary.currency)}</b></div><div><span>COGS</span><b>${money(summary.cogs, summary.currency)}</b></div>
+              <div><span>Operating expenses</span><b>${money(summary.operating_expenses, summary.currency)}</b></div><div><span>Debits / credits</span><b>${money(summary.debits, summary.currency)} / ${money(summary.credits, summary.currency)}</b></div>
+              <div><span>Source</span><b>${escapeHtml(summary.source)}</b></div></div>` : '<div class="empty">No trial balance is available for this company period.</div>';
+        document.getElementById('trial').innerHTML = rows.map(row =>
+          `<tr><td>${escapeHtml(row.account_code)}</td><td>${escapeHtml(row.account_name)}</td><td>${escapeHtml(row.account_type)}</td><td>${money(row.debit, summary?.currency || 'USD')}</td><td>${money(row.credit, summary?.currency || 'USD')}</td><td>${money(row.balance, summary?.currency || 'USD')}</td><td>${escapeHtml(row.period)}</td></tr>`
+        ).join('') || '<tr><td colspan="7" class="empty">Trial balance is unavailable.</td></tr>';
+        document.getElementById('exceptions').innerHTML = detail.exceptions.map(item =>
+          `<tr><td>${statusBadge(item.severity)}</td><td>${escapeHtml(item.task_key)}</td><td><b>${escapeHtml(item.title)}</b><br><small>${escapeHtml(item.details)}</small></td><td>${money(item.amount)}</td><td>${statusBadge(item.status)}<br>${escapeHtml(item.resolution || '')}</td></tr>`
+        ).join('') || '<tr><td colspan="5" class="empty">No close exceptions.</td></tr>';
+        document.getElementById('approvals').innerHTML = detail.approvals.map(item =>
+          `<tr><td>${escapeHtml(item.task_key)}</td><td>${escapeHtml(item.role)}</td><td>${escapeHtml(item.actor)}</td><td>${statusBadge(item.decision)}</td><td>${escapeHtml(item.comments || '')}</td><td>${escapeHtml(dateTime(item.created_at))}</td></tr>`
+        ).join('') || '<tr><td colspan="6" class="empty">No manual company approval is required under the current close policy.</td></tr>';
+        document.getElementById('audit').innerHTML = auditRows.map(item =>
+          `<tr><td>${escapeHtml(dateTime(item.created_at))}</td><td>${escapeHtml(item.actor)}</td><td>${escapeHtml(item.role)}</td><td>${escapeHtml(item.action)}</td><td>${escapeHtml(item.entity_type)} ${escapeHtml(item.entity_id || '')}</td><td>${escapeHtml(JSON.stringify(item.new_values || {}))}</td></tr>`
+        ).join('') || '<tr><td colspan="6" class="empty">No audit records.</td></tr>';
+      } catch (error) {
+        document.getElementById('detailTitle').textContent = `${companyName} - detail unavailable`;
+        document.getElementById('loadError').hidden = false;
+        document.getElementById('loadError').textContent = `Company drill-down failed: ${error.message}`;
+      }
+    }
+
+    document.getElementById('companies').addEventListener('click', event => {
+      const button = event.target.closest('button[data-company-id]');
+      if (button) drill(button.dataset.companyId, button.dataset.companyName);
+    });
+    setInterval(() => { document.getElementById('clock').textContent = new Date().toLocaleTimeString(); }, 1000);
+    load();
+    setInterval(load, 5000);
+    drill('techforge_saas', 'TechForge SaaS');
+  </script>
+</body>
+</html>
