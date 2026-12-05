@@ -1,3 +1,5 @@
+EXPLANATION VIDEO LINK -https://drive.google.com/file/d/1o_gbhr4_8SQzvPM3Us4f9xQrJjLFfSAc/view?usp=sharing
+
 # Apex Multi-Company Month-End Close
 
 An additive extension of the existing FastAPI/SQLAlchemy close demo. It preserves the ten-agent pipeline, CSV/JSON staging, dashboard, exports and email integrations, and adds a persisted company-period workflow with dependency-aware close tasks, automatic close gates, exception escalation and audit history.
